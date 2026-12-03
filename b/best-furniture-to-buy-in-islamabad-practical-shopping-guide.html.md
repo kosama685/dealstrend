@@ -4,7 +4,7 @@ Published: 2026-11-07
 
 # Best Furniture in Islamabad: Practical Shopping Guide
 
-> Compare Furniture in Pakistan: listing details, fit and delivered costs. Read product, delivery and return information before ordering.
+> Compare Furniture in Pakistan: listing details, fit and delivered costs. Read product, delivery and return information before ordering. Prices in PKR.
 
 7 November 2026By Deals Trend team15 min read
 

@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Deals Trend *Blog*
 
-> Guides from Deals Trend: how to order, cash on delivery, buying guides, Umrah and travel planning, and Live TV.
+> Guides from Deals Trend: how to order, cash on delivery, buying guides, Umrah and travel planning, and Live TV. A Deals Trend guide. Deals Trend guide.
 
 Shopping guides, travel planning and how-tos from the Deals Trend team.
 
