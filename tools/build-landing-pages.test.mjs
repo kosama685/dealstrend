@@ -158,7 +158,7 @@ test('English strings are unchanged for the English pages (regression)', () => {
 
 test('stylesheet uses the site theme tokens and animates only transform and opacity', () => {
   const css = fs.readFileSync(path.join(root, 'assets/css/landing.css'), 'utf8');
-  for (const tok of ['#147A55', '#E08A00', '#EEF7F2', '#0F5C3F']) assert.ok(css.includes(tok), tok);
+  for (const tok of ['#14213D', '#FF6B35', '#EEF1F6', '#0B1428']) assert.ok(css.includes(tok), tok);
   assert.doesNotMatch(css, /transition:\s*all/);
   for (const m of css.matchAll(/transition:([^;}]+)/g)) {
     if (m[1].trim() === 'none') continue;
@@ -225,9 +225,9 @@ test('Serbian Cyrillic keeps interpolation tokens until after transliteration', 
 test('all country storefront pages use isolated showcase CSS and readable scenic hero copy', () => {
   const css = fs.readFileSync(path.join(root, 'assets/css/country-showcase.css'), 'utf8');
   assert.ok(css.includes('.smxc{'), 'isolated showcase wrapper style');
-  assert.match(css, /color:#084629!important/);
-  assert.match(css, /color:#254b36!important/);
-  assert.match(css, /color:#0b613a!important/);
+  assert.match(css, /color:#121f3c!important/);
+  assert.match(css, /color:#25314b!important/);
+  assert.match(css, /color:#182b54!important/);
   for (const r of routes) {
     const html = read(r.rel);
     assert.match(html, /class="smxc" data-smx-market=/, r.rel + ' must use dedicated showcase namespace');

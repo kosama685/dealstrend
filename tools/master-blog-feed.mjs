@@ -4,7 +4,7 @@ import { countArticleWords } from './blog-quality.mjs';
 
 const origin = 'https://dealstrend.com';
 const tags = new Set('h1 h2 h3 p ul li strong blockquote a table caption thead tbody tr th td div span'.split(' '));
-const colors = new Set('#147A55 #0F5C3F #E08A00 #14211B #5B6B62 #E3E9E5 #EEF7F2 #F4FBF6 #FFF0DC #C0392B #FFFFFF'.split(' '));
+const colors = new Set('#14213D #0B1428 #FF6B35 #0F172A #64748B #E2E8F0 #EEF1F6 #F7F8FA #FFEDE5 #C0392B #FFFFFF'.split(' '));
 const wordCount = text => (String(text).match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu) || []).length;
 const plain = html => String(html).replace(/<[^>]*>/g, ' ').replace(/&[a-zA-Z0-9#]+;/g, ' ').replace(/\s+/g, ' ').trim();
 

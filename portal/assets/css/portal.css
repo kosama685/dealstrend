@@ -1,17 +1,17 @@
 /* Deals Trend - customer portal shells. Brand tokens match assets/theme/theme-site.css. */
 :root {
-  --sm-green: #147A55;
-  --sm-green-deep: #0F5C3F;
-  --sm-gold: #E08A00;
-  --sm-ink: #14211B;
-  --sm-ink-soft: #5B6B62;
-  --sm-line: #E3E9E5;
+  --sm-green: #14213D;
+  --sm-green-deep: #0B1428;
+  --sm-gold: #FF6B35;
+  --sm-ink: #0F172A;
+  --sm-ink-soft: #64748B;
+  --sm-line: #E2E8F0;
   --sm-gray: #F4F6F8;
-  --sm-mint: #EEF7F2;
-  --sm-mint-soft: #F4FBF6;
+  --sm-mint: #EEF1F6;
+  --sm-mint-soft: #F7F8FA;
   --sm-danger: #B3261E;
   --sm-radius: 14px;
-  --sm-shadow: 0 1px 2px rgba(16, 24, 20, .06), 0 12px 32px rgba(16, 24, 20, .07);
+  --sm-shadow: 0 1px 2px rgba(16, 19, 24, .06), 0 12px 32px rgba(16, 19, 24, .07);
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -68,7 +68,7 @@ a:hover { color: var(--sm-green-deep); }
 .sm-btn--ghost { background: #fff; color: var(--sm-green-deep); border: 1px solid var(--sm-line); }
 .sm-btn--ghost:hover { background: var(--sm-mint); color: var(--sm-green-deep); }
 .sm-actions { display: flex; gap: .6rem; flex-wrap: wrap; align-items: center; }
-.sm-alert { margin: 0 0 1rem; padding: .7rem .85rem; border-radius: 10px; font-size: .92rem; background: var(--sm-mint); color: var(--sm-green-deep); border: 1px solid #cfe7d7; }
+.sm-alert { margin: 0 0 1rem; padding: .7rem .85rem; border-radius: 10px; font-size: .92rem; background: var(--sm-mint); color: var(--sm-green-deep); border: 1px solid #cfd7e7; }
 .sm-alert[data-state="error"] { background: #fdecea; color: var(--sm-danger); border-color: #f6cdc8; }
 .sm-alert[data-state="pending"] { background: #FFF7EA; color: #8a4b00; border-color: #F5DDB8; }
 .sm-badge { display: inline-block; padding: .22rem .6rem; border-radius: 999px; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; background: var(--sm-gray); color: var(--sm-ink-soft); }

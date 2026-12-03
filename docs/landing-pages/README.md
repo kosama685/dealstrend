@@ -10,7 +10,7 @@ One template, generated from data. Pages are static HTML on GitHub Pages and use
 | `tools/build-landing-pages.test.mjs` | 86 content, SEO, link, locale and live-estimate tests |
 | `tools/build-locale-registry.mjs` | Writes `data/landing/locale-registry.json` and the CSV/MD reports under `reports/` |
 | `tools/measure-catalog-snapshot.mjs` | Read-only measurement of the catalogue snapshot |
-| `assets/css/landing.css` | Theme tokens (green #147A55, orange #E08A00, mint #EEF7F2, dark green #0F5C3F) |
+| `assets/css/landing.css` | Theme tokens (green #14213D, orange #FF6B35, mint #EEF1F6, dark green #0B1428) |
 
 ## Commands
 

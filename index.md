@@ -11,7 +11,7 @@ Shop now →
 
 Browse categories
 
-[Order on WhatsApp](https://wa.me/966510451995?text=Assalam%20o%20Alaikum%21%20I%20want%20to%20order%20from%20Sasta%20Milaga.)
+[Order on WhatsApp](https://wa.me/966510451995?text=Assalam%20o%20Alaikum%21%20I%20want%20to%20order%20from%20Deals%20Trend.)
 
 - **Your shopping destination** Pakistan
 - **Check delivery availability** Depends on product and destination

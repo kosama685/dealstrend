@@ -61,19 +61,19 @@
     var msg = title + '\n' + url;
 
     var targets = [
-      {label:'WhatsApp', mark:svg.whatsapp, color:'#128c45', href:'https://api.whatsapp.com/send?text='+enc(msg)},
+      {label:'WhatsApp', mark:svg.whatsapp, color:'#243f7a', href:'https://api.whatsapp.com/send?text='+enc(msg)},
       {label:'Facebook', mark:'f', color:'#1877f2', href:'https://www.facebook.com/sharer/sharer.php?u='+enc(url)},
       {label:'X', mark:'𝕏', color:'#111827', href:'https://twitter.com/intent/tweet?text='+enc(title)+'&url='+enc(url)},
       {label:'Telegram', mark:svg.telegram, color:'#229ed9', href:'https://t.me/share/url?url='+enc(url)+'&text='+enc(title)},
       {label:'Pinterest', mark:'P', color:'#bd081c', href:image?'https://www.pinterest.com/pin/create/button/?url='+enc(url)+'&media='+enc(image)+'&description='+enc(title):null, fallback:'copy'},
       {label:'LinkedIn', mark:'in', color:'#0a66c2', href:'https://www.linkedin.com/sharing/share-offsite/?url='+enc(url)},
       {label:'Reddit', mark:'r/', color:'#ff4500', href:'https://www.reddit.com/submit?url='+enc(url)+'&title='+enc(title)},
-      {label:'LINE', mark:'LINE', color:'#06c755', href:'https://social-plugins.line.me/lineit/share?url='+enc(url)},
+      {label:'LINE', mark:'LINE', color:'#2e529f', href:'https://social-plugins.line.me/lineit/share?url='+enc(url)},
       {label:'VK', mark:'vk', color:'#0077ff', href:'https://vk.com/share.php?url='+enc(url)+'&title='+enc(title)},
       {label:'Email', mark:svg.mail, color:'#475467', href:'mailto:?subject='+enc(title)+'&body='+enc(msg)},
       {label:'Instagram', mark:svg.instagram, color:'#bd327e', fallback:'native'},
       {label:'TikTok', mark:'♪', color:'#141414', fallback:'native'},
-      {label:'Copy link', mark:svg.link, color:'#176548', fallback:'copy'},
+      {label:'Copy link', mark:svg.link, color:'#1c3160', fallback:'copy'},
       {label:'More apps', mark:svg.more, color:'#344054', fallback:'native'}
     ];
 

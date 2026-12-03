@@ -12,7 +12,7 @@ body.tv-discovery {
   overflow-wrap: break-word;
 }
 .tv-directory a {
-  color: #77e7c4;
+  color: #8ba2d3;
   text-underline-offset: 4px;
 }
 .tv-directory a:hover {
@@ -53,7 +53,7 @@ body.tv-discovery {
 .tv-hero > p:first-child {
   font-size: 12px;
   letter-spacing: 2px;
-  color: #78e6c2;
+  color: #8ba2d3;
   font-weight: 800;
 }
 .tv-hero h1 {
@@ -72,15 +72,15 @@ body.tv-discovery {
   display: inline-block;
   text-decoration: none;
   padding: 14px 20px;
-  background: #68dfb8;
-  color: #061f19;
+  background: #7a94cd;
+  color: #080f1d;
   border-radius: 9px;
   font-weight: 700;
   margin: 12px 0;
 }
 .tv-directory .tv-button:hover {
   background: #fff;
-  color: #061f19;
+  color: #080f1d;
 }
 .tv-section,
 .tv-help {
@@ -150,10 +150,10 @@ body.tv-discovery {
 .tv-directory-note {
   padding: 20px;
   border-radius: 12px;
-  background: #0b3425;
+  background: #0e1931;
   font-size: 13px;
   line-height: 1.8;
-  color: #c2d5d0;
+  color: #c2c8d5;
 }
 @media (max-width: 500px) {
   .tv-directory {

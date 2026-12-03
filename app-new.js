@@ -11,20 +11,20 @@
    touching the XML. Store in localStorage.
 ────────────────────────────────────────── */
 const COLOR_DEFAULTS = {
-  '--primary':     '#1a6b3a',
-  '--primary-dk':  '#134f2b',
-  '--primary-lt':  '#d4edde',
-  '--accent':      '#2a9d5c',
-  '--accent-lt':   '#e6f5ec',
+  '--primary':     '#1e3567',
+  '--primary-dk':  '#16274c',
+  '--primary-lt':  '#d4dced',
+  '--accent':      '#2d4f9a',
+  '--accent-lt':   '#e6ebf5',
   '--gold':        '#d4a017',
   '--gold-dk':     '#a87a0e',
   '--gold-lt':     '#fff8e6',
   '--gold2':       '#f5c842',
   '--sky':         '#1f7fbf',
   '--sky-lt':      '#e8f4fd',
-  '--bg':          '#f8faf8',
+  '--bg':          '#f8f9fa',
   '--bg2':         '#ffffff',
-  '--bg3':         '#eef7f1',
+  '--bg3':         '#eef1f7',
 };
 
 function applyColors(map) {
@@ -448,7 +448,7 @@ function renderHome() {
 
   <!-- DEAL BANNERS -->
   <section class="section deal-layout" aria-label="Special offers">
-    <div class="deal-banner" style="background: linear-gradient(135deg, #e8f5ed, #d0f0e0);">
+    <div class="deal-banner" style="background: linear-gradient(135deg, #e8ecf5, #d2dbee);">
       <h3>⚡ Flash Sale</h3>
       <p>Limited time offers on top electronics. Don't miss out!</p>
       <div class="countdown" id="countdown1" aria-label="Time remaining">

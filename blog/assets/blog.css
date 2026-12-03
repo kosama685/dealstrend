@@ -1,19 +1,19 @@
 /* ==========================================================================
    Deals Trend — Journal hub (/blog/)
    Builds on the shared portal chrome (portal.v3.css). Editorial layer only.
-   Theme: green #00673E / deep #004D2E / gold #F5A623 / warm paper #FBFBF9
+   Theme: green #172950 / deep #111F3C / gold #F5A623 / warm paper #FBFBF9
    ========================================================================== */
 :root{
-  --bl-g:#00673E;
-  --bl-g-dk:#004D2E;
-  --bl-g-lt:#147A55;
+  --bl-g:#172950;
+  --bl-g-dk:#111F3C;
+  --bl-g-lt:#14213D;
   --bl-gold:#F5A623;
-  --bl-ink:#16211B;
+  --bl-ink:#161921;
   --bl-body:#46554C;
   --bl-mut:#6B7A71;
-  --bl-line:#E3E9E5;
+  --bl-line:#E2E8F0;
   --bl-paper:#FBFBF9;
-  --bl-tint:#F1F6F2;
+  --bl-tint:#F1F3F6;
   --bl-wrap:1240px;
   --bl-r:12px;
 }
@@ -31,7 +31,7 @@
 .bl-lede{margin:0;max-width:48ch;font-size:1.06rem;line-height:1.6;color:var(--bl-body)}
 .bl-search{display:flex;gap:.5rem;margin-top:1.7rem;max-width:540px}
 .bl-search input{flex:1;min-width:0;height:50px;padding:0 1rem;border:1.5px solid var(--bl-line);border-radius:9px;background:#fff;font:inherit;font-size:.97rem;color:var(--bl-ink)}
-.bl-search input:focus{outline:none;border-color:var(--bl-g);box-shadow:0 0 0 3px rgba(0,103,62,.12)}
+.bl-search input:focus{outline:none;border-color:var(--bl-g);box-shadow:0 0 0 3px rgba(23,41,80,.12)}
 .bl-search button{height:50px;padding:0 1.5rem;border:0;border-radius:9px;background:var(--bl-g);color:#fff;font:inherit;font-weight:650;cursor:pointer}
 .bl-search button:hover{background:var(--bl-g-dk)}
 .bl-stats{display:flex;flex-wrap:wrap;gap:2rem;margin:1.9rem 0 0;padding:0;list-style:none}
@@ -39,7 +39,7 @@
 .bl-stats span{display:block;margin-top:.32rem;font-size:.8rem;color:var(--bl-mut)}
 
 /* CSS "receipt" — no imagery, prints like a till slip */
-.bl-ledger{position:relative;transform:rotate(-.8deg);background:#fff;border:1px solid var(--bl-line);border-radius:6px;padding:1.5rem 1.4rem 1.2rem;box-shadow:0 22px 44px -28px rgba(0,60,36,.42)}
+.bl-ledger{position:relative;transform:rotate(-.8deg);background:#fff;border:1px solid var(--bl-line);border-radius:6px;padding:1.5rem 1.4rem 1.2rem;box-shadow:0 22px 44px -28px rgba(14,24,46,.42)}
 .bl-ledger::before,.bl-ledger::after{content:"";position:absolute;left:0;right:0;height:9px;background:radial-gradient(circle at 5px 9px,transparent 5px,#fff 5.5px) repeat-x;background-size:10px 9px}
 .bl-ledger::before{top:-8px;transform:rotate(180deg)}
 .bl-ledger::after{bottom:-8px}
@@ -76,7 +76,7 @@
 .bl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;list-style:none;margin:0;padding:0}
 .bl-card{position:relative;display:flex;flex-direction:column;height:100%;padding:1.15rem 1.15rem 1rem;background:#fff;border:1px solid var(--bl-line);border-radius:var(--bl-r);transition:transform .18s,box-shadow .18s,border-color .18s}
 .bl-card::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;border-radius:var(--bl-r) 0 0 var(--bl-r);background:var(--bl-gold);opacity:0;transition:opacity .18s}
-.bl-card:hover{transform:translateY(-3px);box-shadow:0 16px 30px -22px rgba(0,60,36,.4);border-color:#CBD9D0}
+.bl-card:hover{transform:translateY(-3px);box-shadow:0 16px 30px -22px rgba(14,24,46,.4);border-color:#CBCFD9}
 .bl-card:hover::before{opacity:1}
 .bl-card__top{display:flex;align-items:center;gap:.55rem;margin-bottom:.7rem;font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;color:var(--bl-mut)}
 .bl-card__top b{color:var(--bl-g);font-weight:700}
@@ -105,7 +105,7 @@
 .bl-empty strong{display:block;color:var(--bl-ink);margin-bottom:.3rem}
 
 /* ---------- Global band ---------- */
-.bl-geo{margin-top:3.4rem;padding:2.2rem 2.2rem 1.9rem;background:var(--bl-tint);border:1px solid #DCE8E0;border-radius:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2.4rem;align-items:center}
+.bl-geo{margin-top:3.4rem;padding:2.2rem 2.2rem 1.9rem;background:var(--bl-tint);border:1px solid #DCE0E8;border-radius:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2.4rem;align-items:center}
 .bl-geo h2{margin:.45rem 0 .6rem;font-size:1.42rem;letter-spacing:-.015em}
 .bl-geo p{margin:0;font-size:.93rem;line-height:1.65;color:var(--bl-body)}
 .bl-geo__regions{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}

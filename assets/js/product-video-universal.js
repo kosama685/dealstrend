@@ -7,16 +7,16 @@
  style.id='sm-product-video-style';
  style.textContent=[
  '.sm-vux-control{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:12px 0}',
- '.sm-vux-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:10px 15px;border:1px solid #c1dfca;border-radius:24px;background:#eef8f0;color:#135a32;font:750 13px/1.25 system-ui;cursor:pointer;box-shadow:0 3px 9px #112f1410}',
- '.sm-vux-button:hover{background:#ddf1e3;border-color:#18834b}.sm-vux-button:focus-visible,.sm-vux-close:focus-visible{outline:3px solid #f79528;outline-offset:3px}',
+ '.sm-vux-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:10px 15px;border:1px solid #c1cadf;border-radius:24px;background:#eef1f8;color:#192c54;font:750 13px/1.25 system-ui;cursor:pointer;box-shadow:0 3px 9px #112f1410}',
+ '.sm-vux-button:hover{background:#dde3f1;border-color:#233e78}.sm-vux-button:focus-visible,.sm-vux-close:focus-visible{outline:3px solid #f79528;outline-offset:3px}',
  '.sm-vux-button svg{width:18px;height:18px;flex:none}.sm-vux-button:disabled{opacity:.6;cursor:wait}',
- '.sm-vux-card{position:absolute;top:10px;right:10px;z-index:6;background:#135934;color:white;border-color:#ffffff8c;min-height:36px;padding:7px 10px;box-shadow:0 4px 16px #0005}',
+ '.sm-vux-card{position:absolute;top:10px;right:10px;z-index:6;background:#182b54;color:white;border-color:#ffffff8c;min-height:36px;padding:7px 10px;box-shadow:0 4px 16px #0005}',
  '.sm-card:has(>.sm-vux-card),.sm-cj-rail-card:has(>.sm-vux-card){position:relative}',
- '.sm-vux-status{color:#526c5b;font:500 12px/1.4 system-ui}',
- '.sm-vux-modal{border:0;padding:0;width:min(880px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:18px;background:#091911;color:#fff;overflow:hidden;box-shadow:0 22px 65px #0009}',
- '.sm-vux-modal::backdrop{background:#00180bc7}.sm-vux-head{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;gap:14px;background:#173f2a}',
- '.sm-vux-head h2{margin:0;color:#fff;font:750 clamp(17px,2vw,23px)/1.3 system-ui}.sm-vux-close{border:0;background:#fff;color:#145030;border-radius:50%;width:42px;height:42px;flex:none;font:24px system-ui;cursor:pointer}',
- '.sm-vux-modal video{display:block;width:100%;max-height:70dvh;aspect-ratio:16/9;background:#000;object-fit:contain}.sm-vux-note{padding:10px 16px;margin:0;color:#e5f3e8;font:12px system-ui}',
+ '.sm-vux-status{color:#525a6c;font:500 12px/1.4 system-ui}',
+ '.sm-vux-modal{border:0;padding:0;width:min(880px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:18px;background:#090e19;color:#fff;overflow:hidden;box-shadow:0 22px 65px #0009}',
+ '.sm-vux-modal::backdrop{background:#00180bc7}.sm-vux-head{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;gap:14px;background:#17243f}',
+ '.sm-vux-head h2{margin:0;color:#fff;font:750 clamp(17px,2vw,23px)/1.3 system-ui}.sm-vux-close{border:0;background:#fff;color:#16284e;border-radius:50%;width:42px;height:42px;flex:none;font:24px system-ui;cursor:pointer}',
+ '.sm-vux-modal video{display:block;width:100%;max-height:70dvh;aspect-ratio:16/9;background:#000;object-fit:contain}.sm-vux-note{padding:10px 16px;margin:0;color:#e5e9f3;font:12px system-ui}',
  '@media(max-width:480px){.sm-vux-card{right:7px;top:7px;font-size:11px;padding:6px 8px}}'
  ].join('');
  document.head.appendChild(style);

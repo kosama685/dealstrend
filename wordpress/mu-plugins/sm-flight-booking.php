@@ -739,8 +739,8 @@ add_action( 'before_woocommerce_pay_form', function ( $order ) {
 		return $label . ': allowed' . ( null !== $r['penalty'] ? ( $r['penalty'] > 0 ? ' (airline fee ' . $r['currency'] . ' ' . number_format( (float) $r['penalty'], 2 ) . ')' : ' (no airline fee)' ) : '' );
 	};
 	$rules = array_filter( array( $rule( $m['refund'] ?? null, 'Refund before departure' ), $rule( $m['change'] ?? null, 'Change before departure' ) ) );
-	echo '<div class="smfb-pay" style="border:1px solid #E3E9E5;border-radius:14px;padding:16px 18px;margin:0 0 20px;background:#F4FBF6">';
-	echo '<p style="margin:0 0 4px;font-weight:700;color:#0F5C3F">Flight ' . esc_html( $m['line'] ) . '</p>';
+	echo '<div class="smfb-pay" style="border:1px solid #E2E8F0;border-radius:14px;padding:16px 18px;margin:0 0 20px;background:#F7F8FA">';
+	echo '<p style="margin:0 0 4px;font-weight:700;color:#0B1428">Flight ' . esc_html( $m['line'] ) . '</p>';
 	echo '<p style="margin:0 0 8px">' . esc_html( implode( ' · ', (array) $m['names'] ) ) . '</p>';
 	if ( 'hold' === $m['mode'] ) {
 		echo '<p style="margin:0 0 8px"><strong>Your seats are held by the airline' . ( $left ? ' for about ' . esc_html( $left ) : '' ) . '.</strong> Complete payment below to issue your e-ticket; we email the airline booking reference straight away.</p>';
@@ -748,7 +748,7 @@ add_action( 'before_woocommerce_pay_form', function ( $order ) {
 		echo '<p style="margin:0 0 8px"><strong>Please complete payment' . ( $left ? ' within ' . esc_html( $left ) : '' ) . '.</strong> The airline issues your ticket right after payment. If the airline changes the fare before ticketing, our team contacts you and you can choose a full refund.</p>';
 	}
 	if ( $rules ) {
-		echo '<p style="margin:0;color:#5B6B62;font-size:.92em">' . esc_html( implode( ' · ', $rules ) ) . '</p>';
+		echo '<p style="margin:0;color:#64748B;font-size:.92em">' . esc_html( implode( ' · ', $rules ) ) . '</p>';
 	}
 	echo '</div>';
 } );
@@ -774,7 +774,7 @@ function smfb_customer_block( $order, $plain = false ) {
 			$text = 'Waiting for payment. Your fare is reserved until ' . ( $m['expires'] ? gmdate( 'j M Y, H:i', strtotime( $m['expires'] ) ) . ' UTC' : 'the time shown at payment' ) . '.';
 	}
 	$head = 'Flight ' . $m['line'];
-	return $plain ? "\n" . $head . "\n" . $text . "\n" : '<section class="smfb-order" style="border:1px solid #E3E9E5;border-radius:14px;padding:14px 16px;margin:0 0 18px"><h2 style="font-size:1.05em;margin:0 0 6px">' . esc_html( $head ) . '</h2><p style="margin:0">' . esc_html( $text ) . '</p></section>';
+	return $plain ? "\n" . $head . "\n" . $text . "\n" : '<section class="smfb-order" style="border:1px solid #E2E8F0;border-radius:14px;padding:14px 16px;margin:0 0 18px"><h2 style="font-size:1.05em;margin:0 0 6px">' . esc_html( $head ) . '</h2><p style="margin:0">' . esc_html( $text ) . '</p></section>';
 }
 add_action( 'woocommerce_order_details_before_order_table', function ( $order ) {
 	echo smfb_customer_block( $order ); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped inside
@@ -1298,7 +1298,7 @@ function smfb_admin_page() {
 	$st  = smfb_status();
 	$s   = smfb_settings();
 	$ok  = static function ( $b ) {
-		return $b ? '<span style="color:#147A55;font-weight:700">Yes</span>' : '<span style="color:#b32d2e;font-weight:700">No</span>';
+		return $b ? '<span style="color:#14213D;font-weight:700">Yes</span>' : '<span style="color:#b32d2e;font-weight:700">No</span>';
 	};
 	$msg = sanitize_key( wp_unslash( $_GET['smfb'] ?? '' ) ); // phpcs:ignore WordPress.Security.NonceVerification
 	echo '<div class="wrap"><h1>Flight booking</h1>';

@@ -10,8 +10,13 @@ what changed and what you must do before the domain serves it.
 |---|---|
 | Domain | `sastamilaga.com` → `dealstrend.com` in pages, canonicals, hreflang, Open Graph, JSON-LD, sitemaps, feeds, `robots.txt`, `llms.txt`, tools and tests. `CNAME` = `dealstrend.com`. |
 | Brand | "Sasta Milaga" → "Deals Trend" (also `SastaMilaga`, `SASTA MILAGA`, Urdu "سستا ملے گا" → "ڈیلز ٹرینڈ"). |
-| Logos | `assets/brand/*`, `sasta-milaga-logo-final.{png,jpg}`, `fav.png`, `favicon.ico`, PWA icons: the Deals Trend logo and DT mark from the live dealstrend.com. File names are unchanged so no reference breaks. |
-| SEO copy | `tools/dealstrend-meta-variant.mjs` rewrites product, category and blog titles/descriptions so they differ from the Sasta Milaga copy (about 93% of 20,440 pages). It runs in the Pages deploy before the SEO gate. |
+| Logos | `assets/brand/*`, `sasta-milaga-logo-final.{png,jpg}`, `final-final.jpg`, `fav.png`, `favicon.ico`, PWA icons, `og-default-1200x630.jpg`: new navy/orange DealsTrend lockup (trend-arrow mark + wordmark). File names are unchanged so no reference breaks. |
+| Brand colours | Midnight Navy `#14213D` (primary, headings, nav, primary buttons), dark navy `#0B1428`, Vibrant Orange `#FF6B35` (accents, badges), Gold `#F5B942` (highlights), page background `#F7F8FA`, text `#0F172A`, muted `#64748B`, lines `#E2E8F0`. Every leftover green-hue colour was moved to the navy hue; WhatsApp green is kept. |
+| Typography | Headings: Plus Jakarta Sans; body: Inter. Both self-hosted in `assets/fonts/` (no Google Fonts request). |
+| Tagline | "Discover More. Save More." (hero eyebrow, header sub-line, OG image). The Urdu/other-language translation of the old header line no longer matches, so that line shows in English until `data/i18n` is updated. |
+
+**Contrast note:** white text on `#FF6B35` is 2.8:1, below WCAG AA (4.5:1). Primary buttons therefore stay navy; use orange for badges, icons and large text, or darken it to `#C2410C` for text-bearing buttons.
+| SEO copy | `tools/dealstrend-meta-variant.mjs` rewrites product and category titles/descriptions so they differ from the Sasta Milaga copy (about 93% of 20,440 pages). It runs in the Pages deploy before the SEO gate. |
 | Mirror | `kosama685.github.io/sastamilaga` → `kosama685.github.io/dealstrend`. |
 
 ## Shared with Sasta Milaga (on purpose)

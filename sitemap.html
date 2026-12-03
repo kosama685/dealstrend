@@ -10,24 +10,24 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <style>
     :root{
-      --bg:#050f07;--bg2:#0b1a0e;
-      --ink:#f0faf3;--muted:#8ab89a;--muted2:#b0ccb8;
-      --green:#1a5c2a;--green2:#2d7a3a;--green3:#4caf73;
+      --bg:#05080f;--bg2:#0b101a;
+      --ink:#f0f3f9;--muted:#8a99b8;--muted2:#b0b9cc;
+      --green:#1b2f5b;--green2:#2d457a;--green3:#4c6baf;
       --gold:#c8a96e;--gold2:#e8c98a;--gold3:#f0d9a8;
       --line:rgba(200,169,110,.18);--line2:rgba(200,169,110,.30);
       --shadow:0 20px 60px rgba(0,0,0,.4);
-      --grad-brand:linear-gradient(135deg,#1a5c2a,#2d7a3a 45%,#c8a96e);
+      --grad-brand:linear-gradient(135deg,#1b2f5b,#2d457a 45%,#c8a96e);
       --grad-gold:linear-gradient(135deg,#c8a96e,#e8c98a 60%,#f0d9a8);
     }
     *{box-sizing:border-box;margin:0;padding:0}
     body{
       font-family:Inter,system-ui,sans-serif;
-      background:linear-gradient(160deg,#050f07,#0b1a0e 52%,#0f150b);
+      background:linear-gradient(160deg,#05080f,#0b101a 52%,#0b0e15);
       color:var(--ink);min-height:100vh;padding:24px;
     }
     .header{
       display:flex;align-items:center;gap:16px;
-      background:rgba(26,92,42,.15);border:1px solid var(--line2);
+      background:rgba(27,47,91,.15);border:1px solid var(--line2);
       border-radius:24px;padding:20px 24px;margin-bottom:24px;
       backdrop-filter:blur(14px);
     }
@@ -38,7 +38,7 @@
       display:inline-flex;align-items:center;gap:8px;
       border:1px solid var(--line);border-radius:999px;
       padding:9px 16px;font-weight:900;font-size:.86rem;
-      color:var(--ink);background:rgba(26,92,42,.14);
+      color:var(--ink);background:rgba(27,47,91,.14);
       text-decoration:none;transition:.2s;margin-left:auto;
     }
     .back-link:hover{background:rgba(200,169,110,.18);border-color:rgba(200,169,110,.5);color:var(--gold2)}
@@ -48,21 +48,21 @@
       gap:14px;margin-bottom:24px;
     }
     .ctrl-card{
-      background:rgba(26,92,42,.12);border:1px solid var(--line);
+      background:rgba(27,47,91,.12);border:1px solid var(--line);
       border-radius:20px;padding:18px;
     }
     .ctrl-card label{display:block;color:var(--muted2);font-size:.8rem;font-weight:900;text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px}
     .ctrl-card input,.ctrl-card select{
       width:100%;border:1px solid var(--line);border-radius:12px;
-      background:rgba(26,92,42,.2);color:var(--ink);
+      background:rgba(27,47,91,.2);color:var(--ink);
       padding:11px;outline:0;font:inherit;
     }
     .ctrl-card input:focus{border-color:rgba(200,169,110,.5)}
-    .ctrl-card option{color:#050f07}
+    .ctrl-card option{color:#05080f}
 
     .stats-bar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
     .stat{
-      background:rgba(26,92,42,.15);border:1px solid var(--line);
+      background:rgba(27,47,91,.15);border:1px solid var(--line);
       border-radius:16px;padding:14px 20px;
     }
     .stat b{display:block;font-size:1.5rem;font-weight:1000;color:var(--gold2)}
@@ -75,15 +75,15 @@
       font-weight:900;font-size:.9rem;cursor:pointer;
       border:1px solid transparent;transition:.2s;
     }
-    .btn-primary{background:var(--grad-brand);color:#fff;box-shadow:0 12px 35px rgba(26,92,42,.4)}
+    .btn-primary{background:var(--grad-brand);color:#fff;box-shadow:0 12px 35px rgba(27,47,91,.4)}
     .btn-primary:hover{filter:brightness(1.1);transform:translateY(-2px)}
-    .btn-gold{background:var(--grad-gold);color:#050f07;box-shadow:0 12px 35px rgba(200,169,110,.3)}
+    .btn-gold{background:var(--grad-gold);color:#05080f;box-shadow:0 12px 35px rgba(200,169,110,.3)}
     .btn-gold:hover{filter:brightness(1.05);transform:translateY(-2px)}
-    .btn-ghost{background:rgba(26,92,42,.14);color:var(--ink);border-color:var(--line)}
+    .btn-ghost{background:rgba(27,47,91,.14);color:var(--ink);border-color:var(--line)}
     .btn-ghost:hover{background:rgba(200,169,110,.18);border-color:rgba(200,169,110,.4);color:var(--gold2)}
 
     .progress-wrap{
-      background:rgba(26,92,42,.1);border:1px solid var(--line);
+      background:rgba(27,47,91,.1);border:1px solid var(--line);
       border-radius:16px;padding:16px;margin-bottom:20px;display:none;
     }
     .progress-wrap.show{display:block}
@@ -95,7 +95,7 @@
     .sitemap-visual{margin-top:24px}
     .sitemap-visual h2{font-size:1.4rem;letter-spacing:-.05em;color:var(--gold2);margin-bottom:16px}
     .sitemap-section{
-      background:rgba(26,92,42,.1);border:1px solid var(--line);
+      background:rgba(27,47,91,.1);border:1px solid var(--line);
       border-radius:20px;padding:18px;margin-bottom:16px;
     }
     .sitemap-section h3{
@@ -108,7 +108,7 @@
     }
     .url-item{
       display:flex;align-items:center;gap:8px;
-      background:rgba(26,92,42,.15);border:1px solid var(--line);
+      background:rgba(27,47,91,.15);border:1px solid var(--line);
       border-radius:12px;padding:9px 12px;font-size:.78rem;
     }
     .url-item a{color:var(--green3);word-break:break-all;text-decoration:none;flex:1}
@@ -123,14 +123,14 @@
       margin-left:8px;
     }
     .instructions{
-      background:rgba(26,92,42,.1);border:1px solid var(--line2);
+      background:rgba(27,47,91,.1);border:1px solid var(--line2);
       border-radius:20px;padding:20px;margin-top:24px;
     }
     .instructions h3{color:var(--gold2);margin-bottom:12px;font-size:1.1rem}
     .instructions ol{padding-left:18px;color:var(--muted2);line-height:2}
     .instructions a{color:var(--green3)}
     .instructions code{
-      background:rgba(26,92,42,.3);border-radius:6px;
+      background:rgba(27,47,91,.3);border-radius:6px;
       padding:2px 8px;font-size:.82rem;color:var(--gold3);
     }
     @media(max-width:600px){
@@ -367,10 +367,10 @@ async function downloadHtmlSitemap(){
 
   let html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Sitemap – Deals Trend</title>`;
   html += `<style>body{font-family:Arial,sans-serif;padding:24px;max-width:1200px;margin:0 auto}`;
-  html += `h1{color:#1a5c2a}h2{color:#2d7a3a;margin-top:24px}`;
+  html += `h1{color:#1b2f5b}h2{color:#2d457a;margin-top:24px}`;
   html += `ul{column-count:3;column-gap:20px;padding-left:18px}`;
   html += `li{margin-bottom:8px;break-inside:avoid}`;
-  html += `a{color:#1a5c2a;text-decoration:none}a:hover{text-decoration:underline}`;
+  html += `a{color:#1b2f5b;text-decoration:none}a:hover{text-decoration:underline}`;
   html += `@media(max-width:700px){ul{column-count:1}}</style></head><body>`;
   html += `<h1>🗺️ Deals Trend – Full Sitemap</h1>`;
   html += `<p>Total: ${urls.length.toLocaleString()} pages | Generated: ${new Date().toLocaleDateString()}</p>`;

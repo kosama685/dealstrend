@@ -657,7 +657,7 @@ function renderHome() {
     '<section class="hero">',
       '<div class="hero-content">',
         '<span class="eyebrow">🇵🇰 Pakistan\'s #1 Affordable Marketplace</span>',
-        '<h1>Everything <span class="gradient-text">Milaga.</span><br>Sasta <span class="gradient-text">Milaga.</span></h1>',
+        '<h1>Discover <span class="gradient-text">More.</span><br>Save <span class="gradient-text">More.</span></h1>',
         `<p>Discover ${products.length.toLocaleString()} products across ${categories.length} categories. Shop fashion, electronics, beauty, groceries and more – all at the lowest prices in Pakistan.</p>`,
         '<div class="hero-actions">',
           '<a class="primary-btn" href="#/deals">⚡ Shop Flash Deals</a>',

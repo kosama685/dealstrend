@@ -478,7 +478,7 @@ function runAddSample() {
     fp    : 999,
     sp    : 1800,
     bp    : 0,
-    img   : 'https://placehold.co/800x800/1a6b3a/ffffff?text=Sasta+Milaga',
+    img   : 'https://placehold.co/800x800/14213d/ffffff?text=Deals+Trend',
     imgs  : [],
     vids  : [],
     sd    : 'A sample product to test your website setup.',

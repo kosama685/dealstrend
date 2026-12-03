@@ -22,9 +22,9 @@ const ADMIN_EMAIL = 'kosama685@gmail.com';
 const fallbackImg = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
   '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700">' +
   '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
-  '<stop stop-color="#1a5c2a"/><stop offset=".55" stop-color="#2d7a3a"/>' +
+  '<stop stop-color="#1b2f5b"/><stop offset=".55" stop-color="#2d457a"/>' +
   '<stop offset="1" stop-color="#c8a96e"/></linearGradient></defs>' +
-  '<rect width="100%" height="100%" fill="#060e08"/>' +
+  '<rect width="100%" height="100%" fill="#06090e"/>' +
   '<circle cx="720" cy="140" r="230" fill="url(#g)" opacity=".4"/>' +
   '<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" ' +
   'fill="#c8a96e" font-family="Arial" font-size="48" font-weight="900">Deals Trend</text>' +
@@ -607,7 +607,7 @@ function renderHome() {
     '<section class="hero">',
       '<div class="hero-content">',
         '<span class="eyebrow">🇵🇰 Pakistan\'s #1 Affordable Marketplace</span>',
-        '<h1>Everything <span class="gradient-text">Milaga.</span><br>Sasta <span class="gradient-text">Milaga.</span></h1>',
+        '<h1>Discover <span class="gradient-text">More.</span><br>Save <span class="gradient-text">More.</span></h1>',
         `<p>Discover ${products.length.toLocaleString()} products across ${categories.length} categories. Shop fashion, electronics, beauty, groceries and more – all at the lowest prices in Pakistan.</p>`,
         '<div class="hero-actions">',
           '<a class="primary-btn" href="#/deals">⚡ Shop Flash Deals</a>',

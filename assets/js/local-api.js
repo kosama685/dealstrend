@@ -87,7 +87,7 @@
     note.querySelector('a').href = 'https://wa.me/' + num + '?text=' + encodeURIComponent(msg);
   }
   var hcss = document.createElement('style');
-  hcss.textContent = '.sm-hotel-fallback{margin:6px 0 0;font-size:13px;line-height:1.5;color:#4b5563}.sm-hotel-fallback a{color:#128c4a;font-weight:600}.sm-hotel-fallback a:focus-visible{outline:2px solid #128c4a;outline-offset:2px}';
+  hcss.textContent = '.sm-hotel-fallback{margin:6px 0 0;font-size:13px;line-height:1.5;color:#4b5563}.sm-hotel-fallback a{color:#243f7a;font-weight:600}.sm-hotel-fallback a:focus-visible{outline:2px solid #243f7a;outline-offset:2px}';
   document.head.appendChild(hcss);
 
   window.fetch = function (input, init) {

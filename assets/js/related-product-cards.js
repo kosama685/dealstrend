@@ -9,7 +9,7 @@ if(!document.body.classList.contains('sm-page-static')||!document.querySelector(
 const section=Array.from(document.querySelectorAll('main section.section')).find(s=>s.querySelector(':scope > .section-head')&&s.querySelector(':scope > ul.sm-static-links'));
 if(!section)return;
 const list=section.querySelector('ul.sm-static-links');
-const PLACEHOLDER='data:image/svg+xml;charset=UTF-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440"><rect width="440" height="440" fill="#edf6f0"/><rect x="105" y="120" width="230" height="173" rx="15" fill="none" stroke="#6c997d" stroke-width="8"/><path d="m125 260 70-70 60 55 40-30 25 45" fill="none" stroke="#6c997d" stroke-width="8"/><text x="220" y="335" font-size="20" fill="#315841" text-anchor="middle" font-family="Arial">Image unavailable</text></svg>');
+const PLACEHOLDER='data:image/svg+xml;charset=UTF-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440"><rect width="440" height="440" fill="#edf0f6"/><rect x="105" y="120" width="230" height="173" rx="15" fill="none" stroke="#6c7a99" stroke-width="8"/><path d="m125 260 70-70 60 55 40-30 25 45" fill="none" stroke="#6c7a99" stroke-width="8"/><text x="220" y="335" font-size="20" fill="#313d58" text-anchor="middle" font-family="Arial">Image unavailable</text></svg>');
 const cache=new Map();
 function safe(url){try{const u=new URL(url,location.href);return u.origin===location.origin&&/^\/p\/[a-z0-9-]+\.html$/i.test(u.pathname)?u.href:null}catch{return null}}
 function lookup(url){

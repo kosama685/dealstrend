@@ -459,7 +459,7 @@
       var left = budget - fare - hotelTotal;
       var leftLabel = left < 0 ? "Over budget by" : "Budget left for food &amp; activities";
       var leftValue = money(Math.abs(left));
-      out.innerHTML = '<div class="card" style="border-color:#cfe0d5">' +
+      out.innerHTML = '<div class="card" style="border-color:#cfd4e0">' +
         "<h3>" + c.flag + " " + esc(c.city) + " · " + days + " days</h3>" +
         '<p style="margin-bottom:10px">A starting plan built from your brief. Budget figures below are illustrative planning assumptions, not supplier quotes or availability.</p>' +
         '<div class="grid-3" style="margin:14px 0">' +

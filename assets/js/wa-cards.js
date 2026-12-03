@@ -48,7 +48,7 @@
     new MutationObserver(function (list) { list.forEach(function (m) { m.addedNodes.forEach(scan); }); }).observe(document.body, { childList: true, subtree: true });
   }
   var css = document.createElement('style');
-  css.textContent = '.sm-wa-card{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;background:#25d366;color:#fff!important;font:600 13px/1 inherit;text-decoration:none;box-shadow:0 2px 6px rgba(18,140,74,.25);transition:transform .2s cubic-bezier(.34,1.56,.64,1),opacity .2s}' +
+  css.textContent = '.sm-wa-card{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;background:#25d366;color:#fff!important;font:600 13px/1 inherit;text-decoration:none;box-shadow:0 2px 6px rgba(36,63,122,.25);transition:transform .2s cubic-bezier(.34,1.56,.64,1),opacity .2s}' +
     '.sm-wa-card:hover{transform:translateY(-1px)}.sm-wa-card:active{transform:scale(.96)}.sm-wa-card:focus-visible{outline:2px solid #075e54;outline-offset:2px}' +
     '.smqb-actions .sm-wa-card{flex:0 0 auto}.smqb-actions .sm-wa-card span{display:none}.smqb-actions .sm-wa-card{width:36px;padding:0}' +
     '.smhv-card{position:relative}.sm-wa-card--float{position:absolute;top:8px;right:8px;z-index:3;width:36px;padding:0}.sm-wa-card--float span{display:none}';

@@ -140,7 +140,7 @@ async function productPage(cat, pid, given, env, cfg, ctx) {
 <link rel="canonical" href="${esc(canonical)}"><link rel="alternate" hreflang="en" href="${esc(canonical)}"><link rel="alternate" hreflang="x-default" href="${esc(canonical)}">
 <meta property="og:type" content="product"><meta property="og:site_name" content="Deals Trend"><meta property="og:locale" content="en_PK">
 <meta property="og:title" content="${esc(name)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${esc(canonical)}"><meta property="og:image" content="${esc(img)}">
-<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#147A55">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#14213D">
 <link rel="icon" href="${S}/assets/brand/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="${S}/assets/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="${S}/assets/theme/static-bundle.css">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>

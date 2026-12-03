@@ -71,7 +71,7 @@ function smtp_box( $post ) {
 	if ( isset( $_GET['smtp'] ) ) {
 		$msg = array( 'created' => 'Payment link created.', 'emailed' => 'Invoice email sent to the customer.', 'noemail' => 'No customer email on this request: copy the link or send it on WhatsApp.', 'bad' => 'Enter an amount between 1 and 100,000 USD.' )[ sanitize_key( wp_unslash( $_GET['smtp'] ) ) ] ?? '';
 		if ( $msg ) {
-			echo '<p style="background:#EEF7F2;padding:6px 8px;border-radius:6px">' . esc_html( $msg ) . '</p>';
+			echo '<p style="background:#EEF1F6;padding:6px 8px;border-radius:6px">' . esc_html( $msg ) . '</p>';
 		}
 	}
 	foreach ( $orders as $o ) {

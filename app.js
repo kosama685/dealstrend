@@ -24,9 +24,9 @@ const ADMIN_EMAIL = 'kosama685@gmail.com';
 const fallbackImg = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
   '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700">' +
   '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
-  '<stop stop-color="#1a5c2a"/><stop offset=".55" stop-color="#2d7a3a"/>' +
+  '<stop stop-color="#1b2f5b"/><stop offset=".55" stop-color="#2d457a"/>' +
   '<stop offset="1" stop-color="#c8a96e"/></linearGradient></defs>' +
-  '<rect width="100%" height="100%" fill="#060e08"/>' +
+  '<rect width="100%" height="100%" fill="#06090e"/>' +
   '<circle cx="720" cy="140" r="230" fill="url(#g)" opacity=".4"/>' +
   '<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" ' +
   'fill="#c8a96e" font-family="Arial" font-size="48" font-weight="900">Deals Trend</text>' +
@@ -1759,7 +1759,7 @@ function summaryBox(sub, onCheckout, G = []) {
       ${hasLocal ? `<div class="summary-row"><span>Local items</span><b>${PKR.format(sub)}</b></div><div class="summary-row"><span>Local delivery</span><b>${delivery ? PKR.format(delivery) : 'Free'}</b></div>` : ''}
       <div class="summary-row"><span>Global items (estimated)</span><b>${gFmt(gSub())}</b></div>
       <div class="summary-row"><span>Selected global shipping</span><b>${haveShipping ? gFmt(deliveryUsd) : 'Rate to be confirmed'}</b></div>
-      <div class="summary-row" style="border-top:2px solid #cce6d3;margin-top:10px;padding-top:12px"><span><strong>Estimated global total</strong></span><b style="color:#0b6b35;font-size:1.2rem">${haveShipping ? gFmt(gSub() + deliveryUsd) : 'Awaiting carrier quote'}</b></div>
+      <div class="summary-row" style="border-top:2px solid #ccd4e6;margin-top:10px;padding-top:12px"><span><strong>Estimated global total</strong></span><b style="color:#1b2f5b;font-size:1.2rem">${haveShipping ? gFmt(gSub() + deliveryUsd) : 'Awaiting carrier quote'}</b></div>
       <p class="product-meta">Global supplier prices are estimates in USD. ${hasLocal ? 'Local items are separately priced in PKR. ' : ''}Taxes and import duties may apply. Review the converted payable amount before payment.</p></aside>`;
   }
   const C = window.SM_CONFIG || {};
@@ -1807,7 +1807,7 @@ function renderCheckout() {
     ...rows.map(({ item, qty }) => ({ img: img(item), name: item.n, qty, amt: PKR.format(price(item) * qty) })),
     ...G.map(x => ({ img: x.img, name: x.name + (x.vname ? ' · ' + x.vname : ''), qty: x.qty, amt: gFmt(x.unit * x.qty) + ' est.' }))
   ];
-  const HERO = '<svg class="sm-co-hero__art" viewBox="0 0 560 190" fill="none" aria-hidden="true"><path d="M0 150c120-30 260-40 560-6V190H0z" fill="#147A55" opacity=".92"/><path d="M0 162c160-34 330-30 560-4" stroke="#E08A00" stroke-width="6" stroke-linecap="round"/><g fill="#0F5C3F" opacity=".78"><rect x="300" y="64" width="14" height="86"/><path d="M307 30l7 34h-14z"/><rect x="332" y="92" width="38" height="58"/><path d="M332 92q19-34 38 0z"/><rect x="392" y="78" width="10" height="72"/><path d="M397 40l5 38h-10z"/><rect x="420" y="104" width="30" height="46"/><rect x="462" y="86" width="22" height="64"/><path d="M473 52l11 34h-22z"/><rect x="500" y="110" width="40" height="40"/></g><g transform="translate(120 22) rotate(-9)"><path d="M0 40 118 26l44-30c6-4 14-3 14 3 0 3-3 7-8 10l-30 22 26 46-12 4-42-34-52 8-16 14-10-2 6-20-18-6z" fill="#fff" stroke="#147A55" stroke-width="3" stroke-linejoin="round"/></g></svg>';
+  const HERO = '<svg class="sm-co-hero__art" viewBox="0 0 560 190" fill="none" aria-hidden="true"><path d="M0 150c120-30 260-40 560-6V190H0z" fill="#14213D" opacity=".92"/><path d="M0 162c160-34 330-30 560-4" stroke="#FF6B35" stroke-width="6" stroke-linecap="round"/><g fill="#0B1428" opacity=".78"><rect x="300" y="64" width="14" height="86"/><path d="M307 30l7 34h-14z"/><rect x="332" y="92" width="38" height="58"/><path d="M332 92q19-34 38 0z"/><rect x="392" y="78" width="10" height="72"/><path d="M397 40l5 38h-10z"/><rect x="420" y="104" width="30" height="46"/><rect x="462" y="86" width="22" height="64"/><path d="M473 52l11 34h-22z"/><rect x="500" y="110" width="40" height="40"/></g><g transform="translate(120 22) rotate(-9)"><path d="M0 40 118 26l44-30c6-4 14-3 14 3 0 3-3 7-8 10l-30 22 26 46-12 4-42-34-52 8-16 14-10-2 6-20-18-6z" fill="#fff" stroke="#14213D" stroke-width="3" stroke-linejoin="round"/></g></svg>';
   renderApp(`<div class="sm-co">
     <header class="sm-co-hero"><div class="sm-co-hero__txt"><p class="sm-co-hero__k">Secure checkout</p><h1>Complete your order</h1><p class="sm-co-hero__sub">Fast · Secure · Hassle-free</p>
       <ul class="sm-co-badges" role="list"><li>${ico('<path d="M12 3 4.5 6v5.5c0 4.4 3.1 8.2 7.5 9.5 4.4-1.3 7.5-5.1 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/>')}<span><b>Secure payment options</b>PayPal, bank transfer, COD</span></li><li>${ico('<path d="M5 12.5 10 17.5 19 7"/>')}<span><b>Order saved first</b>Nothing is lost</span></li><li>${ico('<path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.3a8.5 8.5 0 1 1 15.4-4.6Z"/>')}<span><b>WhatsApp support</b>Regional teams</span></li></ul></div>${HERO}</header>

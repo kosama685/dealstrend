@@ -47,13 +47,13 @@
  const style=document.createElement('style');
  style.id='sm-cj-card-video-css';
  style.textContent='.sm-card[data-cj-video],.sm-cj-rail-card[data-cj-video]{position:relative}'
- +'.sm-cj-video-button{position:absolute;top:12px;right:12px;z-index:2;display:inline-flex;align-items:center;gap:5px;background:rgba(10,62,32,.94);border:1px solid #fff;border-radius:24px;color:#fff;padding:7px 10px;font:700 12px/1.2 system-ui;cursor:pointer;box-shadow:0 2px 8px #0003}'
+ +'.sm-cj-video-button{position:absolute;top:12px;right:12px;z-index:2;display:inline-flex;align-items:center;gap:5px;background:rgba(16,29,56,.94);border:1px solid #fff;border-radius:24px;color:#fff;padding:7px 10px;font:700 12px/1.2 system-ui;cursor:pointer;box-shadow:0 2px 8px #0003}'
  +'.sm-cj-video-button:focus-visible{outline:3px solid #ffa53b;outline-offset:3px}'
- +'.sm-cj-player{border:0;border-radius:18px;padding:22px;width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;background:#fff;color:#153f27;box-shadow:0 18px 75px #0006}'
+ +'.sm-cj-player{border:0;border-radius:18px;padding:22px;width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;background:#fff;color:#15223f;box-shadow:0 18px 75px #0006}'
  +'.sm-cj-player::backdrop{background:#09261bd9}'
  +'.sm-cj-player header{display:flex;align-items:start;justify-content:space-between;gap:12px;margin-bottom:12px}'
  +'.sm-cj-player header h2{margin:0;font-size:19px;line-height:1.4}'
- +'.sm-cj-player header button{background:#eff5f0;color:#123b29;border:0;border-radius:50%;width:38px;height:38px;cursor:pointer;font-size:24px;flex-shrink:0}'
+ +'.sm-cj-player header button{background:#eff1f5;color:#121f3b;border:0;border-radius:50%;width:38px;height:38px;cursor:pointer;font-size:24px;flex-shrink:0}'
  +'.sm-cj-player video{display:block;width:100%;aspect-ratio:16/9;max-height:65vh;background:#000;border-radius:12px;object-fit:contain}'
  +'.sm-cj-player p{font-size:12px;color:#5b6e61;margin:12px 0 0}'
  +'@media(prefers-reduced-motion:reduce){.sm-cj-video-button{transition:none!important}}';
