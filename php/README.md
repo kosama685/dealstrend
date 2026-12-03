@@ -2,13 +2,13 @@
 
 Shared hosts (especially free ones) limit how many files an account may hold and how large one file may be.
 The static site has about 26,000 files. This package serves the **same pages at the same URLs** from about
-1,100 files:
+850 files:
 
 | In the package | What it is |
 |---|---|
 | `index.php` | Router: finds the requested page in `_pack/` and sends it (gzip when the browser accepts it, ETag/304, 404 page). |
 | `.htaccess` | Sends every request that is not a real file to `index.php`; blocks direct access to `_pack/`. |
-| `_pack/b000.bin …` | All pages and data files, gzip-compressed, split so no file is over 9 MB. |
+| `_pack/b000.bin …` | All pages and data files, gzip-compressed, split so no file is over 9 MB; files over 1 MB compressed get a pack file of their own (`s000.bin` …). |
 | `_pack/b000.php …` | Index for each pack file (path → offset, length, type). |
 | `assets/`, `*.js`, `*.css`, images | Served directly by the web server, unchanged. |
 | `dev-router.php` | Only for a local preview with `php -S`; Apache/LiteSpeed ignore it. |

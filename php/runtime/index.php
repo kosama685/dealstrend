@@ -14,16 +14,16 @@ function dt_meta(): array {
     return $m ??= require PACK_DIR . '/meta.php';
 }
 
-/** Index entry for one packed path: [offset, length, mime, etag] or null. */
+/** Index entry for one packed path: [pack file, offset, length, mime, etag] or null. */
 function dt_lookup(string $key): ?array {
     static $cache = [];
     $b = (int) sprintf('%u', crc32($key)) % dt_meta()['buckets'];
     $idx = $cache[$b] ??= require PACK_DIR . sprintf('/b%03d.php', $b);
-    return isset($idx[$key]) ? [$b, ...$idx[$key]] : null;
+    return $idx[$key] ?? null;
 }
 
 function dt_send(array $hit, int $status = 200): never {
-    [$b, $off, $len, $mime, $etag] = $hit;
+    [$file, $off, $len, $mime, $etag] = $hit;
     $isHtml = str_starts_with($mime, 'text/html');
     header('Content-Type: ' . $mime);
     header('Cache-Control: ' . ($isHtml || $status !== 200 ? 'public, max-age=600' : 'public, max-age=86400'));
@@ -35,7 +35,7 @@ function dt_send(array $hit, int $status = 200): never {
         exit;
     }
     http_response_code($status);
-    $fh = fopen(PACK_DIR . sprintf('/b%03d.bin', $b), 'rb');
+    $fh = fopen(PACK_DIR . '/' . $file . '.bin', 'rb');
     fseek($fh, $off);
     $gz = fread($fh, $len);
     fclose($fh);
