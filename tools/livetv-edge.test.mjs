@@ -26,7 +26,7 @@ test("delivery streams the committed asset with the correct MIME and no legacy W
   );
   assert.match(
     url,
-    /raw\.githubusercontent\.com\/kosama685\/sastamilaga\/main\/assets/,
+    /raw\.githubusercontent\.com\/kosama685\/dealstrend\/main\/assets/,
   );
   assert.match(r.headers.get("Content-Type"), /javascript/);
   assert.equal(await r.text(), "window.test=true");
