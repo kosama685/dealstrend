@@ -6,6 +6,7 @@
  *
  * Output (upload the contents of <out-dir> to public_html):
  *   index.php, .htaccess          router (php/runtime)
+ *   cj-api.php, dt-config.sample.php  live CJ variations and shipping (/api/cj/*); key goes in dt-config.php
  *   assets/ + root static files   served directly by the web server
  *   _pack/b000.bin ... + .php     every page and data file, gzip-compressed, with per-bucket indexes
  *   _pack/meta.php                bucket count and install base path
@@ -22,6 +23,7 @@ if (!$src || !$out || !is_dir($src)) {
 $opt = [];
 foreach (array_slice($argv, 3) as $a) if (preg_match('/^--([a-z-]+)=(.*)$/', $a, $m)) $opt[$m[1]] = $m[2];
 $base = '/' . trim($opt['base'] ?? '', '/');
+$urlBase = $base === '/' ? '' : $base;
 $maxBucket = (int) (($opt['max-bucket-mb'] ?? 9) * 1024 * 1024);
 $src = rtrim(realpath($src), '/\\');
 
@@ -43,6 +45,8 @@ const MIME = ['html' => 'text/html; charset=utf-8', 'htm' => 'text/html; charset
     'css' => 'text/css', 'svg' => 'image/svg+xml', 'webmanifest' => 'application/manifest+json', 'mjs' => 'text/javascript',
     'png' => 'image/png', 'jpg' => 'image/jpeg', 'jpeg' => 'image/jpeg', 'webp' => 'image/webp', 'gif' => 'image/gif',
     'ico' => 'image/x-icon', 'avif' => 'image/avif', 'woff2' => 'font/woff2', 'mp4' => 'video/mp4', 'pdf' => 'application/pdf'];
+
+require __DIR__ . '/cj-rewrite.php';
 
 function rrmdir(string $d): void {
     if (!is_dir($d)) return;
@@ -79,11 +83,13 @@ foreach ($files as $rel) {
     $bytes = filesize("$src/$rel");
     if ((in_array($ext, DIRECT_EXT, true) || str_starts_with($rel, 'assets/')) && $bytes <= DIRECT_MAX) {
         @mkdir(dirname("$out/$rel"), 0755, true);
-        copy("$src/$rel", "$out/$rel");
+        if (in_array($ext, ['js', 'mjs', 'html', 'json'], true)) file_put_contents("$out/$rel", cj_local(file_get_contents("$src/$rel"), $urlBase));
+        else copy("$src/$rel", "$out/$rel");
         $direct++;
         continue;
     }
     $data = file_get_contents("$src/$rel");
+    if (in_array($ext, ['js', 'mjs', 'html', 'htm', 'json'], true)) $data = cj_local($data, $urlBase);
     $raw += strlen($data);
     $mime = MIME[$ext] ?? ((preg_match('//u', $data) && !str_contains($data, "\0")) ? 'text/plain; charset=utf-8' : 'application/octet-stream');
     $packed[$rel] = [gzencode($data, 9), $mime, substr(hash('xxh128', $data), 0, 20)];
@@ -146,6 +152,8 @@ file_put_contents("$out/_pack/meta.php", "<?php\nreturn " . var_export([
 copy(__DIR__ . '/runtime/index.php', "$out/index.php");
 copy(__DIR__ . '/runtime/.htaccess', "$out/.htaccess");
 copy(__DIR__ . '/runtime/dev-router.php', "$out/dev-router.php");
+copy(__DIR__ . '/runtime/cj-api.php', "$out/cj-api.php");
+copy(__DIR__ . '/runtime/dt-config.sample.php', "$out/dt-config.sample.php");
 file_put_contents("$out/_pack/.htaccess", "Require all denied\nDeny from all\n");
 
 $largest = 0;

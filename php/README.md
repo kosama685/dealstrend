@@ -42,6 +42,31 @@ Local preview: `cd ../dealstrend-php && php -S localhost:8000 dev-router.php`, t
 
 ## What this is not
 
-Apart from the global product route, it does not add a database, admin panel, server-side orders or logins: those still run on the shared
+Apart from the global product route, it does not add a database, admin panel, server-side orders or logins (it does add the live CJ endpoints below): those still run on the shared
 Sasta Milaga backends (WordPress REST, Workers, WhatsApp, Formspree), exactly as on the static site.
 Rebuild and re-upload after the catalogue changes; the package is a snapshot of the repository at build time.
+
+## Live CJ variations and shipping
+
+Global product pages, the cart and checkout ask `/api/cj/*` for a product's real variations (colour, size, price,
+photo) and for carrier quotes to the visitor's country. In this package `cj-api.php` answers those calls itself,
+straight from the CJ Dropshipping API; the build points the site's scripts at it (`sastamilaga.com/api/cj` only
+answers its own domain, so on dealstrend.com those calls were refused).
+
+Setup (once, on the server):
+
+1. Copy `dt-config.sample.php` to `dt-config.php` next to `index.php`.
+2. Put your CJ API key in `cj_api_key` (CJ: My CJ → Authorization → API). Never commit `dt-config.php`.
+3. Open `https://dealstrend.com/api/cj/health`: it must show `"key":true,"curl":true,"cacheWritable":true`.
+   PHP needs the curl extension and a writable `_cache/` folder (or set `cache_dir` outside the web root).
+
+| Endpoint | Returns |
+|---|---|
+| `GET /api/cj/variants?pid=` (also `/api/cj/product`) | variations with CJ price and `indicativeRetailUsd` (CJ price × `cj_markup`), cached 6 h |
+| `GET /api/cj/shipping?pid=&vid=&country=&quantity=[&zip=]` | carrier rates for that exact variation, cached 1 h 55 min |
+| `POST /api/cj/shipping` `{country, zip, items:[{pid, vid, sku, qty}]}` | combined cart freight, used at checkout |
+
+CJ allows one request per second per account: calls are queued through a lock file, the access token is reused
+until shortly before it expires, and a failed key is not retried for 5 minutes. Each visitor IP gets
+`cj_ip_limit` live CJ calls per 10 minutes (cached answers do not count). Without a key the endpoints answer
+`503 cj_not_configured` and the pages fall back to "request a quote".

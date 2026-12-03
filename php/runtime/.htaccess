@@ -6,6 +6,8 @@ DirectoryIndex index.php
   RewriteEngine On
   # Pack files are read by index.php only.
   RewriteRule ^_pack/ - [F,L]
+  # Server-side CJ settings and caches are never served.
+  RewriteRule ^(_cache/|dt-config\.php|dt-config\.sample\.php|cj-api\.php) - [F,L]
   # Real files (assets, scripts, icons) are served directly; everything else goes to the router.
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^ index.php [L,QSA]

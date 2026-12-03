@@ -188,17 +188,23 @@ function dt_gpdp(string $rawId, string $slugPart, string $base): never {
 }
 
 $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
-if ($method !== 'GET' && $method !== 'HEAD') {
-    http_response_code(405);
-    header('Allow: GET, HEAD');
-    exit;
-}
-
 $path = rawurldecode((string) parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH));
 $base = rtrim(dt_meta()['base'], '/');                      // '' when installed at the domain root
 if ($base !== '' && str_starts_with($path, $base)) $path = substr($path, strlen($base));
 $key = ltrim($path, '/');
 if (str_contains($key, '..') || str_contains($key, "\0")) { http_response_code(400); exit; }
+
+// Live CJ variations and shipping quotes (cj-api.php; the CJ key stays in dt-config.php on the server).
+if (preg_match('#^api/cj/(health|variants|product|shipping)/?$#', $key, $am)) {
+    require __DIR__ . '/cj-api.php';
+    dtcj_route($am[1], $method);
+}
+
+if ($method !== 'GET' && $method !== 'HEAD') {
+    http_response_code(405);
+    header('Allow: GET, HEAD');
+    exit;
+}
 
 if (preg_match('#^global-shop/p/([A-Za-z0-9-]{1,100})(?:/([^/]*))?/?$#', $key, $gm)) dt_gpdp($gm[1], $gm[2] ?? '', $base);
 
