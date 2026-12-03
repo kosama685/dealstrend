@@ -89,6 +89,22 @@ foreach ($files as $rel) {
     $packed[$rel] = [gzencode($data, 9), $mime, substr(hash('xxh128', $data), 0, 20)];
 }
 
+// Related-product lists for the global product pages (index.php dt_gpdp): first 12 items of each supplier category.
+$manifestJs = @file_get_contents("$src/data/cj/manifest.js");
+if ($manifestJs) {
+    $m = json_decode(substr($manifestJs, strpos($manifestJs, '{'), strrpos($manifestJs, '}') - strpos($manifestJs, '{') + 1), true);
+    $groups = [];
+    foreach ($m['groups'] ?? [] as $g) $groups[$g['n']] = ['n' => $g['n'], 's' => $g['s']];
+    foreach ($m['cats'] ?? [] as $cat) {
+        $js = @file_get_contents("$src/data/cj/c/{$cat['s']}.js");
+        if (!$js || !preg_match('/^SM_CJ_SHARD\("[^"]+",(\[[\s\S]*\])\);\s*$/', $js, $mm)) continue;
+        $rows = array_slice(json_decode($mm[1], true) ?: [], 0, 12);
+        $items = array_map(fn($r) => [strtoupper((string) $r[0]), (string) $r[2], (string) ($r[5] ?? '')], $rows);
+        $json = json_encode(['group' => $groups[$cat['g'] ?? ''] ?? null, 'items' => $items], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+        $packed["_gpdp/related/{$cat['s']}.json"] = [gzencode($json, 9), 'application/json', substr(hash('xxh128', $json), 0, 20)];
+    }
+}
+
 // Large entries get their own pack file; the rest are hashed into buckets.
 $solo = array_filter($packed, fn($p) => strlen($p[0]) >= SOLO_MIN);
 foreach ($solo as $rel => $p) if (strlen($p[0]) > $maxBucket) {

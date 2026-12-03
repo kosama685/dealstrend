@@ -126,6 +126,12 @@ jobs:
           node tools/dealstrend-meta-variant.mjs
           node tools/dealstrend-meta-variant.mjs --check
           git add -u -- p/
+      - name: Deals Trend related categories - semantic links between local and global category pages
+        run: |
+          node --test tools/dealstrend-related-categories.test.mjs
+          node tools/dealstrend-related-categories.mjs
+          node tools/dealstrend-related-categories.mjs --check
+          git add -u -- c/
       - name: Enforce SEO limits - titles up to 60 characters, descriptions 140-160 - on every indexable page
         run: |
           node --test tools/seo-meta-normalize.test.mjs

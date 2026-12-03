@@ -13,7 +13,14 @@ The static site has about 26,000 files. This package serves the **same pages at 
 | `assets/`, `*.js`, `*.css`, images | Served directly by the web server, unchanged. |
 | `dev-router.php` | Only for a local preview with `php -S`; Apache/LiteSpeed ignore it. |
 
-Pages are byte-for-byte identical to the static site (`php/smoke-test.sh` checks a random sample).
+**Global supplier products (451,812)** at `/global-shop/p/<id>/<slug>/` are rendered by `index.php` itself (a PHP port of
+`workers/global-pdp`): name, SKU, category and photo from the packed lookup, breadcrumbs to the real category page,
+8 more products from the same category, and the live price, options and cart loaded in the browser by
+`assets/js/global-pdp.js`. The 573 global category pages link to 115,196 of these URLs; without the PHP route
+they are 404s on any host other than the original Cloudflare setup. They stay `noindex, follow`, as on the original
+site, because each is a supplier snapshot whose price and stock are only confirmed per destination.
+
+Static pages are byte-for-byte identical to the static site (`php/smoke-test.sh` checks a random sample).
 Requires PHP 8.1+ with zlib (enabled on practically every host). No database.
 
 ## Build
@@ -35,6 +42,6 @@ Local preview: `cd ../dealstrend-php && php -S localhost:8000 dev-router.php`, t
 
 ## What this is not
 
-It does not add a database, admin panel, server-side orders or logins: those still run on the shared
+Apart from the global product route, it does not add a database, admin panel, server-side orders or logins: those still run on the shared
 Sasta Milaga backends (WordPress REST, Workers, WhatsApp, Formspree), exactly as on the static site.
 Rebuild and re-upload after the catalogue changes; the package is a snapshot of the repository at build time.
