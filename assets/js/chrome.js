@@ -82,7 +82,7 @@
       location.href = cat ? prefix + '#/category/' + encodeURIComponent(cat) + '?q=' + encodeURIComponent(q.trim()) : prefix + 'search/?q=' + encodeURIComponent(q.trim());
     }, true);
     document.querySelectorAll('[data-gdcs-market]').forEach(function (b) { if (b.tagName === 'BUTTON') b.addEventListener('click', function () { location.href = prefix + '#/language'; }); });
-    if (!window.SMCJSearch && !document.querySelector('script[data-sm-search-index]')) { var ss=document.createElement('script'); ss.src=prefix+'assets/js/search-suggest.js?v=discovery-20261130'; ss.dataset.smSearchIndex='1'; document.head.appendChild(ss); }
+    if (!window.SMCJSearch && !document.querySelector('script[data-sm-search-index]')) { var ss=document.createElement('script'); ss.src=prefix+'assets/js/search-suggest.js?v=discovery-20261203'; ss.dataset.smSearchIndex='1'; document.head.appendChild(ss); }
     /* Cart badge from the shared cart (same storage key as app.js) */
     function badge() {
       try {

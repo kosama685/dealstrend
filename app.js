@@ -639,7 +639,7 @@ function bindEvents() {
 
   /* Load the shared autocomplete and global search index on every app shell. */
   if (!window.SMCJSearch && !document.querySelector('script[data-sm-search-index]')) {
-    const script = document.createElement('script'); script.src = new URL('assets/js/search-suggest.js?v=discovery-20261130', document.baseURI).href; script.dataset.smSearchIndex = '1'; document.head.appendChild(script);
+    const script = document.createElement('script'); script.src = new URL('assets/js/search-suggest.js?v=discovery-20261203', document.baseURI).href; script.dataset.smSearchIndex = '1'; document.head.appendChild(script);
   }
   /* Header search (live theme form): search this catalogue, optionally inside a category */
   $$('form.smh-search, #topSearchForm').forEach(form => {

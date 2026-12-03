@@ -132,6 +132,12 @@ jobs:
           node tools/dealstrend-related-categories.mjs
           node tools/dealstrend-related-categories.mjs --check
           git add -u -- c/
+      - name: Deals Trend local search suggestions - small index so every page suggests Pakistan products
+        run: |
+          node --test tools/build-local-suggest.test.mjs
+          node tools/build-local-suggest.mjs
+          node tools/build-local-suggest.mjs --check
+          git add -A -- data/local-suggest/
       - name: Enforce SEO limits - titles up to 60 characters, descriptions 140-160 - on every indexable page
         run: |
           node --test tools/seo-meta-normalize.test.mjs

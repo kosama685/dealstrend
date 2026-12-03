@@ -9,6 +9,7 @@
   if (window.SMCJSearch) return;
   var SELF = (document.currentScript && document.currentScript.src) || '';
   var BASE = SELF.replace(/assets\/js\/search-suggest\.js.*$/, '') || (location.origin + '/');
+  var PKR = new Intl.NumberFormat('en-PK', { style: 'currency', currency: 'PKR', maximumFractionDigits: 0 });
   var MARGIN = 1.2, USD = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 2 });
   var manP = null, idxP = null, own = new Map(), pend = new Map(), inFlight = new Map();
   var prevShard = window.SM_CJ_SHARD;
@@ -52,7 +53,38 @@
       return next();
     });
   }
-  window.SMCJSearch = { words: words, rank: rank, products: products, manifest: manifest, index: index };
+  window.SMCJSearch = { words: words, rank: rank, products: products, manifest: manifest, index: index, local: function (q, n) { return localProducts(words(q), n || 3); } };
+  /* Local (Pakistan) products on pages without the 20 MB product data (tools/build-local-suggest.mjs):
+     intersect the 3-letter prefix lists of the typed words, then open only the record files of the first hits. */
+  var LS = BASE + 'data/local-suggest/', lsCache = new Map(), CHUNK = 100;
+  var LSTOP = ' for and the with from pcs pack set new size free all one two per you your our its are not can use off out top mix any ';
+  function lsGet(path) { if (!lsCache.has(path)) lsCache.set(path, fetch(LS + path).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })); return lsCache.get(path); }
+  function localProducts(ws, limit) {
+    var keys = ws.filter(function (w) { return w.length >= 3 && LSTOP.indexOf(' ' + w + ' ') < 0; }).map(function (w) { return w.replace(/^-+/, '').slice(0, 3); }).filter(function (k, i, a) { return k.length === 3 && a.indexOf(k) === i; });
+    if (!keys.length) return Promise.resolve([]);
+    return Promise.all(keys.map(function (k) { return lsGet('w/' + encodeURIComponent(k) + '.json'); })).then(function (lists) {
+      if (lists.some(function (l) { return !Array.isArray(l); })) return [];
+      lists.sort(function (a, b) { return a.length - b.length; });
+      var sets = lists.slice(1).map(function (l) { return new Set(l); });
+      var cand = lists[0].filter(function (n) { return sets.every(function (st) { return st.has(n); }); }).slice(0, 60);
+      var out = [], i = 0;
+      function next() {
+        if (out.length >= limit || i >= cand.length) return out;
+        var c = Math.floor(cand[i] / CHUNK);
+        return lsGet('r/' + c + '.json').then(function (recs) {
+          for (; i < cand.length && Math.floor(cand[i] / CHUNK) === c && out.length < limit; i++) {
+            var r = recs && recs[cand[i] % CHUNK]; if (!r) continue;
+            var text = (r[0] + ' ' + r[4]).toLowerCase();
+            if (ws.every(function (w) { return text.indexOf(w) >= 0; })) out.push({ n: r[0], _file: r[1], _price: r[2], img: r[3], id: (/(hhc-\d+)\.html$/.exec(r[1]) || [, ''])[1] });
+          }
+          for (; i < cand.length && Math.floor(cand[i] / CHUNK) === c; i++) { }
+          return next();
+        });
+      }
+      return next();
+    }).catch(function () { return []; });
+  }
+
 
   /* ---------------- dropdown UI ---------------- */
   /* The header main bar and navigation bar are sibling stacking contexts.
@@ -82,6 +114,7 @@
         return BASE + 'global-shop/p/' + encodeURIComponent(id) + '/' + slug + '/';
       },
       lp: function (p) {
+        if (p._file) return BASE + 'p/' + p._file;
         // Search results must link directly to their existing canonical static pages.
         var slug = function (v) { return String(v || '').toLowerCase().trim().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); };
         var file = slug(p.h || p.n || p.id).slice(0, 80).replace(/-+$/, '') + '-' + slug(p.id) + '.html';
@@ -98,9 +131,9 @@
       var html = '';
       if (parts.words && parts.words.length) html += '<h3>Suggestions</h3><ul>' + parts.words.map(function (w) { return '<li><a role="option" id="' + id() + '" href="' + esc(L.search(w)) + '"><span class="i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><span class="t"><b>' + hl(w, ws) + '</b></span></a></li>'; }).join('') + '</ul>';
       if (parts.cats && parts.cats.length) html += '<h3>Global categories</h3><ul>' + parts.cats.map(function (c) { return '<li><a role="option" id="' + id() + '" href="' + esc(L.cat(c.s)) + '"><img src="' + esc(c.img) + '" alt="" width="44" height="44" loading="lazy"><span class="t"><b>' + hl(c.n, ws) + '</b><small>' + c.c.toLocaleString() + ' global products</small></span></a></li>'; }).join('') + '</ul>';
-      if ((!window.SMMarket || window.SMMarket.state().country === 'PK') && parts.local && parts.local.length) html += '<h3>Products in Pakistan</h3><ul>' + parts.local.map(function (p) { var im = p.img || (p.imgs && p.imgs[0]) || '';
+      if (parts.local && parts.local.length) html += '<h3>Products in Pakistan' + (window.SMMarket && window.SMMarket.state().country && window.SMMarket.state().country !== 'PK' ? ' · delivery in Pakistan' : '') + '</h3><ul>' + parts.local.map(function (p) { var im = p.img || (p.imgs && p.imgs[0]) || '';
         // Existing locally stored media for the affected HHC product.
-        if (/3765680/.test(String(p.id) + ' ' + String(p.sku))) im = 'https://sastamilaga.com/wp-content/uploads/2026/10/zellbury-3-piece-embroidered-dhanak-suit-apparel-accessory-92632ca3be-scaled-420x420.webp'; return '<li><a role="option" id="' + id() + '" href="' + esc(L.lp(p)) + '" data-sm-product-id="' + esc(String(p.id || '').replace(/^hhc-/i, '')) + '" data-sm-product-image="' + esc(im) + '"><img src="' + esc(im) + '" alt="" width="44" height="44" loading="lazy"><span class="t"><b>' + hl(p.n, ws) + '</b></span><span class="p">' + esc(window.SMApp.PKR.format(window.SMApp.price(p))) + '</span></a></li>'; }).join('') + '</ul>';
+        if (/3765680/.test(String(p.id) + ' ' + String(p.sku))) im = 'https://sastamilaga.com/wp-content/uploads/2026/10/zellbury-3-piece-embroidered-dhanak-suit-apparel-accessory-92632ca3be-scaled-420x420.webp'; return '<li><a role="option" id="' + id() + '" href="' + esc(L.lp(p)) + '" data-sm-product-id="' + esc(String(p.id || '').replace(/^hhc-/i, '')) + '" data-sm-product-image="' + esc(im) + '"><img src="' + esc(im) + '" alt="" width="44" height="44" loading="lazy"><span class="t"><b>' + hl(p.n, ws) + '</b></span><span class="p">' + esc(p._file ? PKR.format(p._price) : window.SMApp.PKR.format(window.SMApp.price(p))) + '</span></a></li>'; }).join('') + '</ul>';
       if (parts.glob && parts.glob.length) html += '<h3>Global products</h3><ul>' + parts.glob.map(function (h) { var r = h.r; return '<li><a role="option" id="' + id() + '" href="' + esc(L.gp(h.cat, r[0], r[2])) + '"><img src="' + esc(r[5]) + '" alt="" width="44" height="44" loading="lazy" onerror="this.style.visibility=\'hidden\'"><span class="t"><b>' + hl(r[2], ws) + '</b><small>Global item · estimate</small></span><span class="p">' + USD.format((r[3] || 0) * MARGIN) + '</span></a></li>'; }).join('') + '</ul>';
       if (parts.loading) html += '<p class="st" role="status">Searching the global catalogue…</p>';
       else if (!n) html += '<p class="st" role="status">No suggestions yet. Press Enter to search everything.</p>';
@@ -111,7 +144,8 @@
       var q = input.value.trim(), ws = words(q); if (q.length < 2 || !ws.length) { close(); return; }
       var my = ++token, parts = { loading: true };
       var last = ws[ws.length - 1];
-      if (window.SMApp && window.SMApp.products) { try { parts.local = window.SMApp.products.filter(function (p) { return ws.every(function (w) { return p._search.indexOf(w) >= 0; }); }).slice(0, 3); } catch (e) { } }
+      if (window.SMApp && window.SMApp.products && window.SMApp.products.length) { try { parts.local = window.SMApp.products.filter(function (p) { return ws.every(function (w) { return p._search.indexOf(w) >= 0; }); }).slice(0, 3); } catch (e) { } }
+      else localProducts(ws, 3).then(function (l) { if (my !== token || !l.length) return; parts.local = l; paint(q, ws, parts); });
       paint(q, ws, parts);
       Promise.all([manifest(), index()]).then(function (a) {
         if (my !== token) return; var man = a[0], ix = a[1];
