@@ -1,0 +1,28 @@
+name: Build PHP package
+# Builds the low-file-count PHP version of the site (php/README.md) and attaches it as a downloadable zip.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['php/**', '.github/workflows/php-package.yml']
+permissions:
+  contents: read
+concurrency:
+  group: php-package
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build package
+        run: php -d memory_limit=4G php/build.php . "$RUNNER_TEMP/dealstrend-php"
+      - name: Smoke test (routing and byte-exact pages)
+        run: bash php/smoke-test.sh . "$RUNNER_TEMP/dealstrend-php"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dealstrend-php
+          path: ${{ runner.temp }}/dealstrend-php
+          include-hidden-files: true
+          retention-days: 3

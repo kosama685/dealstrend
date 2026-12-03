@@ -1,0 +1,23 @@
+# Deals Trend PHP package (Apache / LiteSpeed)
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Pack files are read by index.php only.
+  RewriteRule ^_pack/ - [F,L]
+  # Real files (assets, scripts, icons) are served directly; everything else goes to the router.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^ index.php [L,QSA]
+  RewriteRule ^$ index.php [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|mjs|woff2|png|jpe?g|webp|gif|svg|ico|avif)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/css application/javascript text/javascript image/svg+xml application/json
+</IfModule>

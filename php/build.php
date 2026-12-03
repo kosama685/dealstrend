@@ -1,0 +1,118 @@
+<?php
+/**
+ * Build the Deals Trend PHP package from a checkout of this repository.
+ *
+ *   php php/build.php <site-dir> <out-dir> [--base=/subfolder] [--max-bucket-mb=9]
+ *
+ * Output (upload the contents of <out-dir> to public_html):
+ *   index.php, .htaccess          router (php/runtime)
+ *   assets/ + root static files   served directly by the web server
+ *   _pack/b000.bin ... + .php     every page and data file, gzip-compressed, with per-bucket indexes
+ *   _pack/meta.php                bucket count and install base path
+ *
+ * Every bucket stays under --max-bucket-mb (default 9) because many free hosts refuse files over 10 MB.
+ */
+declare(strict_types=1);
+
+[$self, $src, $out] = array_pad($argv, 3, null);
+if (!$src || !$out || !is_dir($src)) {
+    fwrite(STDERR, "usage: php php/build.php <site-dir> <out-dir> [--base=/subfolder] [--max-bucket-mb=9]\n");
+    exit(2);
+}
+$opt = [];
+foreach (array_slice($argv, 3) as $a) if (preg_match('/^--([a-z-]+)=(.*)$/', $a, $m)) $opt[$m[1]] = $m[2];
+$base = '/' . trim($opt['base'] ?? '', '/');
+$maxBucket = (int) (($opt['max-bucket-mb'] ?? 9) * 1024 * 1024);
+$src = rtrim(realpath($src), '/\\');
+
+// Never published: build tooling, CI, reports, backups, raw exports, server-side code for other platforms.
+const SKIP_DIRS = ['.git', '.github', 'node_modules', 'tools', 'tests', 'docs', 'reports', 'backup', 'staging',
+    'scripts', 'workers', 'wordpress', 'products-csv', 'server', 'integrations', 'edge', 'apps-script', 'php',
+    'workflows-disabled', '.claude'];
+const SKIP_ROOT_FILES = ['README.md', 'DEALSTREND.md', 'SETUP-GUIDE.md', 'Code.gs', 'app.txt', 'CNAME',
+    'package.json', 'package-lock.json', '.gitignore', '.nojekyll'];
+// Kept as real files so the web server sends them without PHP.
+const DIRECT_EXT = ['css', 'js', 'mjs', 'png', 'jpg', 'jpeg', 'webp', 'gif', 'svg', 'ico', 'avif', 'woff2', 'woff',
+    'ttf', 'mp4', 'webm', 'pdf', 'webmanifest'];
+const MIME = ['html' => 'text/html; charset=utf-8', 'htm' => 'text/html; charset=utf-8', 'json' => 'application/json',
+    'xml' => 'application/xml; charset=utf-8', 'txt' => 'text/plain; charset=utf-8', 'md' => 'text/markdown; charset=utf-8',
+    'csv' => 'text/csv; charset=utf-8', 'm3u' => 'audio/x-mpegurl', 'm3u8' => 'application/vnd.apple.mpegurl',
+    'xsl' => 'text/xsl', 'rss' => 'application/rss+xml', 'atom' => 'application/atom+xml', 'js' => 'text/javascript',
+    'css' => 'text/css', 'svg' => 'image/svg+xml', 'webmanifest' => 'application/manifest+json'];
+
+function rrmdir(string $d): void {
+    if (!is_dir($d)) return;
+    foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator($d, FilesystemIterator::SKIP_DOTS),
+        RecursiveIteratorIterator::CHILD_FIRST) as $f) $f->isDir() ? rmdir($f->getPathname()) : unlink($f->getPathname());
+    rmdir($d);
+}
+
+$files = [];
+$it = new RecursiveIteratorIterator(new RecursiveCallbackFilterIterator(
+    new RecursiveDirectoryIterator($src, FilesystemIterator::SKIP_DOTS),
+    function (SplFileInfo $f) use ($src) {
+        if (!$f->isDir()) return true;
+        $rel = substr($f->getPathname(), strlen($src) + 1);
+        return !in_array($f->getFilename(), SKIP_DIRS, true) && !str_starts_with($rel, '.');
+    }));
+foreach ($it as $f) {
+    $rel = str_replace('\\', '/', substr($f->getPathname(), strlen($src) + 1));
+    if (!str_contains($rel, '/') && (in_array($rel, SKIP_ROOT_FILES, true) || str_starts_with($rel, '.'))) continue;
+    if (str_ends_with($rel, '.php')) continue;                 // no server code from the static tree
+    $files[] = $rel;
+}
+sort($files, SORT_STRING);
+
+if (is_dir($out)) rrmdir($out);
+mkdir("$out/_pack", 0755, true);
+
+// Pack everything that is not served directly.
+$packed = [];
+$direct = 0;
+$raw = 0;
+foreach ($files as $rel) {
+    $ext = strtolower(pathinfo($rel, PATHINFO_EXTENSION));
+    if (in_array($ext, DIRECT_EXT, true) || str_starts_with($rel, 'assets/')) {
+        @mkdir(dirname("$out/$rel"), 0755, true);
+        copy("$src/$rel", "$out/$rel");
+        $direct++;
+        continue;
+    }
+    $data = file_get_contents("$src/$rel");
+    $raw += strlen($data);
+    $mime = MIME[$ext] ?? ((preg_match('//u', $data) && !str_contains($data, "\0")) ? 'text/plain; charset=utf-8' : 'application/octet-stream');
+    $packed[$rel] = [gzencode($data, 9), $mime, substr(hash('xxh128', $data), 0, 20)];
+}
+
+// Choose the bucket count so the largest bucket stays under the per-file limit.
+$total = array_sum(array_map(fn($p) => strlen($p[0]), $packed));
+$buckets = max(16, (int) ceil($total / ($maxBucket * 0.7)));
+for (;; $buckets = (int) ceil($buckets * 1.25)) {
+    $size = array_fill(0, $buckets, 0);
+    foreach ($packed as $rel => $p) $size[(int) sprintf('%u', crc32($rel)) % $buckets] += strlen($p[0]);
+    if (max($size) <= $maxBucket) break;
+}
+
+$bin = [];
+$idx = array_fill(0, $buckets, []);
+for ($b = 0; $b < $buckets; $b++) $bin[$b] = fopen(sprintf('%s/_pack/b%03d.bin', $out, $b), 'wb');
+foreach ($packed as $rel => [$gz, $mime, $etag]) {
+    $b = (int) sprintf('%u', crc32($rel)) % $buckets;
+    $idx[$b][$rel] = [ftell($bin[$b]), strlen($gz), $mime, $etag];
+    fwrite($bin[$b], $gz);
+}
+for ($b = 0; $b < $buckets; $b++) {
+    fclose($bin[$b]);
+    file_put_contents(sprintf('%s/_pack/b%03d.php', $out, $b), "<?php\nreturn " . var_export($idx[$b], true) . ";\n");
+}
+file_put_contents("$out/_pack/meta.php", "<?php\nreturn " . var_export([
+    'buckets' => $buckets, 'base' => $base === '/' ? '' : $base, 'pages' => count($packed), 'built' => gmdate('c'),
+], true) . ";\n");
+copy(__DIR__ . '/runtime/index.php', "$out/index.php");
+copy(__DIR__ . '/runtime/.htaccess', "$out/.htaccess");
+copy(__DIR__ . '/runtime/dev-router.php', "$out/dev-router.php");
+file_put_contents("$out/_pack/.htaccess", "Require all denied\nDeny from all\n");
+
+$count = iterator_count(new RecursiveIteratorIterator(new RecursiveDirectoryIterator($out, FilesystemIterator::SKIP_DOTS)));
+printf("{\"source_files\":%d,\"packed\":%d,\"direct\":%d,\"buckets\":%d,\"raw_mb\":%.1f,\"packed_mb\":%.1f,\"largest_bucket_mb\":%.2f,\"output_files\":%d}\n",
+    count($files), count($packed), $direct, $buckets, $raw / 1048576, $total / 1048576, max($size) / 1048576, $count);
