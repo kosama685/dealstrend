@@ -433,7 +433,7 @@
           section.style.cssText = 'margin-top:20px;padding:18px 20px;border:1px solid #dbe9df;border-radius:16px;background:#f5faf6';
           const count = list.length;
           const noun = count === 1 ? 'option' : 'options';
-          section.innerHTML = '<h2 id="sm-cj-verified-title" style="margin:0 0 8px;font-size:1.15rem;color:#0b3b20">Supplier options verified</h2>'
+          section.innerHTML = '<h2 id="sm-cj-verified-title" style="margin:0 0 8px;font-size:1.15rem;color:#0f5c3f">Supplier options verified</h2>'
             + '<p style="margin:0 0 7px">' + count + ' ' + noun + ' returned by the connected supplier service for this product.</p>'
             + '<p style="margin:0;font-size:.88rem;color:#4c5b52">Choose an option above for its current supplier estimate. Stock, destination-specific shipping and final payable amount require separate confirmation; this is not a stock guarantee.</p>';
           tabs.insertAdjacentElement('afterend', section);

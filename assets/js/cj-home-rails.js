@@ -58,7 +58,7 @@
   .sm-cj-order-buttons .sm-cj-add{min-height:46px;padding:10px 14px;line-height:1.35}.sm-cj-order-buttons .sm-cj-add:disabled{opacity:.58;cursor:wait}
   .sm-cj-order-buttons .sm-cj-wa{display:flex;align-items:center;justify-content:center;gap:8px;background:#128c49;color:#fff!important;text-decoration:none;border-radius:30px;padding:10px 12px;min-height:46px;font-size:13px;font-weight:800}
   .sm-cj-order-detail-link{font-weight:700;font-size:13px;color:#116e3c;text-decoration:underline;text-underline-offset:3px}
-  .sm-cj-order-dialog :is(button,a,select,input):focus-visible{outline:3px solid #ff8a00;outline-offset:3px}
+  .sm-cj-order-dialog :is(button,a,select,input):focus-visible{outline:3px solid #e08a00;outline-offset:3px}
   .sm-cj-card-actions .sm-cj-wa svg{width:18px;height:18px}.sm-cj-card-actions .sm-cj-wa{min-width:39px;min-height:39px}
   @media(max-width:650px){#sm-cj-order-dialog.sm-cj-order-dialog{width:calc(100vw - 16px);max-height:calc(100dvh - 16px);border-radius:16px}#sm-cj-order-dialog .sm-cj-order-layout{grid-template-columns:minmax(0,1fr);gap:12px}.sm-cj-order-image-zoom{aspect-ratio:16/10;max-height:240px}#sm-cj-order-dialog .sm-cj-order-shell{padding:16px}.sm-cj-order-gallery-note{font-size:11px!important}#sm-cj-order-dialog .sm-cj-order-buttons{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
   @media(max-width:390px){#sm-cj-order-dialog .sm-cj-order-buttons{grid-template-columns:minmax(0,1fr)}}

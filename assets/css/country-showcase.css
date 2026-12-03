@@ -4,7 +4,7 @@
 .sml *{box-sizing:border-box}
 .sml .sml-wrap{max-width:1440px;margin-inline:auto;padding:0 clamp(16px,2.2vw,32px) 20px}
 .sml .sml-crumbs{padding:15px 0 8px;font-size:.875rem}
-.sml a:focus-visible,.sml button:focus-visible,.sml input:focus-visible,.sml select:focus-visible{outline:3px solid #ff8a00;outline-offset:3px}
+.sml a:focus-visible,.sml button:focus-visible,.sml input:focus-visible,.sml select:focus-visible{outline:3px solid #e08a00;outline-offset:3px}
 .sml .sml-card{border:1px solid var(--smx-line);border-radius:13px;box-shadow:none}
 .sml .sml-hero.smx-scenic{position:relative;isolation:isolate;padding:0;min-height:360px;margin:0 0 16px;border-radius:13px;overflow:hidden;background:#eaf5ee;box-shadow:none}
 .sml .smx-scenic:after,.sml .smx-scenic:before{display:none}

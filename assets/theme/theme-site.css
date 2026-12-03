@@ -2,24 +2,24 @@
    Logical properties throughout so the Urdu (RTL) layout mirrors correctly. */
 
 :root {
-	--sm-green: var(--wp--preset--color--green, #0F7A3B);
-	--sm-green-deep: var(--wp--preset--color--green-deep, #0B5E2E);
-	--sm-teal: var(--wp--preset--color--teal, #0B3B20);
-	--sm-gold: var(--wp--preset--color--gold, #FF8A00);
+	--sm-green: var(--wp--preset--color--green, #147A55);
+	--sm-green-deep: var(--wp--preset--color--green-deep, #0F5C3F);
+	--sm-teal: var(--wp--preset--color--teal, #0F5C3F);
+	--sm-gold: var(--wp--preset--color--gold, #E08A00);
 	--sm-gold-soft: var(--wp--preset--color--gold-soft, #FFF0DC);
-	--sm-mint: var(--wp--preset--color--mint, #EAF6EE);
+	--sm-mint: var(--wp--preset--color--mint, #EEF7F2);
 	--sm-mint-soft: var(--wp--preset--color--mint-soft, #F4FBF6);
 	--sm-blush: var(--wp--preset--color--blush, #FBE9E1);
-	--sm-ink: var(--wp--preset--color--charcoal, #1E1E1E);
-	--sm-ink-soft: var(--wp--preset--color--ink-soft, #55605B);
-	--sm-line: var(--wp--preset--color--line, #E2E8E4);
+	--sm-ink: var(--wp--preset--color--charcoal, #14211B);
+	--sm-ink-soft: var(--wp--preset--color--ink-soft, #5B6B62);
+	--sm-line: var(--wp--preset--color--line, #E3E9E5);
 	--sm-gray: var(--wp--preset--color--gray, #F4F6F8);
-	--sm-sale: var(--wp--preset--color--sale, #C2412D);
+	--sm-sale: var(--wp--preset--color--sale, #C0392B);
 	--sm-r-s: 8px;
 	--sm-r-m: 14px;
 	--sm-r-l: 22px;
-	--sm-shadow: var(--wp--preset--shadow--card, 0 6px 18px -8px rgba(11, 59, 32,.14));
-	--sm-shadow-lift: var(--wp--preset--shadow--lift, 0 18px 40px -16px rgba(11, 59, 32,.28));
+	--sm-shadow: var(--wp--preset--shadow--card, 0 6px 18px -8px rgba(15,92,63,.14));
+	--sm-shadow-lift: var(--wp--preset--shadow--lift, 0 18px 40px -16px rgba(15,92,63,.28));
 	--sm-wide: 1280px;
 	--sm-gutter: clamp(16px, 4vw, 40px);
 	--sm-ease: cubic-bezier(.2, .7, .2, 1);
@@ -59,7 +59,7 @@ body.lang-ur .sm-head__link .sm-ico, body.lang-ur .sm-btn .sm-ico:last-child { t
 	background: var(--sm-green); color: #fff; font: 700 .9375rem/1 var(--wp--preset--font-family--display);
 	text-decoration: none; cursor: pointer; transition: background-color .2s, transform .2s var(--sm-ease), box-shadow .2s;
 }
-.sm-btn:hover { background: var(--sm-green-deep); color: #fff; text-decoration: none; transform: translateY(-1px); box-shadow: 0 8px 18px -10px rgba(15, 122, 59,.7); }
+.sm-btn:hover { background: var(--sm-green-deep); color: #fff; text-decoration: none; transform: translateY(-1px); box-shadow: 0 8px 18px -10px rgba(20,122,85,.7); }
 .sm-btn:active { transform: translateY(0); box-shadow: none; }
 .sm-btn--ghost { background: #fff; color: var(--sm-teal); border-color: var(--sm-line); }
 .sm-btn--ghost:hover { background: var(--sm-mint-soft); color: var(--sm-teal); border-color: var(--sm-green); box-shadow: none; }
@@ -82,7 +82,7 @@ body.lang-ur .sm-head__link .sm-ico, body.lang-ur .sm-btn .sm-ico:last-child { t
 .sm-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); backdrop-filter: saturate(1.4) blur(10px); border-block-end: 1px solid transparent; transition: border-color .2s, box-shadow .2s; }
 .admin-bar .sm-header { top: 32px; }
 @media (max-width: 782px) { .admin-bar .sm-header { top: 0; } }
-.sm-header.is-stuck { border-color: var(--sm-line); box-shadow: 0 6px 20px -16px rgba(11, 59, 32,.4); }
+.sm-header.is-stuck { border-color: var(--sm-line); box-shadow: 0 6px 20px -16px rgba(15,92,63,.4); }
 .sm-header__inner { max-width: var(--sm-wide); margin-inline: auto; padding: .75rem var(--sm-gutter); display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: clamp(.75rem, 2vw, 2rem); min-height: 76px; }
 
 .sm-logo { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--sm-teal); }
@@ -113,7 +113,7 @@ body.lang-ur .sm-header .wp-block-navigation-item__content::after { --sm-origin:
 .sm-header-tools { display: flex; align-items: center; gap: .75rem; justify-content: flex-end; }
 .sm-search { position: relative; display: flex; align-items: center; width: clamp(180px, 22vw, 320px); }
 .sm-search input { width: 100%; height: 44px; padding-inline: 1.1rem 2.75rem; border: 1px solid var(--sm-line); background: var(--sm-gray); border-radius: 999px; font: inherit; font-size: .9rem; color: var(--sm-ink); transition: border-color .2s, background-color .2s; }
-.sm-search input:focus { outline: none; background: #fff; border-color: var(--sm-green); box-shadow: 0 0 0 3px rgba(15, 122, 59,.12); }
+.sm-search input:focus { outline: none; background: #fff; border-color: var(--sm-green); box-shadow: 0 0 0 3px rgba(20,122,85,.12); }
 .sm-search button { position: absolute; inset-inline-end: 4px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: var(--sm-green); color: #fff; display: grid; place-items: center; cursor: pointer; }
 .sm-search button:hover { background: var(--sm-green-deep); }
 .sm-tools { display: flex; align-items: center; gap: .25rem; }
@@ -125,7 +125,7 @@ body.lang-ur .sm-header .wp-block-navigation-item__content::after { --sm-origin:
 .sm-lang { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--sm-gray); border: 1px solid var(--sm-line); margin-inline-end: .25rem; }
 .sm-lang a { padding: .3rem .65rem; border-radius: 999px; font-size: .8125rem; font-weight: 700; color: var(--sm-ink-soft); text-decoration: none; line-height: 1.2; }
 .sm-lang a[lang="ur"] { font-family: var(--wp--preset--font-family--urdu-body); font-size: .875rem; }
-.sm-lang a[aria-current="true"] { background: #fff; color: var(--sm-green); box-shadow: 0 1px 3px rgba(11, 59, 32,.15); }
+.sm-lang a[aria-current="true"] { background: #fff; color: var(--sm-green); box-shadow: 0 1px 3px rgba(15,92,63,.15); }
 .sm-lang a:hover { color: var(--sm-green); text-decoration: none; }
 
 @media (max-width: 1080px) {
@@ -200,10 +200,10 @@ body.lang-ur .is-style-sm-eyebrow, body.lang-ur .sm-eyebrow { letter-spacing: 0;
 
 /* ---------- Hero ---------- */
 .sm-hero { position: relative; overflow: hidden; border-radius: var(--sm-r-l); background:
-	radial-gradient(120% 90% at 85% 10%, rgba(255, 138, 0,.16), transparent 55%),
+	radial-gradient(120% 90% at 85% 10%, rgba(224,138,0,.16), transparent 55%),
 	linear-gradient(135deg, #E6F3EC 0%, #F3F9F5 55%, #FDFBF4 100%);
 	isolation: isolate; }
-.sm-hero::before { content: ""; position: absolute; inset-inline-end: -12%; inset-block-end: -40%; width: 70%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(15, 122, 59,.10), transparent 65%); z-index: -1; }
+.sm-hero::before { content: ""; position: absolute; inset-inline-end: -12%; inset-block-end: -40%; width: 70%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(20,122,85,.10), transparent 65%); z-index: -1; }
 .sm-logo__tag { white-space: normal; max-width: 220px; line-height: 1.5; }
 @media (max-width: 1399px) { .sm-header .sm-logo__tag { display: none; } }
 .sm-hero h1 { font-size: clamp(2.3rem, 4vw, 3.5rem); letter-spacing: -0.03em; line-height: 1.04; margin-block: 0 1rem; color: var(--sm-teal); text-wrap: balance; }
@@ -214,7 +214,7 @@ body.lang-ur .sm-hero h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); line-height:
 .sm-stack { position: relative; width: 100%; height: 100%; min-height: inherit; perspective: 1200px; }
 .sm-stack__card { position: absolute; display: grid; width: 40%; background: #fff; border-radius: 18px; padding: 10px 10px 12px; box-shadow: var(--sm-shadow-lift); text-decoration: none; color: var(--sm-ink); transition: transform .5s var(--sm-ease), box-shadow .3s; will-change: transform; }
 .sm-stack__card img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: var(--sm-gray); }
-.sm-stack__card:hover { text-decoration: none; box-shadow: 0 30px 60px -24px rgba(11, 59, 32,.45); z-index: 5; }
+.sm-stack__card:hover { text-decoration: none; box-shadow: 0 30px 60px -24px rgba(15,92,63,.45); z-index: 5; }
 .sm-stack__meta { display: grid; gap: .15rem; padding: .6rem .25rem 0; }
 .sm-stack__name { font-size: .8125rem; font-weight: 600; line-height: 1.3; color: var(--sm-teal); }
 .sm-stack__price { font: 800 .9375rem/1.2 var(--wp--preset--font-family--display); color: var(--sm-green); }
@@ -223,7 +223,7 @@ body.lang-ur .sm-hero h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); line-height:
 .sm-stack__card--2 { inset-inline-start: 28%; inset-block-start: 0; --r: 3deg; transform: rotate(var(--r)); z-index: 2; width: 44%; }
 .sm-stack__card--3 { inset-inline-start: 58%; inset-block-start: 26%; --r: 8deg; transform: rotate(var(--r)); width: 38%; }
 .sm-stack__name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.sm-stack__seal { position: absolute; inset-inline-end: 6%; inset-block-end: 4%; z-index: 4; width: 104px; height: 104px; border-radius: 50%; background: var(--sm-gold); color: var(--sm-teal); display: grid; place-content: center; text-align: center; font: 700 .8125rem/1.1 var(--wp--preset--font-family--display); text-transform: uppercase; letter-spacing: .1em; box-shadow: 0 14px 30px -12px rgba(255, 138, 0,.8); transform: rotate(-12deg); }
+.sm-stack__seal { position: absolute; inset-inline-end: 6%; inset-block-end: 4%; z-index: 4; width: 104px; height: 104px; border-radius: 50%; background: var(--sm-gold); color: var(--sm-teal); display: grid; place-content: center; text-align: center; font: 700 .8125rem/1.1 var(--wp--preset--font-family--display); text-transform: uppercase; letter-spacing: .1em; box-shadow: 0 14px 30px -12px rgba(224,138,0,.8); transform: rotate(-12deg); }
 .sm-stack__seal b { display: block; font-size: 1.05rem; letter-spacing: .04em; }
 body.lang-ur .sm-stack__seal { letter-spacing: 0; font-family: var(--wp--preset--font-family--urdu-body); }
 @media (max-width: 781px) {
@@ -297,7 +297,7 @@ body.lang-ur .sm-card__store { letter-spacing: 0; text-transform: none; }
 .sm-promo--mint { background: linear-gradient(140deg, #DCEFE5, #F2F8F4); }
 .sm-promo--blush { background: linear-gradient(140deg, #F9E1D6, #FDF3EE); }
 .sm-promo--gold { background: linear-gradient(140deg, #F3E5B8, #FBF6E6); }
-.sm-promo--teal { background: linear-gradient(140deg, #0B3B20, #145452); color: #fff; }
+.sm-promo--teal { background: linear-gradient(140deg, #0F5C3F, #145452); color: #fff; }
 .sm-promo--teal .sm-promo__title, .sm-promo--teal .sm-eyebrow { color: #fff; }
 .sm-promo--teal .sm-promo__text { color: #CFE3DA; }
 .sm-promo__title { margin: 0 0 .5rem; font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.1; color: var(--sm-teal); }
@@ -324,7 +324,7 @@ body.lang-ur .sm-card__store { letter-spacing: 0; text-transform: none; }
 
 /* ---------- CTA band ---------- */
 .sm-cta { position: relative; overflow: hidden; border-radius: var(--sm-r-l); background: var(--sm-teal); color: #E4F0EA; padding: clamp(2rem, 5vw, 3.5rem); isolation: isolate; }
-.sm-cta::after { content: ""; position: absolute; inset-inline-end: -8%; inset-block-start: -50%; width: 46%; aspect-ratio: 1; border-radius: 50%; border: 2px solid rgba(255, 138, 0,.35); box-shadow: 0 0 0 40px rgba(255, 138, 0,.06), 0 0 0 90px rgba(255, 138, 0,.04); z-index: -1; }
+.sm-cta::after { content: ""; position: absolute; inset-inline-end: -8%; inset-block-start: -50%; width: 46%; aspect-ratio: 1; border-radius: 50%; border: 2px solid rgba(224,138,0,.35); box-shadow: 0 0 0 40px rgba(224,138,0,.06), 0 0 0 90px rgba(224,138,0,.04); z-index: -1; }
 .sm-cta h2 { color: #fff; }
 .sm-cta h2 em { font-style: normal; color: var(--sm-gold); }
 .sm-cta .wp-block-button__link { background: var(--sm-gold); color: var(--sm-teal); }
@@ -371,7 +371,7 @@ body.lang-ur .sm-filter summary { font-family: var(--wp--preset--font-family--ur
 .sm-filter__price { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-block-start: .6rem; }
 .sm-filter__price label span { display: block; font-size: .75rem; color: var(--sm-ink-soft); margin-block-end: .2rem; }
 .sm-filter input[type="number"], .sm-sort select, .sm-form input, .sm-form textarea { width: 100%; min-height: 42px; padding: .5rem .75rem; border: 1px solid var(--sm-line); border-radius: 10px; font: inherit; font-size: .9rem; background: #fff; color: var(--sm-ink); }
-.sm-filter input:focus, .sm-sort select:focus, .sm-form input:focus, .sm-form textarea:focus { outline: none; border-color: var(--sm-green); box-shadow: 0 0 0 3px rgba(15, 122, 59,.12); }
+.sm-filter input:focus, .sm-sort select:focus, .sm-form input:focus, .sm-form textarea:focus { outline: none; border-color: var(--sm-green); box-shadow: 0 0 0 3px rgba(20,122,85,.12); }
 .sm-filter__quick { display: flex; flex-wrap: wrap; gap: .35rem; margin-block-start: .6rem; }
 .sm-filter__quick a { padding: .3rem .6rem; border-radius: 999px; border: 1px solid var(--sm-line); font-size: .75rem; color: var(--sm-teal); text-decoration: none; }
 .sm-filter__quick a:hover { border-color: var(--sm-green); color: var(--sm-green); }
@@ -461,7 +461,7 @@ body.lang-ur .sm-filter summary { font-family: var(--wp--preset--font-family--ur
 .woocommerce-message .button, .woocommerce-info .button { order: 2; padding: .5rem 1rem; border-radius: 999px; background: var(--sm-green); color: #fff; font-weight: 700; font-size: .8125rem; text-decoration: none; }
 
 /* Sticky buy bar on phones */
-.sm-buybar { position: fixed; inset-inline: 0; inset-block-end: 0; z-index: 60; display: none; align-items: center; gap: .75rem; padding: .6rem var(--sm-gutter) calc(.6rem + env(safe-area-inset-bottom)); background: #fff; border-block-start: 1px solid var(--sm-line); box-shadow: 0 -10px 30px -20px rgba(11, 59, 32,.5); transform: translateY(110%); transition: transform .3s var(--sm-ease); }
+.sm-buybar { position: fixed; inset-inline: 0; inset-block-end: 0; z-index: 60; display: none; align-items: center; gap: .75rem; padding: .6rem var(--sm-gutter) calc(.6rem + env(safe-area-inset-bottom)); background: #fff; border-block-start: 1px solid var(--sm-line); box-shadow: 0 -10px 30px -20px rgba(15,92,63,.5); transform: translateY(110%); transition: transform .3s var(--sm-ease); }
 .sm-buybar.is-visible { transform: none; }
 .sm-buybar__price { font: 800 1.1rem/1.1 var(--wp--preset--font-family--display); color: var(--sm-green); white-space: nowrap; }
 .sm-buybar__price del { display: none; }
@@ -553,7 +553,7 @@ body.lang-ur .sm-mega__btn { font-family: var(--wp--preset--font-family--urdu-bo
 .sm-mega__burger i:nth-child(2) { width: 10px; }
 .sm-mega__chev { transition: transform .2s; }
 .sm-mega__btn[aria-expanded="true"] .sm-mega__chev { transform: rotate(180deg); }
-.sm-mega__panel { position: absolute; inset-inline: 0; inset-block-start: 100%; z-index: 60; background: #fff; border-block-start: 1px solid var(--sm-line); box-shadow: 0 30px 60px -30px rgba(11, 59, 32,.45); animation: sm-drop .2s var(--sm-ease); }
+.sm-mega__panel { position: absolute; inset-inline: 0; inset-block-start: 100%; z-index: 60; background: #fff; border-block-start: 1px solid var(--sm-line); box-shadow: 0 30px 60px -30px rgba(15,92,63,.45); animation: sm-drop .2s var(--sm-ease); }
 .sm-mega__panel[hidden] { display: none; }
 @keyframes sm-drop { from { opacity: 0; transform: translateY(-6px); } }
 .sm-mega__inner { max-width: var(--sm-wide); margin-inline: auto; padding: 1.25rem var(--sm-gutter) 1.5rem; display: grid; grid-template-columns: 280px 1fr; gap: 1.5rem; max-height: min(70vh, 620px); }
@@ -582,18 +582,18 @@ body.lang-ur .sm-mega__tab svg { transform: scaleX(-1); }
 .sm-appbar, .sm-sheet { display: none; }
 @media (max-width: 900px) {
 	body { padding-block-end: calc(68px + env(safe-area-inset-bottom)); }
-	.sm-appbar { position: fixed; z-index: 800; inset-inline: 0; inset-block-end: 0; display: grid; grid-template-columns: repeat(5, 1fr); align-items: end; height: calc(66px + env(safe-area-inset-bottom)); padding-block-end: env(safe-area-inset-bottom); align-items: stretch; background: rgba(255,255,255,.97); backdrop-filter: saturate(1.4) blur(12px); border-block-start: 1px solid var(--sm-line); box-shadow: 0 -8px 30px -18px rgba(11, 59, 32,.35); }
+	.sm-appbar { position: fixed; z-index: 800; inset-inline: 0; inset-block-end: 0; display: grid; grid-template-columns: repeat(5, 1fr); align-items: end; height: calc(66px + env(safe-area-inset-bottom)); padding-block-end: env(safe-area-inset-bottom); align-items: stretch; background: rgba(255,255,255,.97); backdrop-filter: saturate(1.4) blur(12px); border-block-start: 1px solid var(--sm-line); box-shadow: 0 -8px 30px -18px rgba(15,92,63,.35); }
 	.sm-appbar__item { position: relative; display: grid; justify-items: center; align-content: center; gap: 4px; height: 66px; padding-block: 0; border: 0; background: none; color: var(--sm-ink-soft); font: 600 .6875rem/1 var(--wp--preset--font-family--body); text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 	body.lang-ur .sm-appbar__item { font-family: var(--wp--preset--font-family--urdu-body); font-size: .75rem; }
 	.sm-appbar__item:hover { text-decoration: none; color: var(--sm-green); }
 	.sm-appbar__item[aria-current="page"], .sm-appbar__item[aria-expanded="true"] { color: var(--sm-green); }
 	.sm-appbar__item[aria-current="page"]::before { content: ""; position: absolute; inset-block-start: 0; width: 28px; height: 3px; border-radius: 0 0 3px 3px; background: var(--sm-green); }
 	.sm-appbar__search { padding-block-start: 0; }
-	.sm-appbar__orb { display: grid; place-items: center; width: 52px; height: 52px; margin-block-start: -26px; border-radius: 50%; color: #fff; background: radial-gradient(circle at 30% 25%, #149065, var(--sm-green) 55%, var(--sm-teal)); box-shadow: 0 10px 22px -8px rgba(15, 122, 59,.8), 0 0 0 5px #fff; }
+	.sm-appbar__orb { display: grid; place-items: center; width: 52px; height: 52px; margin-block-start: -26px; border-radius: 50%; color: #fff; background: radial-gradient(circle at 30% 25%, #149065, var(--sm-green) 55%, var(--sm-teal)); box-shadow: 0 10px 22px -8px rgba(20,122,85,.8), 0 0 0 5px #fff; }
 	.sm-appbar__cart { position: relative; }
 	.sm-appbar__cart .sm-cart-count { inset-block-start: -6px; inset-inline-end: -10px; }
 	.sm-sheet:not([hidden]) { display: block; position: fixed; inset: 0; z-index: 990; }
-	.sm-sheet__scrim { position: absolute; inset: 0; background: rgba(11, 59, 32,.45); animation: smai-fade .2s; }
+	.sm-sheet__scrim { position: absolute; inset: 0; background: rgba(15,92,63,.45); animation: smai-fade .2s; }
 	.sm-sheet__panel { position: absolute; inset-inline: 0; inset-block-end: 0; max-height: 86vh; display: flex; flex-direction: column; background: #fff; border-radius: 24px 24px 0 0; padding-block-end: env(safe-area-inset-bottom); animation: sm-sheet-up .28s var(--sm-ease); }
 	@keyframes sm-sheet-up { from { transform: translateY(100%); } }
 	.sm-sheet__grip { width: 44px; height: 5px; border-radius: 5px; background: var(--sm-line); margin: .6rem auto .2rem; }

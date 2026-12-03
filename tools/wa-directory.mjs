@@ -33,10 +33,10 @@ export function waDirectory(variant) {
 
 export const WA_CSS = `
 /* Phone and WhatsApp worldwide (footer band + contact page) */
-.smwa{--smwa-g:var(--sm-brand-green,#0F7A3B);--smwa-o:var(--sm-brand-orange,#FF8A00);--smwa-deep:var(--sm-brand-deep,#0B3B20);--smwa-light:var(--sm-brand-light,#EAF6EE);font-size:15px;line-height:1.5}
+.smwa{--smwa-g:var(--sm-brand-green,#147A55);--smwa-o:var(--sm-brand-orange,#E08A00);--smwa-deep:var(--sm-brand-deep,#0F5C3F);--smwa-light:var(--sm-brand-light,#EEF7F2);font-size:15px;line-height:1.5}
 .smwa *{box-sizing:border-box}
 .smwa__head{display:flex;align-items:center;gap:1rem;margin:0 0 1.25rem}
-.smwa__badge{flex:none;display:grid;place-items:center;width:3.4rem;height:3.4rem;border-radius:50%;background:var(--smwa-g);color:#fff;box-shadow:0 6px 18px -6px rgba(15,122,59,.55),0 2px 4px rgba(11,59,32,.2)}
+.smwa__badge{flex:none;display:grid;place-items:center;width:3.4rem;height:3.4rem;border-radius:50%;background:var(--smwa-g);color:#fff;box-shadow:0 6px 18px -6px rgba(20,122,85,.55),0 2px 4px rgba(15,92,63,.2)}
 .smwa__head h2{margin:0;font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.15;letter-spacing:-.03em;font-weight:800}
 .smwa__head h2 em{font-style:normal;color:var(--smwa-o)}
 .smwa__head p{margin:.3rem 0 0;max-width:62ch;opacity:.85}
@@ -56,17 +56,17 @@ export const WA_CSS = `
 .smwa__card.is-mine::after{content:"Your team";position:absolute;top:.55rem;right:.7rem;padding:.1rem .5rem;border-radius:999px;background:var(--smwa-o);color:#1d1200;font-size:.68rem;font-weight:700}
 .smwa__card:hover{transform:translateY(-2px)}
 /* footer band: deep theme green, glass cards */
-.smwa--footer{position:relative;padding:2.2rem 0;color:#eaf6ee;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0)),radial-gradient(900px 260px at 8% 0,rgba(255,138,0,.10),transparent 60%);border-top:1px solid rgba(255,255,255,.12)}
+.smwa--footer{position:relative;padding:2.2rem 0;color:#eef7f2;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0)),radial-gradient(900px 260px at 8% 0,rgba(224,138,0,.10),transparent 60%);border-top:1px solid rgba(255,255,255,.12)}
 .smwa--footer .smwa__head h2{color:#fff}
 .smwa--footer .smwa__card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 24px -14px rgba(0,0,0,.6)}
-.smwa--footer .smwa__card:hover{box-shadow:0 16px 30px -14px rgba(0,0,0,.7),0 0 0 1px rgba(255,138,0,.35)}
+.smwa--footer .smwa__card:hover{box-shadow:0 16px 30px -14px rgba(0,0,0,.7),0 0 0 1px rgba(224,138,0,.35)}
 .smwa--footer .smwa__ph{color:#7fe0a6}
 .smwa--footer .smwa__num{color:#fff}
 /* contact page panel: light mint card, theme green */
-.smwa--page{padding:clamp(1.1rem,3vw,2rem);margin:0 0 2rem;border-radius:20px;color:#14291d;background:radial-gradient(700px 220px at 100% 0,rgba(255,138,0,.10),transparent 60%),linear-gradient(180deg,#fff,var(--smwa-light));border:1px solid rgba(15,122,59,.18);box-shadow:0 24px 40px -28px rgba(11,59,32,.45),0 2px 6px rgba(11,59,32,.08)}
+.smwa--page{padding:clamp(1.1rem,3vw,2rem);margin:0 0 2rem;border-radius:20px;color:#14291d;background:radial-gradient(700px 220px at 100% 0,rgba(224,138,0,.10),transparent 60%),linear-gradient(180deg,#fff,var(--smwa-light));border:1px solid rgba(20,122,85,.18);box-shadow:0 24px 40px -28px rgba(15,92,63,.45),0 2px 6px rgba(15,92,63,.08)}
 .smwa--page .smwa__head h2{color:var(--smwa-deep)}
-.smwa--page .smwa__card{background:#fff;border:1px solid rgba(15,122,59,.14);box-shadow:0 10px 22px -16px rgba(11,59,32,.5)}
-.smwa--page .smwa__card:hover{box-shadow:0 16px 28px -16px rgba(11,59,32,.55)}
+.smwa--page .smwa__card{background:#fff;border:1px solid rgba(20,122,85,.14);box-shadow:0 10px 22px -16px rgba(15,92,63,.5)}
+.smwa--page .smwa__card:hover{box-shadow:0 16px 28px -16px rgba(15,92,63,.55)}
 /* specificity: the page and footer themes style links and h2 inside their containers */
 .smwa .smwa__btn,.smwa .smwa__btn:visited{color:#fff;text-decoration:none}
 .smwa .smwa__btn span{color:#fff;font-weight:600;text-transform:none;letter-spacing:0}

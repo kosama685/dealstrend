@@ -1,5 +1,5 @@
-/* Deals Trend landing pages. Uses the site tokens (green #0F7A3B, orange #FF8A00, mint #EAF6EE). Only transform/opacity are animated. */
-.sml{--g:#0F7A3B;--gd:#0B5E2E;--t:#0B3B20;--o:#FF8A00;--os:#FFF0DC;--m:#EAF6EE;--ms:#F4FBF6;--line:#E2E8E4;--ink:#1E1E1E;--mute:#4a6455;
+/* Deals Trend landing pages. Uses the site tokens (green #147A55, orange #E08A00, mint #EEF7F2). Only transform/opacity are animated. */
+.sml{--g:#147A55;--gd:#0F5C3F;--t:#0F5C3F;--o:#E08A00;--os:#FFF0DC;--m:#EEF7F2;--ms:#F4FBF6;--line:#E3E9E5;--ink:#14211B;--mute:#4a6455;
   color:var(--ink);font:16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f7faf8;padding-bottom:64px}
 .sml *{box-sizing:border-box}
 .sml-wrap{max-width:1180px;margin-inline:auto;padding-inline:clamp(16px,3vw,32px)}
@@ -10,9 +10,9 @@
 .sml-crumbs{display:flex;flex-wrap:wrap;gap:6px;padding:18px 0 6px;font-size:.88rem;color:var(--mute)}
 .sml-crumbs a{color:#326447}
 .sml-hero{margin-top:10px;border-radius:26px;padding:clamp(26px,4vw,52px);color:#fff;position:relative;overflow:hidden;
-  background:radial-gradient(900px 380px at 90% -10%,rgba(255,138,0,.28),transparent 60%),radial-gradient(700px 360px at -10% 110%,rgba(234,246,238,.14),transparent 60%),linear-gradient(135deg,#0B3B20,#0F7A3B);
-  box-shadow:0 30px 50px -34px rgba(11,59,32,.75),0 10px 20px -16px rgba(15,122,59,.6)}
-.sml .sml-hero h1{color:#fff!important;font-size:clamp(2rem,4.6vw,3.4rem);max-width:20ch;text-shadow:0 2px 18px rgba(11,59,32,.35)}
+  background:radial-gradient(900px 380px at 90% -10%,rgba(224,138,0,.28),transparent 60%),radial-gradient(700px 360px at -10% 110%,rgba(234,246,238,.14),transparent 60%),linear-gradient(135deg,#0F5C3F,#147A55);
+  box-shadow:0 30px 50px -34px rgba(15,92,63,.75),0 10px 20px -16px rgba(20,122,85,.6)}
+.sml .sml-hero h1{color:#fff!important;font-size:clamp(2rem,4.6vw,3.4rem);max-width:20ch;text-shadow:0 2px 18px rgba(15,92,63,.35)}
 .sml .sml-hero .sml-answer{color:#e8f6ec!important}
 .sml .sml-hero .sml-pill{color:#fff!important}
 .sml-pill{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:30px;padding:5px 14px;font-size:.8rem;font-weight:700;letter-spacing:.02em;margin-bottom:14px}
@@ -22,14 +22,14 @@
   transition:transform .18s cubic-bezier(.34,1.56,.64,1),opacity .18s}
 .sml-btn:hover{transform:translateY(-2px);text-decoration:none}
 .sml-btn:active{transform:translateY(0) scale(.98)}
-.sml-btn--go{background:var(--o);color:#1b1100!important;box-shadow:0 14px 22px -14px rgba(255,138,0,.9)}
+.sml-btn--go{background:var(--o);color:#1b1100!important;box-shadow:0 14px 22px -14px rgba(224,138,0,.9)}
 .sml-btn--ghost{background:rgba(255,255,255,.12);color:#fff!important;border:1px solid rgba(255,255,255,.4)}
-.sml-btn--solid{background:var(--g);color:#fff!important;box-shadow:0 14px 22px -16px rgba(15,122,59,.9)}
+.sml-btn--solid{background:var(--g);color:#fff!important;box-shadow:0 14px 22px -16px rgba(20,122,85,.9)}
 .sml-btn[disabled]{opacity:.5;cursor:not-allowed;transform:none}
 .sml-grid{display:grid;gap:clamp(16px,2vw,26px);margin-top:clamp(22px,3vw,36px)}
 .sml-grid--2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .sml-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.sml-card{background:#fff;border:1px solid rgba(15,122,59,.16);border-radius:20px;padding:clamp(18px,2.2vw,28px);box-shadow:0 24px 36px -30px rgba(11,59,32,.5),0 2px 6px -2px rgba(11,59,32,.08)}
+.sml-card{background:#fff;border:1px solid rgba(20,122,85,.16);border-radius:20px;padding:clamp(18px,2.2vw,28px);box-shadow:0 24px 36px -30px rgba(15,92,63,.5),0 2px 6px -2px rgba(15,92,63,.08)}
 .sml-card h2{font-size:clamp(1.3rem,2.2vw,1.7rem);margin-bottom:10px}
 .sml-card h3{font-size:1.05rem;margin-bottom:6px}
 .sml-card p{margin:0 0 10px}
@@ -43,7 +43,7 @@
 .sml-chip{display:inline-block;border-radius:30px;padding:3px 11px;font-size:.78rem;font-weight:800}
 .sml-chip--ok{background:var(--m);color:#075a36}
 .sml-chip--wait{background:var(--os);color:#7a4300}
-.sml-order{background:linear-gradient(165deg,var(--ms),#fff);border:2px solid rgba(15,122,59,.28)}
+.sml-order{background:linear-gradient(165deg,var(--ms),#fff);border:2px solid rgba(20,122,85,.28)}
 .sml-form{display:grid;gap:14px;margin-top:12px}
 .sml-form label{display:grid;gap:5px;font-weight:700;color:var(--t);font-size:.93rem}
 .sml-form input,.sml-form select{min-height:46px;padding:10px 12px;border:1px solid #b4cabc;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
@@ -71,7 +71,7 @@
 
 .sml-btn--line{background:#fff;color:var(--gd)!important;border:2px solid var(--g)}
 .sml-btn--line:hover{background:var(--m)}
-.sml-quote{display:grid;gap:10px;border:1px dashed rgba(15,122,59,.45);border-radius:14px;padding:14px 16px;background:#fff}
+.sml-quote{display:grid;gap:10px;border:1px dashed rgba(20,122,85,.45);border-radius:14px;padding:14px 16px;background:#fff}
 .sml-quote h3{font-size:1.05rem}
 .sml-quote label{display:grid;gap:5px;font-weight:700;color:var(--t);font-size:.93rem}
 .sml-quote select{min-height:46px;padding:10px 12px;border:1px solid #b4cabc;border-radius:10px;font:inherit;background:#fff}
@@ -80,22 +80,22 @@
 
 /* Hub country cards */
 .sml-cty{position:relative;display:flex;flex-direction:column;gap:2px;overflow:hidden;transition:transform .28s cubic-bezier(.34,1.56,.64,1)}
-.sml-cty::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,#0F7A3B,#FF8A00)}
-.sml-cc{align-self:flex-start;display:inline-grid;place-items:center;min-width:44px;height:30px;padding:0 10px;margin-bottom:12px;border-radius:8px;background:#EAF6EE;color:#0B3B20;font:700 .8rem/1 system-ui,sans-serif;letter-spacing:.08em}
+.sml-cty::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,#147A55,#E08A00)}
+.sml-cc{align-self:flex-start;display:inline-grid;place-items:center;min-width:44px;height:30px;padding:0 10px;margin-bottom:12px;border-radius:8px;background:#EEF7F2;color:#0F5C3F;font:700 .8rem/1 system-ui,sans-serif;letter-spacing:.08em}
 .sml-cty h2{margin-bottom:8px}
 .sml-cty-link{color:inherit;text-decoration:none}
 .sml-cty-link::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit}
 .sml-cty-link:focus-visible{outline:none}
-.sml-cty:has(.sml-cty-link:focus-visible){outline:3px solid #FF8A00;outline-offset:2px}
-.sml-mode{display:inline-block;align-self:flex-start;margin:4px 0 12px!important;padding:5px 12px;border-radius:999px;background:#EAF6EE;color:#0B3B20;font-size:.82rem;font-weight:600}
+.sml-cty:has(.sml-cty-link:focus-visible){outline:3px solid #E08A00;outline-offset:2px}
+.sml-mode{display:inline-block;align-self:flex-start;margin:4px 0 12px!important;padding:5px 12px;border-radius:999px;background:#EEF7F2;color:#0F5C3F;font-size:.82rem;font-weight:600}
 .sml-langs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px!important;font-size:.88rem}
 .sml-langs span{color:#4b5d54}
-.sml-langs a{position:relative;z-index:2;padding:4px 12px;border:1px solid rgba(15,122,59,.3);border-radius:999px;color:#0F7A3B;font-weight:600;text-decoration:none;transition:transform .2s ease,opacity .2s ease}
-.sml-langs a:hover{transform:translateY(-1px);background:#EAF6EE}
-.sml-langs a:focus-visible{outline:3px solid #FF8A00;outline-offset:2px}
+.sml-langs a{position:relative;z-index:2;padding:4px 12px;border:1px solid rgba(20,122,85,.3);border-radius:999px;color:#147A55;font-weight:600;text-decoration:none;transition:transform .2s ease,opacity .2s ease}
+.sml-langs a:hover{transform:translateY(-1px);background:#EEF7F2}
+.sml-langs a:focus-visible{outline:3px solid #E08A00;outline-offset:2px}
 .sml-langs a:active{transform:translateY(0);opacity:.85}
-.sml-go{margin-top:auto;padding-top:6px;color:#0F7A3B;font-weight:700;font-size:.92rem;transition:transform .25s ease}
-.sml-cty:hover{transform:translateY(-4px);box-shadow:0 30px 44px -28px rgba(11,59,32,.55),0 4px 10px -2px rgba(11,59,32,.12)}
+.sml-go{margin-top:auto;padding-top:6px;color:#147A55;font-weight:700;font-size:.92rem;transition:transform .25s ease}
+.sml-cty:hover{transform:translateY(-4px);box-shadow:0 30px 44px -28px rgba(15,92,63,.55),0 4px 10px -2px rgba(15,92,63,.12)}
 .sml-cty:hover .sml-go{transform:translateX(4px)}
 .sml-cty:active{transform:translateY(-1px)}
 [dir=rtl] .sml-cty:hover .sml-go{transform:translateX(-4px)}

@@ -201,11 +201,11 @@ const samples = [];
 const CSS = `/*smfaq:start*/
 .sm-faq{max-width:900px;margin:32px auto;padding:0 16px}
 .sm-faq .sm-page-head h2{font-size:clamp(20px,3vw,26px);margin:0 0 16px}
-.sm-faq__item{border:1px solid rgba(11,59,32,.14);border-radius:12px;background:#fff;padding:0 16px;margin:0 0 10px}
+.sm-faq__item{border:1px solid rgba(15,92,63,.14);border-radius:12px;background:#fff;padding:0 16px;margin:0 0 10px}
 .sm-faq__item summary{cursor:pointer;list-style:none;padding:14px 0;display:flex;gap:10px;align-items:flex-start}
 .sm-faq__item summary::-webkit-details-marker{display:none}
-.sm-faq__item summary h3{font-size:16px;line-height:1.35;margin:0;font-weight:600;color:#0B3B20}
-.sm-faq__item summary::after{content:"+";margin-left:auto;font-size:20px;line-height:1;color:#0F7A3B}
+.sm-faq__item summary h3{font-size:16px;line-height:1.35;margin:0;font-weight:600;color:#0F5C3F}
+.sm-faq__item summary::after{content:"+";margin-left:auto;font-size:20px;line-height:1;color:#147A55}
 .sm-faq__item[open] summary::after{content:"\u2013"}
 .sm-faq__item p{margin:0 0 14px;color:#39433d;line-height:1.6}
 @media(max-width:600px){.sm-faq{padding:0 12px}.sm-faq__item summary h3{font-size:15px}}

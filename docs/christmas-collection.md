@@ -1,6 +1,6 @@
 # Deals Trend — Global Christmas Collection
 ## Creative direction
-Follow the supplied screenshot's hierarchy: unchanged corporate header/footer, immersive hero, category image tiles, featured products, two-column product sections, worldwide delivery inquiry directory, buying guide, FAQ, related collections and closing CTA. The CSS is namespaced to .smxmas and uses the existing theme palette only: #0F7A3B, #0B5E2E, #0B3B20, #FF8A00, #EAF6EE, #F4FBF6, #1E1E1E, #55605B, #E2E8E4 and white. Product photography is drawn from actual catalogue rows rather than reproducing the screenshot's illustrative listings, ratings or prices.
+Follow the supplied screenshot's hierarchy: unchanged corporate header/footer, immersive hero, category image tiles, featured products, two-column product sections, worldwide delivery inquiry directory, buying guide, FAQ, related collections and closing CTA. The CSS is namespaced to .smxmas and uses the existing theme palette only: #147A55, #0F5C3F, #0F5C3F, #E08A00, #EEF7F2, #F4FBF6, #14211B, #5B6B62, #E3E9E5 and white. Product photography is drawn from actual catalogue rows rather than reproducing the screenshot's illustrative listings, ratings or prices.
 ## Psychological strategy
 Create seasonal relevance and visual continuity; reduce choice overload with category cards and progressive disclosure; make price estimates and delivery limitations transparent; provide a clear product-details CTA and optional WhatsApp help. No fake urgency, reviews, discounts, scarcity or delivery guarantees.
 ## Conversion

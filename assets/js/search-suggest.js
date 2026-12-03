@@ -58,13 +58,13 @@
   /* The header main bar and navigation bar are sibling stacking contexts.
      Raise only the search bar while its suggestions are visible. */
   var CSS = '.smh-main.smss-open{z-index:5}.smh-main.smss-open .smh-search{position:relative;z-index:1}'
-    + '.smss{position:absolute;z-index:99990;inset-inline-start:0;width:max(100%,min(560px,94vw));top:calc(100% + 6px);max-height:min(78vh,640px);overflow:auto;border-radius:16px;background:#fff;color:#1c2b22;border:1px solid rgba(15,122,59,.18);box-shadow:0 26px 50px -22px rgba(11,59,32,.55),0 4px 12px rgba(11,59,32,.12);padding:6px;text-align:start;font:400 14px/1.45 system-ui,sans-serif}'
+    + '.smss{position:absolute;z-index:99990;inset-inline-start:0;width:max(100%,min(560px,94vw));top:calc(100% + 6px);max-height:min(78vh,640px);overflow:auto;border-radius:16px;background:#fff;color:#1c2b22;border:1px solid rgba(20,122,85,.18);box-shadow:0 26px 50px -22px rgba(15,92,63,.55),0 4px 12px rgba(15,92,63,.12);padding:6px;text-align:start;font:400 14px/1.45 system-ui,sans-serif}'
     + '.smss[hidden]{display:none}.smss h3{margin:10px 10px 4px;font:800 11px/1.2 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#5a6f61}'
     + '.smss ul{list-style:none;margin:0;padding:0}.smss a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;color:inherit;text-decoration:none}'
-    + '.smss a:hover,.smss a[aria-selected=true]{background:#EAF6EE}.smss a:focus-visible{outline:3px solid #FF8A00;outline-offset:-3px}'
+    + '.smss a:hover,.smss a[aria-selected=true]{background:#EEF7F2}.smss a:focus-visible{outline:3px solid #E08A00;outline-offset:-3px}'
     + '.smss img{width:44px;height:44px;border-radius:8px;object-fit:cover;background:#F4FBF6;flex:none}.smss .t{flex:1;min-width:0}.smss .t b{display:block;font-weight:700;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.smss .t small{color:#5a6f61}'
-    + '.smss .p{flex:none;font-weight:800;color:#0B5E2E}.smss .i{flex:none;width:44px;display:grid;place-items:center;color:#0F7A3B}.smss mark{background:none;color:#0F7A3B;font-weight:800}'
-    + '.smss .all a{justify-content:center;margin-top:4px;background:#0F7A3B;color:#fff;font-weight:800}.smss .all a:hover,.smss .all a[aria-selected=true]{background:#0B3B20}'
+    + '.smss .p{flex:none;font-weight:800;color:#0F5C3F}.smss .i{flex:none;width:44px;display:grid;place-items:center;color:#147A55}.smss mark{background:none;color:#147A55;font-weight:800}'
+    + '.smss .all a{justify-content:center;margin-top:4px;background:#147A55;color:#fff;font-weight:800}.smss .all a:hover,.smss .all a[aria-selected=true]{background:#0F5C3F}'
     + '.smss .st{padding:10px 12px;color:#5a6f61}@media (prefers-reduced-motion:no-preference){.smss{animation:smssin .14s ease-out}@keyframes smssin{from{opacity:0;transform:translateY(-4px)}}}';
   function init() {
     var input = document.getElementById('smh-q'); if (!input || input.dataset.smss) return; input.dataset.smss = '1';

@@ -25,12 +25,12 @@
 
 
 /* Deals Trend corporate customer assistant — English-first, desktop/mobile polish. */
-.smwa-web{--smwa-green:#0f7a3b;--smwa-dark:#0b3b20;--smwa-line:#dce8df;--smwa-shadow:0 22px 70px rgba(8,47,27,.20);font-family:Inter,"Host Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+.smwa-web{--smwa-green:#147a55;--smwa-dark:#0f5c3f;--smwa-line:#dce8df;--smwa-shadow:0 22px 70px rgba(8,47,27,.20);font-family:Inter,"Host Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
 .smwa-web__panel{width:min(444px,calc(100vw - 32px));height:min(670px,calc(100dvh - 104px));border:1px solid #d7e4da;border-radius:20px;box-shadow:0 20px 74px rgba(8,47,27,.23),0 0 0 1px rgba(255,255,255,.5)}
-.smwa-web__head{min-height:74px;background:linear-gradient(125deg,#0b3b20 0%,#0f7a3b 100%);padding:17px 20px}
+.smwa-web__head{min-height:74px;background:linear-gradient(125deg,#0f5c3f 0%,#147a55 100%);padding:17px 20px}
 .smwa-web__head strong{font-size:16px;letter-spacing:.01em}
 .smwa-web__head small{font-size:12px;color:#d7efdf;opacity:1}
-.smwa-web__launcher{background:linear-gradient(125deg,#0b3b20,#0f7a3b);box-shadow:0 12px 35px rgba(10,64,32,.28)}
+.smwa-web__launcher{background:linear-gradient(125deg,#0f5c3f,#147a55);box-shadow:0 12px 35px rgba(10,64,32,.28)}
 .smwa-web__messages{padding:20px 16px 13px;scrollbar-color:#c6dbca #f4f9f5}
 .smwa-web__bubble{font-size:13.5px;line-height:1.55;padding:12px 14px;max-width:91%;margin-bottom:12px}
 .smwa-web__bubble--assistant{background:#eef7f0;color:#163d29;border-color:#dcecdf}
@@ -39,18 +39,18 @@
 .smwa-web__actions button:hover{background:#e7f4eb;border-color:#79b28d}
 .smwa-web__composer{padding:12px 14px;gap:10px}
 .smwa-web__composer input[name=message]{border-radius:12px;min-height:46px;padding:11px 13px;background:#fafcfb}
-.smwa-web__composer button{border-radius:12px;width:46px;height:46px;flex-basis:46px;background:#0f7a3b}
+.smwa-web__composer button{border-radius:12px;width:46px;height:46px;flex-basis:46px;background:#147a55}
 .smwa-web__composer button:disabled{opacity:.55;cursor:wait}
 .smwa-web__privacy{font-size:10.5px;padding:0 15px 12px;color:#65786a}
-.smwa-web__help-link{display:block;width:fit-content;max-width:100%;margin:8px 0 12px;padding:11px 15px;border-radius:11px;background:#0f7a3b;border:1px solid #0a6330;color:#fff!important;text-decoration:none!important;font-size:13px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.smwa-web__help-link{display:block;width:fit-content;max-width:100%;margin:8px 0 12px;padding:11px 15px;border-radius:11px;background:#147a55;border:1px solid #0a6330;color:#fff!important;text-decoration:none!important;font-size:13px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
 .smwa-web__help-link:hover,.smwa-web__help-link:focus-visible{background:#0b5b2c;outline:3px solid #b6dbbf;outline-offset:2px}
-.smwa-web__product{grid-template-columns:60px minmax(0,1fr) auto;gap:10px;border-radius:13px;padding:10px;box-shadow:0 7px 19px -17px #0b3b20}
+.smwa-web__product{grid-template-columns:60px minmax(0,1fr) auto;gap:10px;border-radius:13px;padding:10px;box-shadow:0 7px 19px -17px #0f5c3f}
 .smwa-web__product-action{background:#e8f5eb;border:1px solid #c7e0cd;border-radius:9px;padding:9px 10px}
 .smwa-web__travel{padding:14px;gap:11px;border-radius:15px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .smwa-web__travel label{font-size:12px;color:#244a30}
 .smwa-web__travel input,.smwa-web__travel textarea,.smwa-web__travel select{border-radius:10px;min-height:40px;padding:10px}
-.smwa-web__travel input:focus-visible,.smwa-web__travel select:focus-visible,.smwa-web__travel textarea:focus-visible{outline:2px solid #0f7a3b;outline-offset:1px}
-.smwa-web__travel button{border-radius:10px;padding:11px 16px;min-height:42px;background:#0f7a3b}
+.smwa-web__travel input:focus-visible,.smwa-web__travel select:focus-visible,.smwa-web__travel textarea:focus-visible{outline:2px solid #147a55;outline-offset:1px}
+.smwa-web__travel button{border-radius:10px;padding:11px 16px;min-height:42px;background:#147a55}
 .smwa-web__travel-status a{margin-top:10px}
 .smwa-web__language{display:none!important}
 @media(max-width:480px){.smwa-web__panel{width:100vw;height:100dvh;border:0;border-radius:0}.smwa-web__head{padding-top:max(17px,env(safe-area-inset-top))}.smwa-web__messages{padding:16px 13px}.smwa-web__actions{gap:7px}.smwa-web__actions button{flex:1 1 calc(50% - 7px)}.smwa-web__travel{grid-template-columns:1fr;max-height:none}.smwa-web__form-slot{max-height:55%}.smwa-web__privacy{padding-bottom:max(12px,env(safe-area-inset-bottom))}}

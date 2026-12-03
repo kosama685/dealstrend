@@ -3,15 +3,15 @@
    renders the same store header and footer. Logical properties throughout. */
 
 :root {
-  --sm-green: #0F7A3B;
-  --sm-green-deep: #0B5E2E;
+  --sm-green: #147A55;
+  --sm-green-deep: #0F5C3F;
   --sm-green-dark: #0A3D23;
-  --sm-gold: #FF8A00;
-  --sm-ink: #1E1E1E;
-  --sm-ink-soft: #55605B;
-  --sm-line: #E2E8E4;
+  --sm-gold: #E08A00;
+  --sm-ink: #14211B;
+  --sm-ink-soft: #5B6B62;
+  --sm-line: #E3E9E5;
   --sm-gray: #F4F6F8;
-  --sm-mint: #EAF6EE;
+  --sm-mint: #EEF7F2;
   --sm-mint-soft: #F4FBF6;
   --sm-danger: #B3261E;
   --sm-radius: 14px;

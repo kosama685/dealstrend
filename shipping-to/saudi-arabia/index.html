@@ -19,7 +19,7 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="Deals Trend"><meta property="og:locale" content="en_SA">
 <meta property="og:title" content="Shop global items for delivery to Saudi Arabia | Deals Trend"><meta property="og:description" content="Choose an item, check shipping and the full total for delivery to Saudi Arabia, then pay by prepaid checkout. Taxes and duties are not included in the price."><meta property="og:url" content="https://dealstrend.com/shipping-to/saudi-arabia/"><meta property="og:image" content="https://dealstrend.com/assets/brand/og-default-1200x630.jpg">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Shop global items for delivery to Saudi Arabia | Deals Trend"><meta name="twitter:description" content="Choose an item, check shipping and the full total for delivery to Saudi Arabia, then pay by prepaid checkout. Taxes and duties are not included in the price.">
-<meta name="theme-color" content="#0F7A3B">
+<meta name="theme-color" content="#147A55">
 <link rel="icon" href="../../assets/brand/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
 <link rel="preload" href="../../assets/fonts/host-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/theme/static-bundle.css">
@@ -103,7 +103,7 @@ f.elements.quantity.addEventListener('input',sync);sel.addEventListener('change'
 function money(n){return (Math.round(+n*100)/100).toFixed(2)}
 function render(rs){var w=document.createElement('div');w.style.overflowX='auto';var t=document.createElement('table');t.className='sml-table';var h=t.createTHead().insertRow();[T.qThCarrier,T.qThShip,T.qThTotal,T.qThEta].forEach(function(x){var c=document.createElement('th');c.scope='col';c.textContent=x;h.appendChild(c)});var b=t.createTBody();
 rs.slice(0,8).forEach(function(r){var row=b.insertRow();var tot=r.indicativeTotalUsd!=null?money(r.indicativeTotalUsd):'\u2014';[r.carrier,money(r.shippingUsd),tot,String(r.eta||'\u2014')].forEach(function(x){row.insertCell().textContent=x});row.style.cursor='pointer';row.tabIndex=0;
-function pick(){hid.value=r.carrier+' | '+T.qThShip+' '+money(r.shippingUsd)+' | '+T.qThTotal+' '+tot+' | '+T.qThEta+' '+(r.eta||'\u2014');[].forEach.call(b.rows,function(x){x.style.outline=''});row.style.outline='2px solid #0F7A3B'}
+function pick(){hid.value=r.carrier+' | '+T.qThShip+' '+money(r.shippingUsd)+' | '+T.qThTotal+' '+tot+' | '+T.qThEta+' '+(r.eta||'\u2014');[].forEach.call(b.rows,function(x){x.style.outline=''});row.style.outline='2px solid #147A55'}
 row.addEventListener('click',pick);row.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick()}})});
 w.appendChild(t);out.appendChild(w);if(b.rows[0])b.rows[0].click()}
 btn.addEventListener('click',function(){if(btn.disabled)return;busy=true;sync();out.replaceChildren();hid.value='';say(T.qLoading);

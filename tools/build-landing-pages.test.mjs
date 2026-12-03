@@ -158,7 +158,7 @@ test('English strings are unchanged for the English pages (regression)', () => {
 
 test('stylesheet uses the site theme tokens and animates only transform and opacity', () => {
   const css = fs.readFileSync(path.join(root, 'assets/css/landing.css'), 'utf8');
-  for (const tok of ['#0F7A3B', '#FF8A00', '#EAF6EE', '#0B3B20']) assert.ok(css.includes(tok), tok);
+  for (const tok of ['#147A55', '#E08A00', '#EEF7F2', '#0F5C3F']) assert.ok(css.includes(tok), tok);
   assert.doesNotMatch(css, /transition:\s*all/);
   for (const m of css.matchAll(/transition:([^;}]+)/g)) {
     if (m[1].trim() === 'none') continue;

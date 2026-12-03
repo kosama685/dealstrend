@@ -79,12 +79,12 @@
       t.style.cssText = 'position:fixed;left:12px;right:12px;bottom:16px;max-width:560px;margin:0 auto;z-index:2147483000;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:14px 16px;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.28);font:600 15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#fff';
       document.body.appendChild(t);
     }
-    t.style.background = isError ? '#8a1c12' : '#0b3b20';
+    t.style.background = isError ? '#8a1c12' : '#0f5c3f';
     t.replaceChildren(document.createTextNode(message));
     if (withLinks) {
       [['View cart', url('cart')], ['Checkout', url('checkout')]].forEach(function (l, i) {
         var a = document.createElement('a'); a.href = l[1]; a.textContent = l[0];
-        a.style.cssText = 'color:' + (i ? '#0b3b20' : '#fff') + ';background:' + (i ? '#ffb020' : 'transparent') + ';border:1px solid #ffb020;border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:800';
+        a.style.cssText = 'color:' + (i ? '#0f5c3f' : '#fff') + ';background:' + (i ? '#ffb020' : 'transparent') + ';border:1px solid #ffb020;border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:800';
         t.appendChild(a);
       });
     }

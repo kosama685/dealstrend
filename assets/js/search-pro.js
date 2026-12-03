@@ -31,42 +31,42 @@
   function styles() {
     if (document.getElementById('smsx-css')) return;
     var css = '' +
-      '.smsx{background:#fff;border:1px solid var(--line,#e2e8e4);border-radius:16px;padding:14px 16px;margin:0 0 20px;box-shadow:0 1px 2px rgba(11,59,32,.06)}' +
+      '.smsx{background:#fff;border:1px solid var(--line,#e3e9e5);border-radius:16px;padding:14px 16px;margin:0 0 20px;box-shadow:0 1px 2px rgba(15,92,63,.06)}' +
       '.smsx__row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}' +
       '.smsx__row+.smsx__row{margin-top:10px}' +
-      '.smsx__scope{display:inline-flex;background:var(--gray,#f4f6f8);border:1px solid var(--line,#e2e8e4);border-radius:999px;padding:3px;gap:2px;flex-wrap:wrap}' +
+      '.smsx__scope{display:inline-flex;background:var(--gray,#f4f6f8);border:1px solid var(--line,#e3e9e5);border-radius:999px;padding:3px;gap:2px;flex-wrap:wrap}' +
       '.smsx__scope button{border:0;background:transparent;color:#33413a;font:inherit;font-size:.82rem;font-weight:600;padding:7px 14px;border-radius:999px;cursor:pointer;white-space:nowrap}' +
       '.smsx__scope button small{opacity:.62;font-weight:500;margin-left:4px}' +
-      '.smsx__scope button[aria-pressed="true"]{background:var(--green,#0f7a3b);color:#fff}' +
+      '.smsx__scope button[aria-pressed="true"]{background:var(--green,#147a55);color:#fff}' +
       '.smsx__scope button[aria-pressed="true"] small{opacity:.85}' +
-      '.smsx__dest{margin-left:auto;border:1px solid var(--line,#e2e8e4);background:#fff;color:#1e1e1e;border-radius:999px;padding:8px 14px;font:inherit;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:7px}' +
-      '.smsx__dest:hover{border-color:var(--green,#0f7a3b)}' +
+      '.smsx__dest{margin-left:auto;border:1px solid var(--line,#e3e9e5);background:#fff;color:#14211b;border-radius:999px;padding:8px 14px;font:inherit;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:7px}' +
+      '.smsx__dest:hover{border-color:var(--green,#147a55)}' +
       '.smsx__dest b{font-weight:700}' +
-      '.smsx__q{flex:1 1 260px;display:flex;align-items:center;gap:8px;background:var(--gray,#f4f6f8);border:1px solid var(--line,#e2e8e4);border-radius:999px;padding:0 6px 0 14px;min-width:0}' +
-      '.smsx__q:focus-within{border-color:var(--green,#0f7a3b);background:#fff;box-shadow:0 0 0 3px rgba(15,122,59,.12)}' +
-      '.smsx__q input{flex:1;border:0;background:transparent;font:inherit;font-size:.92rem;padding:10px 0;outline:none;min-width:0;color:var(--charcoal,#1e1e1e)}' +
+      '.smsx__q{flex:1 1 260px;display:flex;align-items:center;gap:8px;background:var(--gray,#f4f6f8);border:1px solid var(--line,#e3e9e5);border-radius:999px;padding:0 6px 0 14px;min-width:0}' +
+      '.smsx__q:focus-within{border-color:var(--green,#147a55);background:#fff;box-shadow:0 0 0 3px rgba(20,122,85,.12)}' +
+      '.smsx__q input{flex:1;border:0;background:transparent;font:inherit;font-size:.92rem;padding:10px 0;outline:none;min-width:0;color:var(--charcoal,#14211b)}' +
       '.smsx__q svg{flex:0 0 auto;color:#7b8a83}' +
-      '.smsx__btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line,#e2e8e4);background:#fff;color:#0b3b20;border-radius:999px;padding:8px 14px;font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;white-space:nowrap}' +
-      '.smsx__btn:hover{border-color:var(--green,#0f7a3b);background:#f4fbf6}' +
-      '.smsx__btn[aria-pressed="true"]{background:var(--green,#0f7a3b);border-color:var(--green,#0f7a3b);color:#fff}' +
+      '.smsx__btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line,#e3e9e5);background:#fff;color:#0f5c3f;border-radius:999px;padding:8px 14px;font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;white-space:nowrap}' +
+      '.smsx__btn:hover{border-color:var(--green,#147a55);background:#f4fbf6}' +
+      '.smsx__btn[aria-pressed="true"]{background:var(--green,#147a55);border-color:var(--green,#147a55);color:#fff}' +
       '.smsx__btn[aria-pressed="true"] .smsx__wave{animation:smsx-pulse 1s ease-in-out infinite}' +
       '.smsx__btn[hidden]{display:none}' +
       '.smsx__wave{width:8px;height:8px;border-radius:50%;background:currentColor;display:inline-block}' +
       '@keyframes smsx-pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}' +
-      '.smsx__status{margin:10px 0 0;font-size:.82rem;color:var(--ink,#55605b);min-height:1.2em}' +
-      '.smsx__status b{color:#0b3b20}' +
+      '.smsx__status{margin:10px 0 0;font-size:.82rem;color:var(--ink,#5b6b62);min-height:1.2em}' +
+      '.smsx__status b{color:#0f5c3f}' +
       '.smsx__hint{margin:6px 0 0;font-size:.76rem;color:#7b8a83}' +
       '.smsx__matches{margin:0 0 22px}' +
       '.smsx__matches h2{font-size:1.15rem;margin:0 0 4px}' +
       '.smsx__matches .products-row,.smsx__global .products-row{margin-top:12px}' +
-      '.smsx__clear{border:0;background:none;color:#0f7a3b;font:inherit;font-size:.8rem;text-decoration:underline;cursor:pointer;padding:0;margin-left:8px}' +
+      '.smsx__clear{border:0;background:none;color:#147a55;font:inherit;font-size:.8rem;text-decoration:underline;cursor:pointer;padding:0;margin-left:8px}' +
       '.smsx__global{margin:0 0 22px}' +
       '.smsx__global[hidden]{display:none}' +
-      '.smsx__thumb{width:44px;height:44px;object-fit:cover;border-radius:8px;border:1px solid var(--line,#e2e8e4)}' +
+      '.smsx__thumb{width:44px;height:44px;object-fit:cover;border-radius:8px;border:1px solid var(--line,#e3e9e5)}' +
       'html.smsx-local #gext{display:none!important}' +
       'html.smsx-global #resultGrid,html.smsx-global .load-more-wrap,html.smsx-global .filter-panel,html.smsx-global #gext{display:none!important}' +
       'html.smsx-photo #resultGrid,html.smsx-photo .load-more-wrap{display:none!important}' +
-      'html.smsx-drag .smsx{outline:2px dashed var(--green,#0f7a3b);outline-offset:3px}' +
+      'html.smsx-drag .smsx{outline:2px dashed var(--green,#147a55);outline-offset:3px}' +
       '@media(max-width:640px){.smsx__dest{margin-left:0;width:100%;justify-content:center}.smsx__scope{width:100%;justify-content:space-between}.smsx__scope button{flex:1;padding:7px 8px}}';
     var st = document.createElement('style');
     st.id = 'smsx-css'; st.textContent = css;
