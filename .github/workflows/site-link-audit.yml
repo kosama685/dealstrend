@@ -8,7 +8,7 @@ on:
       - 'app.js'
       - 'tools/test-checkout-contract.mjs'
       - 'tools/test-worker-route-ownership.mjs'
-      - '.github/workflows/workers.yml'
+      - '.github/workflows-disabled/workers.yml'
       - 'tools/audit-internal-urls.mjs'
       - 'tools/audit-internal-urls.test.mjs'
       - '.github/workflows/site-link-audit.yml'
@@ -21,7 +21,7 @@ on:
       - 'tools/audit-internal-urls.test.mjs'
       - 'tools/test-checkout-contract.mjs'
       - 'tools/test-worker-route-ownership.mjs'
-      - '.github/workflows/workers.yml'
+      - '.github/workflows-disabled/workers.yml'
       - '.github/workflows/site-link-audit.yml'
   workflow_dispatch:
 jobs:

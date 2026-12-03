@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 const page=fs.readFileSync('404.html','utf8');
 const route=fs.readFileSync('workers/redirects/worker.js','utf8');
-const workflow=fs.readFileSync('.github/workflows/workers.yml','utf8');
+const workflow=fs.readFileSync('.github/workflows-disabled/workers.yml','utf8');
 const template=fs.readFileSync('partials/404-recovery.fragment','utf8');
 const builder=fs.readFileSync('tools/build-sections.mjs','utf8');
 const app=fs.readFileSync('app.js','utf8');

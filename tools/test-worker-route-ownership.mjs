@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-const yml = readFileSync(new URL('../.github/workflows/workers.yml', import.meta.url), 'utf8');
+const yml = readFileSync(new URL('../.github/workflows-disabled/workers.yml', import.meta.url), 'utf8');
 const wanted = [
   ['dealstrend.com/product/*', 'sasta-cj-storefront-v1'],
   ['dealstrend.com/sitemap-global-qualified.xml', 'sasta-qualified-sitemaps-quota-v2'],

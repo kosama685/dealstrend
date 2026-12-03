@@ -9,7 +9,7 @@ on:
       - '404.html'
       - 'tools/check-customer-entrypoints.mjs'
       - 'workers/redirects/worker.js'
-      - '.github/workflows/workers.yml'
+      - '.github/workflows-disabled/workers.yml'
       - '.github/workflows/customer-entrypoints.yml'
 permissions:
   contents: read
