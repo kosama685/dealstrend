@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Outdoor Shorts
 
-> Explore Outdoor Shorts supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final price before
+> Find Outdoor Shorts from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price. Compare options first.
 
 190 products · 3 with video. Search and filter all 190.
 

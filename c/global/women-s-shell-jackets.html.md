@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Women's Shell Jackets
 
-> Explore Women's Shell Jackets supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final price
+> Find Women's Shell Jackets from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price.
 
 2 products. Search and filter all 2.
 

@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Kids & Gaming
 
-> Shop 24 Kids & Gaming products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 24 Kids & Gaming deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 24 products. Filter by price, store and stock.
 

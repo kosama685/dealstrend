@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Windscreen Wipers & Windows
 
-> Explore Windscreen Wipers & Windows supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final
+> Find Windscreen Wipers & Windows from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price.
 
 270 products · 4 with video. Search and filter all 270.
 

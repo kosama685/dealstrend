@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Women's Long-Sleeved Shirts
 
-> Explore Women's Long-Sleeved Shirts supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final
+> Find Women's Long-Sleeved Shirts from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price.
 
 233 products · 1 with video. Search and filter all 233.
 

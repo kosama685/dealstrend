@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Skincare
 
-> Shop 2 Skincare products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Shop 2 Skincare products at Deals Trend with prices in PKR and cash on delivery across Pakistan. Delivery is Rs 250, and free on orders above Rs 5,000.
 
 2 products. Filter by price, store and stock.
 

@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Safety & Care
 
-> Shop 2 Safety & Care products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 2 Safety & Care deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 2 products. Filter by price, store and stock.
 

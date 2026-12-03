@@ -7,73 +7,75 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 ## Phone and WhatsApp *worldwide*
 
-We work with clients in every country. Choose your regional team below, or send an enquiry for any city.
+Order enquiries from any country: WhatsApp +92 334 358 2295. Regional telephone numbers remain available below. Delivery and payment options are confirmed for each destination before an order is accepted.
+
+[WhatsApp orders worldwide: +92 334 358 2295](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 
 -
 
 **Australia / New Zealand** +61 415 183 156
 
-[Message on WhatsApp](https://wa.me/61415183156?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 -
 
 **USA / Canada** +1 (281) 748-9768
 
-[Message on WhatsApp](https://wa.me/12817489768?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 -
 
 **United Kingdom** +44 7846 109263
 
-[Message on WhatsApp](https://wa.me/447846109263?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 -
 
 **Ireland / Europe** +353 85 222 8885
 
-[Message on WhatsApp](https://wa.me/353852228885?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 -
 
 **Croatia** +385 95 353 2432
 
-[Message on WhatsApp](https://wa.me/385953532432?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 -
 
 **Italy** +39 345 467 7458
 
-[Message on WhatsApp](https://wa.me/393454677458?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 -
 
 **Singapore** +65 8013 8554
 
-[Message on WhatsApp](https://wa.me/6580138554?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 -
 
 **China** +86 195 6305 5191
 
-[Message on WhatsApp](https://wa.me/8619563055191?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 -
 
 **Botswana / Africa** +267 72 228 229
 
-[Message on WhatsApp](https://wa.me/26772228229?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 -
 
-**India** +91 81284 25068
+**India** +91 99069 95859
 
-[Message on WhatsApp](https://wa.me/918128425068?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 -
 
 **Pakistan** +92 334 358 2295
 
-[Message on WhatsApp](https://wa.me/923343582295?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 -
 
 **Gulf** +966 51 045 1995
 
-[Message on WhatsApp](https://wa.me/966510451995?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 -
 
 **Egypt** +20 10 28377512
 
-[Message on WhatsApp](https://wa.me/201028377512?text=Assalam%20o%20Alaikum!%20I%20need%20help%20with%20my%20order.)
+[Message on WhatsApp](https://wa.me/923343582295?text=Hello%20Deals%20Trend!%20I%20would%20like%20to%20enquire%20about%20an%20order.%20Destination%20country%3A%20%5Bplease%20specify%5D.%20Product%20URL%2FSKU%3A%20%5Bplease%20share%5D.%20Please%20confirm%20delivery%20availability%2C%20final%20price%2C%20shipping%20and%20payment%20options.)
 
 The quickest way to reach us is WhatsApp: [+92 334 358 2295](https://wa.me/923343582295). The Pakistan team's published hours are 9 AM to 9 PM Pakistan time, Monday to Saturday. Regional team availability can differ.
 

@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Baby & Kids Accessories
 
-> Shop 43 Baby & Kids Accessories products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 43 Baby & Kids Accessories deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 43 products. Filter by price, store and stock.
 

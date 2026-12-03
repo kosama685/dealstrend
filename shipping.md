@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Shipping and delivery by country
 
-Delivery in Pakistan is Rs 250, free above Rs 5,000. Global items require a destination-specific check for shipping methods, charges and estimated transit times.
+Delivery in Pakistan is Rs 250, free above Rs 5,000. Global delivery depends on product and destination; verify freight and transit times before payment.
 
 Deals Trend offers local delivery in Pakistan and international shipping for eligible global products. How an order ships depends on the collection the item belongs to: our **Pakistan collection** (eligible local items with cash on delivery) or our **global collection** (supplier products with destination-specific delivery checks). Each product page shows which collection it belongs to, and checkout confirms the delivery options and charges for your address before you pay.
 
@@ -48,7 +48,7 @@ Enter a complete address with city, state or province, postal code and a phone n
 
 ## Tracking your order
 
-Tracking appears in your orders and on the [Track your order](https://dealstrend.com/track/) page once the courier provides it. A paid or processing order is not yet a dispatch confirmation. If tracking stops updating for an extended period, contact us with your order number.
+Tracking appears in [your orders](https://sastamilaga.com/my-account/) and on the [Track your order](https://dealstrend.com/track/) page once the courier provides it. A paid or processing order is not yet a dispatch confirmation. If tracking stops updating for an extended period, contact us with your order number.
 
 ## Shipping questions
 

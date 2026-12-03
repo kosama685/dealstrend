@@ -1,14 +1,15 @@
 #!/usr/bin/env node
 /**
- * Deals Trend meta variant: gives product, category and blog pages titles and meta descriptions that differ
+ * Deals Trend meta variant: gives product and category pages titles and meta descriptions that differ
  * from the Sasta Milaga copy of the same catalogue, so the two domains do not publish identical snippets.
  *
- *   node tools/dealstrend-meta-variant.mjs            rewrite pages in p/, c/, c/global/, b/
+ *   node tools/dealstrend-meta-variant.mjs            rewrite pages in p/, c/, c/global/
  *   node tools/dealstrend-meta-variant.mjs --check    change nothing; exit 1 if any page would still change
  *
  * Rules: nothing is invented. Only facts the page already states are used (name, price, product count,
  * cash on delivery, 7-day returns, prices in PKR, WhatsApp ordering). A rewrite that cannot meet the SEO gate
  * (title <= 60, description 140-160) is skipped, so the page keeps its current, compliant text.
+ * Blog posts are left out: tools/build-blog.mjs regenerates them on every deploy.
  * Idempotent: rewritten pages match the variant patterns and are left alone on the next run.
  * Only <head> meta is changed: <title>, og:title, twitter:title, description, og:description, twitter:description.
  */
@@ -63,21 +64,6 @@ export function categoryVariant(title, desc) {
   return { title: t, desc: d };
 }
 
-/** Blog: the same facts in a different order - the closing sentence leads. */
-export function blogVariant(title, desc) {
-  if (/^Deals Trend guide:/.test(desc)) return { title: null, desc: null };
-  const s = desc.match(/[^.!?]+[.!?]+(\s|$)/g);
-  if (!s || s.length < 2) return { title: null, desc: null };
-  const last = s[s.length - 1].trim();
-  let d = null;
-  if (/^Deals Trend guide\.?$/.test(last) && s.length >= 2) {
-    const body = s.slice(0, -1).join('').trim();
-    for (const c of [`Deals Trend guide: ${body}`]) if (okDesc(c)) d = c;
-    if (!d) { const c = `Deals Trend guide: ${trimWords(body.replace(/[.!?]$/, ''), DESC_MAX - 20)}.`; if (okDesc(c)) d = c; }
-  }
-  return { title: null, desc: d };
-}
-
 function apply(html, res) {
   const head = html.match(/<head\b[\s\S]*?<\/head>/i);
   if (!head) return html;
@@ -92,7 +78,7 @@ export function processPage(rel, html) {
   const title = decode((html.match(TITLES[0]) || [])[2] || '').trim();
   const desc = decode((html.match(DESCS[0]) || [])[2] || '').trim();
   if (!title) return null;
-  const fn = rel.startsWith('p/') ? productVariant : rel.startsWith('c/') ? categoryVariant : rel.startsWith('b/') ? blogVariant : null;
+  const fn = rel.startsWith('p/') ? productVariant : rel.startsWith('c/') ? categoryVariant : null;
   if (!fn) return null;
   const res = fn(title, desc);
   if (!res.title && !res.desc) return null;
@@ -111,7 +97,7 @@ function* walk(dir, rel) {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const check = process.argv.includes('--check');
   const counts = { scanned: 0, changed: 0 };
-  for (const d of ['p', 'c', 'b']) for (const rel of walk(path.join(ROOT, d), d)) {
+  for (const d of ['p', 'c']) for (const rel of walk(path.join(ROOT, d), d)) {
     counts.scanned++;
     const file = path.join(ROOT, rel);
     const out = processPage(rel, fs.readFileSync(file, 'utf8'));

@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Home & Living
 
-> Shop 4,933 Home & Living products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 4,933 Home & Living deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 4,933 products · page 1 of 42. Filter by price, store and stock.
 

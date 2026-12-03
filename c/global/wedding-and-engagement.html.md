@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Wedding & Engagement
 
-> Explore Wedding & Engagement supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final price
+> Find Wedding & Engagement from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price. Compare all options.
 
 82 products. Search and filter all 82.
 

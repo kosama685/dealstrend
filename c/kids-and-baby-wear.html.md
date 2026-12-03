@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Kids & Baby Wear
 
-> Shop 6 Kids & Baby Wear products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 6 Kids & Baby Wear deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 6 products. Filter by price, store and stock.
 

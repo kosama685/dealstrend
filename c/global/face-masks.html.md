@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Face Masks
 
-> Explore Face Masks supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final price before
+> Find Face Masks from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price. Compare options first.
 
 1,437 products · 10 with video. Search and filter all 1,437.
 

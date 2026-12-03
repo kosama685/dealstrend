@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Modem-Router Combos
 
-> Explore Modem-Router Combos supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final price
+> Find Modem-Router Combos from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price. Compare all options.
 
 4 products. Search and filter all 4.
 

@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Events & Gifting
 
-> Shop 285 Events & Gifting products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 285 Events & Gifting deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 285 products · page 1 of 3. Filter by price, store and stock.
 
@@ -275,6 +275,10 @@ Yes. Deals Trend Local products have 7-day returns in Pakistan. See the [returns
 
 ### How many Events & Gifting products does Deals Trend list?
 
-Deals Trend lists 285 Events & Gifting products in this…
+Deals Trend lists 285 Events & Gifting products in this category, priced in PKR.
+
+### How much is delivery in Pakistan?
+
+[Delivery](https://dealstrend.com/shipping/) in Pakistan is Rs 250,…
 
 [Truncated. Read the full page at https://dealstrend.com/c/events-and-gifting.html]

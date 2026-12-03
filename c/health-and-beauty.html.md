@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Health & Beauty
 
-> Shop 4,445 Health & Beauty products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 4,445 Health & Beauty deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 4,445 products · page 1 of 38. Filter by price, store and stock.
 

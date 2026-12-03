@@ -43,7 +43,7 @@ The local Pakistan guide is usually 2-4 working days for major cities and 3-6 el
 
 **How can I track an order?**
 
-Sign in to My account and open your order. Tracking appears after a supplier or carrier provides it. Support can help verify an order without exposing another customer's information in public chat.
+Sign in to [My account](https://sastamilaga.com/my-account/) and open your order. Tracking appears after a supplier or carrier provides it. Support can help verify an order without exposing another customer's information in public chat.
 
 **How do returns and refunds work?**
 

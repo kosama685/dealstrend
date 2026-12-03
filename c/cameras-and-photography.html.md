@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Cameras & Photography
 
-> Shop 17 Cameras & Photography products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 17 Cameras & Photography deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 17 products. Filter by price, store and stock.
 

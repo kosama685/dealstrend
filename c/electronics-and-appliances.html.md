@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Electronics & Appliances
 
-> Shop 2,064 Electronics & Appliances products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 2,064 Electronics & Appliances deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 2,064 products · page 1 of 18. Filter by price, store and stock.
 
@@ -281,6 +281,12 @@ Deals Trend lists 2,064 Electronics & Appliances products in this category, pric
 
 [Delivery](https://dealstrend.com/shipping/) in Pakistan is Rs 250, and free on orders above Rs 5,000.
 
-### Can I pay cash on delivery?…
+### Can I pay cash on delivery?
+
+Yes. Deals Trend Local products are cash on delivery in Pakistan, with checkout in PKR.
+
+### Can I return a product?
+
+Yes. Deals Trend…
 
 [Truncated. Read the full page at https://dealstrend.com/c/electronics-and-appliances.html]

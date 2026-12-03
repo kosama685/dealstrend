@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Health & Wellness
 
-> Shop 22 Health & Wellness products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 22 Health & Wellness deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 22 products. Filter by price, store and stock.
 

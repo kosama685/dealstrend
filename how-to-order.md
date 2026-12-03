@@ -29,7 +29,7 @@ Deals Trend Local products are cash on delivery in Pakistan only, with checkout 
 
 ## 6. Keep your order number
 
-Save the confirmation and follow your order in My account. Payment confirmation and supplier processing do not by themselves mean the parcel has shipped. Tracking is added when it becomes available.
+Save the confirmation and follow your order in [My account](https://sastamilaga.com/my-account/). Payment confirmation and supplier processing do not by themselves mean the parcel has shipped. Tracking is added when it becomes available.
 
 For help, use [the regional support directory](https://dealstrend.com/contact/). Never send a password, one-time code or full payment-card details in chat.
 

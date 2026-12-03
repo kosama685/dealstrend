@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Machine Tools & Accessories
 
-> Explore Machine Tools & Accessories supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final
+> Find Machine Tools & Accessories from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price.
 
 261 products. Search and filter all 261.
 

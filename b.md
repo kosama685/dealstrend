@@ -3,19 +3,29 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Deals Trend *Blog*
 
-> Guides from Deals Trend: how to order, cash on delivery, buying guides, Umrah and travel planning, and Live TV. A Deals Trend guide. Deals Trend guide.
+> Guides from Deals Trend: how to order, cash on delivery, buying guides, Umrah and travel planning, and Live TV.
 
 Shopping guides, travel planning and how-tos from the Deals Trend team.
 
+Automotive
+
+## [Car care essentials every driver should keep](https://dealstrend.com/b/car-care-essentials.html)
+
+Compare practical car care essentials, from tyre checks and cleaning supplies to emergency gear, with fit, safety and value questions before you buy.
+
+By Deals Trend15 min read
+
+[Read more](https://dealstrend.com/b/car-care-essentials.html)
+
 Home & living
 
-## [Cash on Delivery Online Shopping: How It Works and What to Check Before You Pay](https://dealstrend.com/b/cash-on-delivery-online-shopping.html)
+### [Cash on Delivery Online Shopping: How It Works and What to Check Before You Pay](https://dealstrend.com/b/cash-on-delivery-online-shopping.html)
 
 How cash on delivery online shopping works, which markets support it, what to inspect before paying, and how returns work when the parcel is wrong.
 
 By Deals Trend15 min read
 
-[Read more](https://dealstrend.com/b/cash-on-delivery-online-shopping.html)
+[Read the guide](https://dealstrend.com/b/cash-on-delivery-online-shopping.html)
 
 Live TV
 
@@ -126,13 +136,3 @@ A practical Umrah checklist: passport and visa documents, what to pack for Makka
 By Deals Trend1 min read
 
 [Read the guide](https://dealstrend.com/b/umrah-travel-checklist.html)
-
-Shopping guides
-
-### [Air conditioners (split) size fit compatibility Pakistan: Size, Fit and Compatibility Checklist](https://dealstrend.com/b/air-conditioners-split-in-pakistan-size-fit-and-compatibility-checklist.html)
-
-Compare Air Conditioners (Split) in Pakistan: listing details, fit and delivered costs. Read product, delivery and return information before ordering.
-
-By Deals Trend15 min read
-
-[Read the guide](https://dealstrend.com/b/air-conditioners-split-in-pakistan-size-fit-and-compatibility-checklist.html)

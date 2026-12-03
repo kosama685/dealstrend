@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Toys & Games
 
-> Shop 177 Toys & Games products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 177 Toys & Games deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 177 products · page 1 of 2. Filter by price, store and stock.
 

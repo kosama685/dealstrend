@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Kitchen & Dining
 
-> Shop 78 Kitchen & Dining products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 78 Kitchen & Dining deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 78 products. Filter by price, store and stock.
 

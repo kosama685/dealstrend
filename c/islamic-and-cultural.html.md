@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Islamic & Cultural
 
-> Shop 167 Islamic & Cultural products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 167 Islamic & Cultural deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 167 products · page 1 of 2. Filter by price, store and stock.
 

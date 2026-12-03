@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Beauty & Cosmetics
 
-> Shop 45 Beauty & Cosmetics products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 45 Beauty & Cosmetics deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 45 products. Filter by price, store and stock.
 

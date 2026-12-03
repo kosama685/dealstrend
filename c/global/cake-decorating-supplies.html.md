@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Cake Decorating Supplies
 
-> Explore Cake Decorating Supplies supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final price
+> Find Cake Decorating Supplies from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price.
 
 256 products · 4 with video. Search and filter all 256.
 

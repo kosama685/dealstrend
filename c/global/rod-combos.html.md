@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Rod Combos
 
-> Explore Rod Combos supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final price before
+> Find Rod Combos from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price. Compare options first.
 
 438 products · 5 with video. Search and filter all 438.
 

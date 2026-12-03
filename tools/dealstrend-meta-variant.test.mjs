@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { productVariant, categoryVariant, blogVariant, processPage } from './dealstrend-meta-variant.mjs';
+import { productVariant, categoryVariant, processPage } from './dealstrend-meta-variant.mjs';
 
 const within = (d) => d.length >= 140 && d.length <= 160;
 
@@ -31,14 +31,9 @@ test('category: local and global pages', () => {
   assert.ok(within(g.desc) && g.desc.startsWith('Find 3D Pens from global suppliers'));
 });
 
-test('blog: brand sentence leads; unchanged when it cannot fit', () => {
-  const r = blogVariant('Umrah checklist', 'A practical Umrah checklist: passport and visa documents, what to pack for Makkah and Madinah, health preparation and booking tips. Deals Trend guide.');
-  assert.ok(r.desc.startsWith('Deals Trend guide: A practical Umrah checklist') && within(r.desc));
-  assert.equal(blogVariant('x', r.desc).desc, null);
-});
-
-test('noindex pages and pages outside p/, c/, b/ are not touched', () => {
+test('noindex pages and pages outside p/ and c/ are not touched', () => {
   const html = '<html><head><meta name="robots" content="noindex"><title>Lamp | Deals Trend</title></head></html>';
   assert.equal(processPage('p/lamp.html', html), null);
+  assert.equal(processPage('b/guide.html', '<html><head><title>Guide</title><meta name="description" content="A. Deals Trend guide."></head></html>'), null);
   assert.equal(processPage('about/index.html', '<html><head><title>About | Deals Trend</title></head></html>'), null);
 });

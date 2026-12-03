@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Wool & Blends
 
-> Explore Wool & Blends supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final price before
+> Find Wool & Blends from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price. Compare options first.
 
 690 products · 2 with video. Search and filter all 690.
 

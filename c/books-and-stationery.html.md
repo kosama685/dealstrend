@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Books & Stationery
 
-> Shop 392 Books & Stationery products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 392 Books & Stationery deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 392 products · page 1 of 4. Filter by price, store and stock.
 
@@ -253,6 +253,10 @@ Every order is cash on delivery in Pakistan. Delivery is Rs 250, and free on ord
 
 ### [Actuivity Book 64 PCS With 2 Pens and Eraser ( Made in China)](https://dealstrend.com/p/actuivity-book-64-pcs-with-2-pens-and-eraser-made-in-china-hhc-907770.html)
 
-## Questions about Books &…
+## Questions about Books & Stationery
+
+### How many Books & Stationery products does Deals Trend list?
+
+Deals Trend lists 392 Books & Stationery products in this…
 
 [Truncated. Read the full page at https://dealstrend.com/c/books-and-stationery.html]

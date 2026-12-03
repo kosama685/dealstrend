@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Fish Tank Decorations
 
-> Explore Fish Tank Decorations supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final price
+> Find Fish Tank Decorations from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price.
 
 89 products · 1 with video. Search and filter all 89.
 

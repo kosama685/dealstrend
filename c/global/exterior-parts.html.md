@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Exterior Parts
 
-> Explore Exterior Parts supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final price before
+> Find Exterior Parts from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price. Compare options first.
 
 1,721 products · 20 with video. Search and filter all 1,721.
 

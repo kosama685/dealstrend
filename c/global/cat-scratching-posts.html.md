@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Cat Scratching Posts
 
-> Explore Cat Scratching Posts supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final price
+> Find Cat Scratching Posts from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price. Compare all options.
 
 394 products · 13 with video. Search and filter all 394.
 

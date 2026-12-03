@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Custom Pet tags, Collars, Leashes & Harnesses
 
-> Explore Custom Pet tags, Collars, Leashes & Harnesses supplier listings at Deals Trend. Compare options, check destination availability and confirm stock
+> Find Custom Pet tags, Collars, Leashes from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price.
 
 186 products · 7 with video. Search and filter all 186.
 

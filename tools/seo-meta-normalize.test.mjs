@@ -17,7 +17,8 @@ test('titles: "page N" is preserved, so paginated titles stay unique', () => {
 });
 
 test('titles: locale suffix is shortened or dropped whole, a product option is kept', () => {
-  assert.equal(fitTitle('Audio & Entertainment – buy online in Pakistan | Deals Trend'), 'Audio & Entertainment – buy in Pakistan | Deals Trend');
+  // 61 characters with the Deals Trend brand (one shorter than Sasta Milaga), so the locale suffix must shorten.
+  assert.equal(fitTitle('Audio & Entertainments – buy online in Pakistan | Deals Trend'), 'Audio & Entertainments – buy in Pakistan | Deals Trend');
   assert.equal(fitTitle('Electronics & Appliances – buy online in Pakistan (page 2) | Deals Trend'), 'Electronics & Appliances (page 2) | Deals Trend');
   const v = fitTitle('01 Pair - Silicone Foot Care Socks Anti Cracking – Socks + Gloves | Deals Trend');
   assert.ok(v.length <= TITLE_MAX && v.includes('– Socks + Gloves'), v);

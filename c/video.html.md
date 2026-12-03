@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Video
 
-> Shop 38 Video products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Shop 38 Video products at Deals Trend with prices in PKR and cash on delivery across Pakistan. Delivery is Rs 250, and free on orders above Rs 5,000.
 
 38 products. Filter by price, store and stock.
 

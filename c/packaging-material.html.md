@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Packaging Material
 
-> Shop 1 Packaging Material products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 1 Packaging Material deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 1 products. Filter by price, store and stock.
 

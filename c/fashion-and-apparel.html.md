@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Fashion & Apparel
 
-> Shop 4,486 Fashion & Apparel products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 4,486 Fashion & Apparel deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 4,486 products · page 1 of 38. Filter by price, store and stock.
 
@@ -255,6 +255,10 @@ Every order is cash on delivery in Pakistan. Delivery is Rs 250, and free on ord
 
 ## Questions about Fashion & Apparel
 
-### How many Fashion & Apparel products does Deals Trend list?…
+### How many Fashion & Apparel products does Deals Trend list?
+
+Deals Trend lists 4,486 Fashion & Apparel products in this category, priced in PKR.
+
+### How much is delivery in Pakistan?…
 
 [Truncated. Read the full page at https://dealstrend.com/c/fashion-and-apparel.html]

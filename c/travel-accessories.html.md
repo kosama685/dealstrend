@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Travel Accessories
 
-> Shop 1 Travel Accessories products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 1 Travel Accessories deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 1 products. Filter by price, store and stock.
 

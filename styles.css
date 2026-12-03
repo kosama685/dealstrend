@@ -518,79 +518,6 @@ a[href$="all/"]>small{color:#1f6f40!important;opacity:1!important}
 /*smvar:end*/
 
 .sm-gcart__form{display:grid;gap:10px;margin-top:12px}.sm-gcart__to{display:grid;gap:4px;font-weight:600;font-size:.9rem;color:#0B3B20}.sm-gcart__to input,.sm-gcart__to textarea{font:inherit;padding:11px 12px;border:1px solid rgba(15,122,59,.28);border-radius:10px;background:#fff;width:100%;box-sizing:border-box}.sm-gcart__to input:focus-visible,.sm-gcart__to textarea:focus-visible{outline:3px solid #FF8A00;outline-offset:1px}
-/*smwa:start*/
-/* Phone and WhatsApp worldwide (footer band + contact page) */
-.smwa{--smwa-g:var(--sm-brand-green,#0F7A3B);--smwa-o:var(--sm-brand-orange,#FF8A00);--smwa-deep:var(--sm-brand-deep,#0B3B20);--smwa-light:var(--sm-brand-light,#EAF6EE);font-size:15px;line-height:1.5}
-.smwa *{box-sizing:border-box}
-.smwa__head{display:flex;align-items:center;gap:1rem;margin:0 0 1.25rem}
-.smwa__badge{flex:none;display:grid;place-items:center;width:3.4rem;height:3.4rem;border-radius:50%;background:var(--smwa-g);color:#fff;box-shadow:0 6px 18px -6px rgba(15,122,59,.55),0 2px 4px rgba(11,59,32,.2)}
-.smwa__head h2{margin:0;font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.15;letter-spacing:-.03em;font-weight:800}
-.smwa__head h2 em{font-style:normal;color:var(--smwa-o)}
-.smwa__head p{margin:.3rem 0 0;max-width:62ch;opacity:.85}
-.smwa__grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr));gap:.8rem}
-.smwa__card{position:relative;display:grid;grid-template-columns:auto 1fr;grid-template-areas:"f t" "b b";gap:.55rem .75rem;align-items:center;padding:.9rem;border-radius:14px;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s cubic-bezier(.22,1,.36,1)}
-.smwa__flag{grid-area:f;width:30px;height:20px;border-radius:3px;object-fit:cover;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
-.smwa__txt{grid-area:t;min-width:0}
-.smwa__txt strong{display:block;font-size:.95rem;font-weight:700;line-height:1.25}
-.smwa__num{display:inline-flex;align-items:center;gap:.4rem;margin-top:.1rem;font-variant-numeric:tabular-nums;text-decoration:none;font-weight:500;color:inherit;opacity:.92}
-.smwa__num:hover{text-decoration:underline}
-.smwa__ph{flex:none;color:var(--smwa-g)}
-.smwa__btn{grid-area:b;display:inline-flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.5rem .8rem;border-radius:999px;background:var(--smwa-g);color:#fff;font-size:.82rem;font-weight:600;text-decoration:none;transition:transform .3s cubic-bezier(.22,1,.36,1),background-color .2s}
-.smwa__btn span{flex:1;text-align:left}
-.smwa__btn:hover{background:#0c6531;transform:translateY(-1px)}
-.smwa__btn:active{transform:translateY(0)}
-.smwa a:focus-visible{outline:2px solid var(--smwa-o);outline-offset:2px}
-.smwa__card.is-mine::after{content:"Your team";position:absolute;top:.55rem;right:.7rem;padding:.1rem .5rem;border-radius:999px;background:var(--smwa-o);color:#1d1200;font-size:.68rem;font-weight:700}
-.smwa__card:hover{transform:translateY(-2px)}
-/* footer band: deep theme green, glass cards */
-.smwa--footer{position:relative;padding:2.2rem 0;color:#eaf6ee;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0)),radial-gradient(900px 260px at 8% 0,rgba(255,138,0,.10),transparent 60%);border-top:1px solid rgba(255,255,255,.12)}
-.smwa--footer .smwa__head h2{color:#fff}
-.smwa--footer .smwa__card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 24px -14px rgba(0,0,0,.6)}
-.smwa--footer .smwa__card:hover{box-shadow:0 16px 30px -14px rgba(0,0,0,.7),0 0 0 1px rgba(255,138,0,.35)}
-.smwa--footer .smwa__ph{color:#7fe0a6}
-.smwa--footer .smwa__num{color:#fff}
-/* contact page panel: light mint card, theme green */
-.smwa--page{padding:clamp(1.1rem,3vw,2rem);margin:0 0 2rem;border-radius:20px;color:#14291d;background:radial-gradient(700px 220px at 100% 0,rgba(255,138,0,.10),transparent 60%),linear-gradient(180deg,#fff,var(--smwa-light));border:1px solid rgba(15,122,59,.18);box-shadow:0 24px 40px -28px rgba(11,59,32,.45),0 2px 6px rgba(11,59,32,.08)}
-.smwa--page .smwa__head h2{color:var(--smwa-deep)}
-.smwa--page .smwa__card{background:#fff;border:1px solid rgba(15,122,59,.14);box-shadow:0 10px 22px -16px rgba(11,59,32,.5)}
-.smwa--page .smwa__card:hover{box-shadow:0 16px 28px -16px rgba(11,59,32,.55)}
-/* specificity: the page and footer themes style links and h2 inside their containers */
-.smwa .smwa__btn,.smwa .smwa__btn:visited{color:#fff;text-decoration:none}
-.smwa .smwa__btn span{color:#fff;font-weight:600;text-transform:none;letter-spacing:0}
-.smwa .smwa__head h2{text-transform:none;letter-spacing:-.03em;font-size:clamp(1.4rem,2.6vw,2rem);font-weight:800;line-height:1.15;margin:0;padding:0;border:0}
-.smwa .smwa__head h2 em{color:var(--smwa-o);font-style:normal}
-.smwa .smwa__txt strong{text-transform:none;letter-spacing:0}
-.smwa--page .smwa__num,.smwa--page .smwa__num:visited{color:var(--smwa-deep)}
-.smwa--page .smwa__head p{color:#355243}
-.smwa--page .smwa__head h2{color:var(--smwa-deep)}
-.smwa--footer .smwa__head h2,.smwa--footer .smwa__num,.smwa--footer .smwa__num:visited{color:#fff}
-.smwa--footer .smwa__head p{color:#cfe6d8}
-.smwa .smwa__num span{white-space:nowrap}
-.smwa .smwa__btn svg,.smwa .smwa__num svg{display:inline-block;flex:none;width:16px;height:16px;stroke:currentColor;fill:none}
-.smwa .smwa__btn svg{color:#fff}
-@media (max-width:560px){
-.smwa__head{align-items:flex-start}.smwa__badge{width:2.8rem;height:2.8rem}
-.smwa__grid{grid-template-columns:1fr;gap:.55rem}
-.smwa__card{grid-template-columns:auto 1fr auto;grid-template-areas:"f t b";padding:.7rem .8rem}
-.smwa .smwa__btn{width:2.7rem;height:2.7rem;padding:0;justify-content:center;border-radius:50%}
-.smwa .smwa__btn span,.smwa .smwa__btn svg:last-child{display:none}
-.smwa .smwa__btn svg:first-child{width:20px;height:20px}
-.smwa__card.is-mine::after{top:.35rem;right:3.7rem}
-.smwa .smwa__num{font-size:.86rem}
-}
-/* narrow phones: two team columns cannot hold a full international number */
-@media (max-width:420px){
-footer.smf .smwa__grid{grid-template-columns:1fr}
-footer.smf .smwa__card,footer.smf .smwa__card:nth-child(-n+6){grid-column:auto;border-inline-start:0}
-.smwa .smwa__num span{white-space:nowrap}
-}
-/* narrow cards: the "Your team" badge must never sit over the country name or number */
-@media (max-width:760px){
-.smwa__card.is-mine::after{position:static;grid-column:1/-1;justify-self:start;margin:.35rem 0 0;padding:.12rem .55rem;border-radius:999px;line-height:1.5}
-footer.smf .smwa__card.is-mine::after{position:static;top:auto;right:auto;grid-column:1/-1;justify-self:start}
-}
-@media (prefers-reduced-motion:reduce){.smwa__card,.smwa__btn{transition:none}.smwa__card:hover{transform:none}}
-/*smwa:end*/
 /*footer-v2:start*/
 /* Footer v2: navy panel, coral accents, curved promise strip, compact regional WhatsApp panel.
    Pure CSS layer over the existing footer markup (partials/chrome.json); no content, link or number is changed here.
@@ -1033,3 +960,65 @@ footer.smf .smf-pay svg{color:#fff}
 body[data-view]:not([data-view="app"]) #sm-visa-enquiry { display: none !important; }
 @media (max-width:640px) { .sm-visa-enquiry { margin: 14px auto 42px; padding: 18px 14px; border-radius: 18px; } .sm-visa-enquiry__header { align-items: stretch; gap: 14px; margin-bottom: 20px; } .sm-visa-enquiry__cta { width: 100%; box-sizing: border-box; } .sm-visa-enquiry .sm-pg__bar--visa { padding: 14px; } .sm-visa-enquiry .sm-pg__sel { min-width: 100%; } .sm-visa-enquiry .sm-visa { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion:reduce) { .sm-visa-lead__jump, .sm-visa-enquiry__cta, .sm-visa-enquiry .sm-visa__card { transition: none; transform: none; } }
+/*smwa:start*/
+/* Phone and WhatsApp worldwide (footer band + contact page) */
+.smwa{--smwa-g:var(--sm-brand-green,#0F7A3B);--smwa-o:var(--sm-brand-orange,#FF8A00);--smwa-deep:var(--sm-brand-deep,#0B3B20);--smwa-light:var(--sm-brand-light,#EAF6EE);font-size:15px;line-height:1.5}
+.smwa *{box-sizing:border-box}
+.smwa__head{display:flex;align-items:center;gap:1rem;margin:0 0 1.25rem}
+.smwa__badge{flex:none;display:grid;place-items:center;width:3.4rem;height:3.4rem;border-radius:50%;background:var(--smwa-g);color:#fff;box-shadow:0 6px 18px -6px rgba(15,122,59,.55),0 2px 4px rgba(11,59,32,.2)}
+.smwa__head h2{margin:0;font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.15;letter-spacing:-.03em;font-weight:800}
+.smwa__head h2 em{font-style:normal;color:var(--smwa-o)}
+.smwa__head p{margin:.3rem 0 0;max-width:62ch;opacity:.85}
+.smwa__grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr));gap:.8rem}
+.smwa__card{position:relative;display:grid;grid-template-columns:auto 1fr;grid-template-areas:"f t" "b b";gap:.55rem .75rem;align-items:center;padding:.9rem;border-radius:14px;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s cubic-bezier(.22,1,.36,1)}
+.smwa__flag{grid-area:f;width:30px;height:20px;border-radius:3px;object-fit:cover;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.smwa__txt{grid-area:t;min-width:0}
+.smwa__txt strong{display:block;font-size:.95rem;font-weight:700;line-height:1.25}
+.smwa__num{display:inline-flex;align-items:center;gap:.4rem;margin-top:.1rem;font-variant-numeric:tabular-nums;text-decoration:none;font-weight:500;color:inherit;opacity:.92}
+.smwa__num:hover{text-decoration:underline}
+.smwa__ph{flex:none;color:var(--smwa-g)}
+.smwa__btn{grid-area:b;display:inline-flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.5rem .8rem;border-radius:999px;background:var(--smwa-g);color:#fff;font-size:.82rem;font-weight:600;text-decoration:none;transition:transform .3s cubic-bezier(.22,1,.36,1),background-color .2s}
+.smwa__btn span{flex:1;text-align:left}
+.smwa__btn:hover{background:#0c6531;transform:translateY(-1px)}
+.smwa__btn:active{transform:translateY(0)}
+.smwa a:focus-visible{outline:2px solid var(--smwa-o);outline-offset:2px}
+.smwa__card.is-mine::after{content:"Your team";position:absolute;top:.55rem;right:.7rem;padding:.1rem .5rem;border-radius:999px;background:var(--smwa-o);color:#1d1200;font-size:.68rem;font-weight:700}
+.smwa__card:hover{transform:translateY(-2px)}
+/* footer band: deep theme green, glass cards */
+.smwa--footer{position:relative;padding:2.2rem 0;color:#eaf6ee;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0)),radial-gradient(900px 260px at 8% 0,rgba(255,138,0,.10),transparent 60%);border-top:1px solid rgba(255,255,255,.12)}
+.smwa--footer .smwa__head h2{color:#fff}
+.smwa--footer .smwa__card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 24px -14px rgba(0,0,0,.6)}
+.smwa--footer .smwa__card:hover{box-shadow:0 16px 30px -14px rgba(0,0,0,.7),0 0 0 1px rgba(255,138,0,.35)}
+.smwa--footer .smwa__ph{color:#7fe0a6}
+.smwa--footer .smwa__num{color:#fff}
+/* contact page panel: light mint card, theme green */
+.smwa--page{padding:clamp(1.1rem,3vw,2rem);margin:0 0 2rem;border-radius:20px;color:#14291d;background:radial-gradient(700px 220px at 100% 0,rgba(255,138,0,.10),transparent 60%),linear-gradient(180deg,#fff,var(--smwa-light));border:1px solid rgba(15,122,59,.18);box-shadow:0 24px 40px -28px rgba(11,59,32,.45),0 2px 6px rgba(11,59,32,.08)}
+.smwa--page .smwa__head h2{color:var(--smwa-deep)}
+.smwa--page .smwa__card{background:#fff;border:1px solid rgba(15,122,59,.14);box-shadow:0 10px 22px -16px rgba(11,59,32,.5)}
+.smwa--page .smwa__card:hover{box-shadow:0 16px 28px -16px rgba(11,59,32,.55)}
+/* specificity: the page and footer themes style links and h2 inside their containers */
+.smwa .smwa__btn,.smwa .smwa__btn:visited{color:#fff;text-decoration:none}
+.smwa .smwa__btn span{color:#fff;font-weight:600;text-transform:none;letter-spacing:0}
+.smwa .smwa__head h2{text-transform:none;letter-spacing:-.03em;font-size:clamp(1.4rem,2.6vw,2rem);font-weight:800;line-height:1.15;margin:0;padding:0;border:0}
+.smwa .smwa__head h2 em{color:var(--smwa-o);font-style:normal}
+.smwa .smwa__txt strong{text-transform:none;letter-spacing:0}
+.smwa--page .smwa__num,.smwa--page .smwa__num:visited{color:var(--smwa-deep)}
+.smwa--page .smwa__head p{color:#355243}
+.smwa--page .smwa__head h2{color:var(--smwa-deep)}
+.smwa--footer .smwa__head h2,.smwa--footer .smwa__num,.smwa--footer .smwa__num:visited{color:#fff}
+.smwa--footer .smwa__head p{color:#cfe6d8}
+.smwa .smwa__num span{white-space:nowrap}
+.smwa .smwa__btn svg,.smwa .smwa__num svg{display:inline-block;flex:none;width:16px;height:16px;stroke:currentColor;fill:none}
+.smwa .smwa__btn svg{color:#fff}
+@media (max-width:560px){
+.smwa__head{align-items:flex-start}.smwa__badge{width:2.8rem;height:2.8rem}
+.smwa__grid{grid-template-columns:1fr;gap:.55rem}
+.smwa__card{grid-template-columns:auto 1fr auto;grid-template-areas:"f t b";padding:.7rem .8rem}
+.smwa .smwa__btn{width:2.7rem;height:2.7rem;padding:0;justify-content:center;border-radius:50%}
+.smwa .smwa__btn span,.smwa .smwa__btn svg:last-child{display:none}
+.smwa .smwa__btn svg:first-child{width:20px;height:20px}
+.smwa__card.is-mine::after{top:.35rem;right:3.7rem}
+.smwa .smwa__num{font-size:.86rem}
+}
+@media (prefers-reduced-motion:reduce){.smwa__card,.smwa__btn{transition:none}.smwa__card:hover{transform:none}}
+/*smwa:end*/

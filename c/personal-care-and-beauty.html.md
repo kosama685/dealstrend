@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Personal Care & Beauty
 
-> Shop 272 Personal Care & Beauty products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 272 Personal Care & Beauty deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 272 products · page 1 of 3. Filter by price, store and stock.
 

@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Islamic Essentials
 
-> Shop 19 Islamic Essentials products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Browse 19 Islamic Essentials deals on Deals Trend with prices in PKR, cash on delivery across Pakistan and 7-day returns. Order online or on WhatsApp.
 
 19 products. Filter by price, store and stock.
 

@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-03",
+  "total": 59,
+  "ready": 42,
+  "legacyNeedsExpansion": 11,
+  "dueBlocked": 0,
+  "futureBlocked": 0,
+  "regressions": 0,
+  "articles": [
+    {
+      "slug": "how-cash-on-delivery-works",
+      "publish": "2026-11-09",
+      "words": 170,
+      "status": "legacy-needs-expansion",
+      "publishable": true
+    },
+    {
+      "slug": "umrah-travel-checklist",
+      "publish": "2026-11-10",
+      "words": 172,
+      "status": "legacy-needs-expansion",
+      "publishable": true
+    },
+    {
+      "slug": "choosing-wireless-earbuds-on-a-budget",
+      "publish": "2026-11-12",
+      "words": 115,
+      "status": "legacy-needs-expansion",
+      "publishable": true
+    },
+    {
+      "slug": "kitchen-organisation-ideas-small-homes",
+      "publish": "2026-11-14",
+      "words": 95,
+      "status": "legacy-needs-expansion",
+      "publishable": true
+    },
+    {
+      "slug": "ordering-global-items-price-confirmation",
+      "publish": "2026-11-18",
+      "words": 111,
+      "status": "legacy-needs-expansion",
+      "publishable": true
+    },
+    {
+      "slug": "finding-cheaper-flights-flexible-dates",
+      "publish": "2026-11-20",
+      "words": 116,
+      "status": "legacy-needs-expansion",
+      "publishable": true
+    },
+    {
+      "slug": "winter-skincare-basics",
+      "publish": "2026-11-23",
+      "words": 74,
+      "status": "legacy-needs-expansion",
+      "publishable": true
+    },
+    {
+      "slug": "gift-ideas-under-2000",
+      "publish": "2026-11-26",
+      "words": 67,
+      "status": "legacy-needs-expansion",
+      "publishable": true
+    },
+    {
+      "slug": "watching-live-tv-on-sasta-milaga",
+      "publish": "2026-11-30",
+      "words": 69,
+      "status": "legacy-needs-expansion",
+      "publishable": true
+    },
+    {
+      "slug": "automotive-in-pakistan-size-fit-and-compatibility-checklist",
+      "publish": "2026-11-12",
+      "words": 2817,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "audio-entertainment-in-pakistan-size-fit-and-compatibility-checklist",
+      "publish": "2026-11-12",
+      "words": 2826,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "air-fresheners-in-pakistan-size-fit-and-compatibility-checklist",
+      "publish": "2026-11-11",
+      "words": 2949,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "air-conditioners-split-in-pakistan-size-fit-and-compatibility-checklist",
+      "publish": "2026-11-10",
+      "words": 2836,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "academic-books-in-pakistan-size-fit-and-compatibility-checklist",
+      "publish": "2026-11-10",
+      "words": 2884,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "abayas-hijabs-in-pakistan-size-fit-and-compatibility-checklist",
+      "publish": "2026-11-09",
+      "words": 2843,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-gift-wrapping-boxes-to-buy-in-faisalabad-practical-shopping-guide",
+      "publish": "2026-11-09",
+      "words": 2952,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-gardening-tools-to-buy-in-peshawar-practical-shopping-guide",
+      "publish": "2026-11-08",
+      "words": 2956,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-gadgets-to-buy-in-rawalpindi-practical-shopping-guide",
+      "publish": "2026-11-08",
+      "words": 2956,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-furniture-to-buy-in-islamabad-practical-shopping-guide",
+      "publish": "2026-11-07",
+      "words": 2973,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-fitness-gear-to-buy-in-lahore-practical-shopping-guide",
+      "publish": "2026-11-07",
+      "words": 607,
+      "status": "legacy-needs-expansion",
+      "publishable": true
+    },
+    {
+      "slug": "best-fitness-equipment-to-buy-in-karachi-practical-shopping-guide",
+      "publish": "2026-11-06",
+      "words": 2923,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-first-aid-medical-devices-to-buy-in-pakistan-practical-shopping-guide",
+      "publish": "2026-11-06",
+      "words": 2866,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-events-gifting-to-buy-in-faisalabad-practical-shopping-guide",
+      "publish": "2026-11-05",
+      "words": 2859,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-electronics-appliances-to-buy-in-peshawar-practical-shopping-guide",
+      "publish": "2026-11-04",
+      "words": 2920,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-educational-creative-to-buy-in-rawalpindi-practical-shopping-guide",
+      "publish": "2026-11-04",
+      "words": 2898,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-earphones-bluetooth-devices-to-buy-in-islamabad-practical-shopping-guide",
+      "publish": "2026-11-03",
+      "words": 2902,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-dresses-maxi-dresses-to-buy-in-lahore-practical-shopping-guide",
+      "publish": "2026-11-03",
+      "words": 2954,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-cookware-to-buy-in-karachi-practical-shopping-guide",
+      "publish": "2026-11-02",
+      "words": 2986,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-computers-laptops-to-buy-in-pakistan-practical-shopping-guide",
+      "publish": "2026-11-02",
+      "words": 2813,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-cleansers-face-wash-to-buy-in-multan-practical-shopping-guide",
+      "publish": "2026-11-01",
+      "words": 2972,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "spot-fake-black-friday-tech-deals-2026",
+      "publish": "2026-11-01",
+      "words": 2724,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-cleaning-organization-to-buy-in-faisalabad-practical-shopping-guide",
+      "publish": "2026-11-01",
+      "words": 2863,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-car-accessories-to-buy-in-rawalpindi-practical-shopping-guide",
+      "publish": "2026-10-31",
+      "words": 2996,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "shopping-from-the-cj-supplier-collection",
+      "publish": "2026-10-31",
+      "words": 306,
+      "status": "legacy-needs-expansion",
+      "publishable": true
+    },
+    {
+      "slug": "best-camping-gear-to-buy-in-islamabad-practical-shopping-guide",
+      "publish": "2026-10-30",
+      "words": 2950,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-cameras-photography-to-buy-in-lahore-practical-shopping-guide",
+      "publish": "2026-10-30",
+      "words": 2953,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-bluetooth-speakers-to-buy-in-pakistan-practical-shopping-guide",
+      "publish": "2026-10-29",
+      "words": 2846,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-belts-wallets-to-buy-in-multan-practical-shopping-guide",
+      "publish": "2026-10-28",
+      "words": 2814,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-bedding-linen-to-buy-in-faisalabad-practical-shopping-guide",
+      "publish": "2026-10-28",
+      "words": 2861,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-bed-sheets-to-buy-in-peshawar-practical-shopping-guide",
+      "publish": "2026-10-27",
+      "words": 2871,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-beauty-cosmetics-to-buy-in-rawalpindi-practical-shopping-guide",
+      "publish": "2026-10-27",
+      "words": 2953,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-bath-body-soaps-to-buy-in-islamabad-practical-shopping-guide",
+      "publish": "2026-10-26",
+      "words": 2847,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-bakeware-to-buy-in-lahore-practical-shopping-guide",
+      "publish": "2026-10-26",
+      "words": 2895,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-bags-to-buy-in-karachi-practical-shopping-guide",
+      "publish": "2026-10-25",
+      "words": 2984,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-backpacks-duffel-bags-to-buy-in-pakistan-practical-shopping-guide",
+      "publish": "2026-10-25",
+      "words": 2960,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-automotive-to-buy-in-faisalabad-practical-shopping-guide",
+      "publish": "2026-10-24",
+      "words": 2991,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-audio-entertainment-to-buy-in-peshawar-practical-shopping-guide",
+      "publish": "2026-10-23",
+      "words": 2874,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-air-fresheners-to-buy-in-islamabad-practical-shopping-guide",
+      "publish": "2026-10-22",
+      "words": 2944,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-air-conditioners-split-to-buy-in-lahore-practical-shopping-guide",
+      "publish": "2026-10-22",
+      "words": 2974,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-academic-books-to-buy-in-karachi-practical-shopping-guide",
+      "publish": "2026-10-10",
+      "words": 2871,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "best-abayas-hijabs-to-buy-in-pakistan-practical-shopping-guide",
+      "publish": "2026-10-10",
+      "words": 2863,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "cash-on-delivery-online-shopping",
+      "publish": "2026-12-02",
+      "words": 2883,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "car-care-essentials",
+      "publish": "2026-12-03",
+      "words": 2930,
+      "status": "ready",
+      "publishable": true
+    },
+    {
+      "slug": "budget-kitchen-gadgets-small-kitchens",
+      "publish": "2026-12-07",
+      "words": 2882,
+      "status": "scheduled-ready",
+      "publishable": false
+    },
+    {
+      "slug": "hajj-umrah-luggage-tips",
+      "publish": "2026-12-07",
+      "words": 2909,
+      "status": "scheduled-ready",
+      "publishable": false
+    },
+    {
+      "slug": "power-bank-buying-guide",
+      "publish": "2026-12-12",
+      "words": 2917,
+      "status": "scheduled-ready",
+      "publishable": false
+    },
+    {
+      "slug": "winter-clothing-shopping-guide",
+      "publish": "2026-12-17",
+      "words": 2908,
+      "status": "scheduled-ready",
+      "publishable": false
+    },
+    {
+      "slug": "budget-gift-buying-guide",
+      "publish": "2026-12-22",
+      "words": 2804,
+      "status": "scheduled-ready",
+      "publishable": false
+    },
+    {
+      "slug": "home-office-setup-on-a-budget",
+      "publish": "2026-12-29",
+      "words": 2899,
+      "status": "scheduled-ready",
+      "publishable": false
+    }
+  ]
+}

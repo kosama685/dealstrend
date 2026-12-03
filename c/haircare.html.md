@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Haircare
 
-> Shop 1 Haircare products at Deals Trend with prices in PKR and cash on delivery across Pakistan.
+> Shop 1 Haircare products at Deals Trend with prices in PKR and cash on delivery across Pakistan. Delivery is Rs 250, and free on orders above Rs 5,000.
 
 1 products. Filter by price, store and stock.
 

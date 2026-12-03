@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Women's Sleeveless Tops
 
-> Explore Women's Sleeveless Tops supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final price
+> Find Women's Sleeveless Tops from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price.
 
 27 products · 3 with video. Search and filter all 27.
 

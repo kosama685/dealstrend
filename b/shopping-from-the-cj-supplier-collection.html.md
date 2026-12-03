@@ -4,7 +4,7 @@ Published: 2026-10-31
 
 # Shopping from the CJ supplier collection
 
-> Choose product options, check delivery to your destination and review the final total before paying Deals Trend. Read more on Deals Trend.
+> Choose product options, check delivery to your destination and review the final total before paying Deals Trend.
 
 31 October 2026By Deals Trend team2 min read
 
@@ -38,9 +38,9 @@ Browse Books & Stationery, Tools & DIY or the [global supplier collection](https
 
 ## Latest guides
 
+- [**Car care essentials every driver should keep** 3 December 2026](https://dealstrend.com/b/car-care-essentials.html)
 - [**Cash on Delivery Online Shopping: How It Works and What to Check Before You Pay** 2 December 2026](https://dealstrend.com/b/cash-on-delivery-online-shopping.html)
 - [**Watching Live TV on Deals Trend** 30 November 2026](https://dealstrend.com/b/watching-live-tv-on-sasta-milaga.html)
-- [**Gift ideas under Rs 2,000** 26 November 2026](https://dealstrend.com/b/gift-ideas-under-2000.html)
 
 [Travel**Plan your next trip** Flights · Hotels · Umrah packagesStart planning](https://dealstrend.com/travel/)
 

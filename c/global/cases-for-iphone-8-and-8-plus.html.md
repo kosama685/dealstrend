@@ -3,7 +3,7 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 # Cases For iPhone 8 & 8 Plus
 
-> Explore Cases For iPhone 8 & 8 Plus supplier listings at Deals Trend. Compare options, check destination availability and confirm stock, shipping and final
+> Find Cases For iPhone 8 & 8 Plus from global suppliers on Deals Trend. Check destination availability and confirm stock, shipping and final price.
 
 676 products · 11 with video. Search and filter all 676.
 
