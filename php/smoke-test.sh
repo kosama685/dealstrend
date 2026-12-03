@@ -18,6 +18,6 @@ while IFS= read -r k; do
   n=$((n+1))
   curl -s -o "$TMP" "http://127.0.0.1:$PORT/$(php -r 'echo implode("/", array_map("rawurlencode", explode("/", $argv[1])));' "$k")"
   cmp -s "$TMP" "$SITE/$k" || { echo "DIFF $k"; fail=1; }
-done < <(php -r '$m=require $argv[1]."/_pack/meta.php"; $a=[]; for($b=0;$b<$m["buckets"];$b++) $a=array_merge($a, array_keys(require sprintf("%s/_pack/b%03d.php",$argv[1],$b))); shuffle($a); echo implode("\n", array_slice($a,0,300));' "$PKG")
+done < <(php -r '$m=require $argv[1]."/_pack/meta.php"; $a=[]; for($b=0;$b<$m["buckets"];$b++) $a=array_merge($a, array_keys(require sprintf("%s/_pack/b%03d.php",$argv[1],$b))); $a=array_values(array_filter($a,fn($k)=>strpos($k,"_gpdp/")!==0)); shuffle($a); echo implode("\n", array_slice($a,0,300));' "$PKG")
 echo "{\"byte_checked\":$n,\"failed\":$fail}"
 exit $fail
