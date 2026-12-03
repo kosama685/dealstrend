@@ -1,0 +1,155 @@
+name: Travel provider live verification and isolated gateway release
+on:
+  push:
+    branches: [fix/travel-search-live-20261201, travel/provider-comparison-20261201, fix/travel-public-gateway-502, fix/travel-worker-fetch-compatibility, main]
+    paths: ['workers/travel-comparison/**', 'travel/assets/js/provider-model.mjs', 'tools/travel-provider-live.mjs', 'tools/duffel-live-readonly.mjs', '.github/workflows/travel-provider-release.yml']
+  workflow_dispatch:
+    inputs:
+      full_provider_audit:
+        description: 'Run additional authenticated flight, hotel and car inventory tests (uses provider quota)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: travel-provider-release-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Validate contracts
+        run: node --test travel/tests/provider-model.test.mjs workers/travel-comparison/*.test.mjs
+  live-read-only:
+    if: github.event_name == 'workflow_dispatch' && inputs.full_provider_audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Check real provider searches without bookings or payments
+        env:
+          KTEMIA_API_KEY: ${{ secrets.KTEMIA_API_KEY }}
+        run: node tools/travel-provider-live.mjs
+  duffel-live-read-only:
+    if: github.event_name == 'workflow_dispatch' && inputs.full_provider_audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Test actual live Duffel search without booking
+        env:
+          DUFFEL_LIVE_TOKEN: ${{ secrets.DUFFEL_LIVE_TOKEN }}
+        run: node tools/duffel-live-readonly.mjs
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      KTEMIA_API_KEY: ${{ secrets.KTEMIA_API_KEY }}
+      DUFFEL_LIVE_TOKEN: ${{ secrets.DUFFEL_LIVE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Verify exclusive route ownership before deployment
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$CLOUDFLARE_API_TOKEN" && test -n "$CLOUDFLARE_ACCOUNT_ID" && test -n "$KTEMIA_API_KEY" && test -n "$DUFFEL_LIVE_TOKEN"
+          zone=$(curl -fsS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" 'https://api.cloudflare.com/client/v4/zones?name=dealstrend.com' | jq -er '.result | if length==1 then .[0].id else error("zone not found") end')
+          routes=$(curl -fsS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/zones/$zone/workers/routes")
+          jq -e '.success == true and ([.result[] | select(.pattern=="sastamilaga.com/api/travel-comparison/*" and .script!="sasta-travel-comparison")] | length==0)' <<< "$routes" >/dev/null
+          domains=$(curl -fsS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/domains")
+          jq -e '.success == true and ([.result[] | select(.hostname=="travel-api.sastamilaga.com" and .service!="sasta-travel-comparison")] | length==0)' <<< "$domains" >/dev/null
+          echo "TRAVEL_ZONE_ID=$zone" >> "$GITHUB_ENV"
+      - name: Deploy isolated JavaScript gateway and secret
+        working-directory: workers/travel-comparison
+        shell: bash
+        run: |
+          set -euo pipefail
+          npx --yes wrangler@4.169.1 deploy --var SEARCH_ENABLED:true
+          node -e 'process.stdout.write(JSON.stringify({KTEMIA_API_KEY:process.env.KTEMIA_API_KEY,DUFFEL_LIVE_TOKEN:process.env.DUFFEL_LIVE_TOKEN}))' | npx --yes wrangler@4.169.1 secret bulk
+      - name: Verify dedicated custom domain and CORS
+        shell: bash
+        run: |
+          set -euo pipefail
+          api='https://travel-api.sastamilaga.com/api/travel-comparison'
+          ready=0
+          for i in $(seq 1 18); do
+            if curl --connect-timeout 8 --max-time 12 -fsS "$api/health" | jq -e '.enabled==true and .duffel==true and .version=="20261201-4"' >/dev/null; then ready=1; break; fi
+            sleep 10
+          done
+          test "$ready" = 1
+          code=$(curl --max-time 30 -sS -D /tmp/travel-cors -o /tmp/travel-options -w '%{http_code}' -X OPTIONS "$api/search" -H 'Origin: https://dealstrend.com' -H 'Access-Control-Request-Method: POST' -H 'Access-Control-Request-Headers: content-type')
+          echo "Public CORS: HTTP $code"
+          test "$code" = 204
+          grep -iq '^access-control-allow-origin: https://dealstrend.com' /tmp/travel-cors
+          echo "Public gateway health and CORS verified."
+  public-duffel:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify live Duffel flight inventory through deployed Worker
+        shell: bash
+        run: |
+          set -euo pipefail
+          api='https://travel-api.sastamilaga.com/api/travel-comparison'
+          dep=$(date -u -d '+21 days' +%F)
+          ret=$(date -u -d '+28 days' +%F)
+          body=$(jq -nc --arg dep "$dep" --arg ret "$ret" '{type:"flights",from:"KHI",to:"DMM",dep:$dep,ret:$ret,pax:1,rooms:1,cabin:"economy",currency:"USD"}')
+          code=$(curl --max-time 110 -sS -X POST "$api/duffel" -H 'Origin: https://dealstrend.com' -H 'Content-Type: application/json' --data "$body" -o /tmp/duffel.json -w '%{http_code}')
+          echo "Public Duffel: HTTP $code"
+          if [ "$code" != 200 ]; then
+            jq -c '{stage,code,upstreamStatus,failureType}' /tmp/duffel.json || true
+            exit 1
+          fi
+          jq -e '.results | type=="array" and length>0' /tmp/duffel.json >/dev/null
+          jq -r '"Public Duffel: "+(.results|length|tostring)+" live offers"' /tmp/duffel.json
+  public-ktemia:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify live Ktemia flights through deployed Worker (single attempt)
+        shell: bash
+        run: |
+          set -euo pipefail
+          api='https://travel-api.sastamilaga.com/api/travel-comparison'
+          dep=$(date -u -d '+21 days' +%F)
+          ret=$(date -u -d '+28 days' +%F)
+          body=$(jq -nc --arg dep "$dep" --arg ret "$ret" '{type:"flights",from:"KHI",to:"DMM",dep:$dep,ret:$ret,pax:1,rooms:1,cabin:"economy",currency:"USD"}')
+          code=$(curl --max-time 110 -sS -X POST "$api/search" -H 'Origin: https://dealstrend.com' -H 'Content-Type: application/json' --data "$body" -o /tmp/ktemia.json -w '%{http_code}')
+          echo "Public Ktemia: HTTP $code"
+          if [ "$code" != 200 ]; then
+            jq -c '{stage,code,upstreamStatus,failureType}' /tmp/ktemia.json || true
+            if [ "$code" = 429 ]; then
+              echo "::error::Ktemia quota or rate limit reached. Do not retry automatically. Check provider allowance."
+            fi
+            exit 1
+          fi
+          jq -e '.flights | type=="array" and length>0' /tmp/ktemia.json >/dev/null
+          jq -r '"Public Ktemia: "+(.flights|length|tostring)+" flight results"' /tmp/ktemia.json

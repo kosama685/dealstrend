@@ -1,0 +1,934 @@
+{
+  "date": "2026-11-30",
+  "source": "OpenSEO keyword metrics; estimates, not confirmed traffic or virality",
+  "publicationPolicy": "Research only; publish only when inventory, delivery, local content and canonical URL are verified. Null is unknown, not zero.",
+  "competitorBenchmark": {
+    "market": "United States",
+    "language": "en",
+    "amazon": {
+      "estimatedOrganicTraffic": 249469333,
+      "organicKeywords": 37336489
+    },
+    "alibaba": {
+      "estimatedOrganicTraffic": 522553,
+      "organicKeywords": 989036
+    }
+  },
+  "markets": [
+    {
+      "country": "Pakistan",
+      "language": "en",
+      "locationCode": 2586,
+      "requested": [
+        "smart watch",
+        "air fryer",
+        "humidifier",
+        "wireless earbuds",
+        "power bank",
+        "online shopping in pakistan",
+        "cheap flights",
+        "hotel booking",
+        "kitchen accessories",
+        "home decor",
+        "travel accessories",
+        "baby food feeder"
+      ],
+      "rows": [
+        {
+          "keyword": "cheap flights",
+          "monthlyVolume": 40500,
+          "difficulty": 33,
+          "intent": "commercial",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 22200
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 22200
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 49500
+            }
+          ]
+        },
+        {
+          "keyword": "smart watch",
+          "monthlyVolume": 33100,
+          "difficulty": 5,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 33100
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 27100
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 27100
+            }
+          ]
+        },
+        {
+          "keyword": "air fryer",
+          "monthlyVolume": 18100,
+          "difficulty": 0,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 27100
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 18100
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 18100
+            }
+          ]
+        },
+        {
+          "keyword": "power bank",
+          "monthlyVolume": 12100,
+          "difficulty": 2,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 14800
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 12100
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 14800
+            }
+          ]
+        },
+        {
+          "keyword": "home decor",
+          "monthlyVolume": 8100,
+          "difficulty": 32,
+          "intent": "commercial",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 9900
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 8100
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 8100
+            }
+          ]
+        },
+        {
+          "keyword": "humidifier",
+          "monthlyVolume": 8100,
+          "difficulty": 58,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 9900
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 5400
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 5400
+            }
+          ]
+        },
+        {
+          "keyword": "online shopping in pakistan",
+          "monthlyVolume": 6600,
+          "difficulty": 30,
+          "intent": "commercial",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 9900
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 6600
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 6600
+            }
+          ]
+        },
+        {
+          "keyword": "kitchen accessories",
+          "monthlyVolume": 5400,
+          "difficulty": 0,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 5400
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 5400
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 5400
+            }
+          ]
+        },
+        {
+          "keyword": "wireless earbuds",
+          "monthlyVolume": 3600,
+          "difficulty": 27,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 1300
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 1600
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 5400
+            }
+          ]
+        },
+        {
+          "keyword": "hotel booking",
+          "monthlyVolume": 1900,
+          "difficulty": 5,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 2400
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 1900
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 2900
+            }
+          ]
+        },
+        {
+          "keyword": "travel accessories",
+          "monthlyVolume": 210,
+          "difficulty": 0,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 260
+            }
+          ]
+        },
+        {
+          "keyword": "baby food feeder",
+          "monthlyVolume": null,
+          "difficulty": null,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 7,
+              "search_volume": 0
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "country": "Pakistan",
+      "language": "ur",
+      "locationCode": 2586,
+      "requested": [
+        "آن لائن شاپنگ",
+        "اسمارٹ واچ",
+        "ایئر فرائر",
+        "سستے فضائی ٹکٹ",
+        "موبائل اسیسریز"
+      ],
+      "rows": [],
+      "error": null
+    },
+    {
+      "country": "Saudi Arabia",
+      "language": "ar",
+      "locationCode": 2682,
+      "requested": [
+        "ساعات ذكية",
+        "قلاية هوائية",
+        "سماعات لاسلكية",
+        "حجز طيران",
+        "حجز فنادق",
+        "اكسسوارات الجوال"
+      ],
+      "rows": [
+        {
+          "keyword": "حجز طيران",
+          "monthlyVolume": 450000,
+          "difficulty": 52,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 301000
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 368000
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 450000
+            }
+          ]
+        },
+        {
+          "keyword": "قلاية هوائية",
+          "monthlyVolume": 27100,
+          "difficulty": 0,
+          "intent": "informational",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 22200
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 33100
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 22200
+            }
+          ]
+        },
+        {
+          "keyword": "حجز فنادق",
+          "monthlyVolume": 14800,
+          "difficulty": 35,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 8100
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 12100
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 14800
+            }
+          ]
+        },
+        {
+          "keyword": "ساعات ذكية",
+          "monthlyVolume": 1300,
+          "difficulty": 0,
+          "intent": "commercial",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 1300
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 1600
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 1300
+            }
+          ]
+        },
+        {
+          "keyword": "سماعات لاسلكية",
+          "monthlyVolume": 1000,
+          "difficulty": 0,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 1000
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 1300
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 1300
+            }
+          ]
+        },
+        {
+          "keyword": "اكسسوارات الجوال",
+          "monthlyVolume": 480,
+          "difficulty": 0,
+          "intent": "commercial",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 390
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 390
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 590
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "country": "United States",
+      "language": "en",
+      "locationCode": 2840,
+      "requested": [
+        "air fryer",
+        "wireless earbuds",
+        "humidifier",
+        "power bank",
+        "travel accessories",
+        "christmas gifts",
+        "cyber monday deals"
+      ],
+      "rows": [
+        {
+          "keyword": "air fryer",
+          "monthlyVolume": 673000,
+          "difficulty": 33,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 673000
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 673000
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 823000
+            }
+          ]
+        },
+        {
+          "keyword": "humidifier",
+          "monthlyVolume": 301000,
+          "difficulty": 21,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 246000
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 201000
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 165000
+            }
+          ]
+        },
+        {
+          "keyword": "cyber monday deals",
+          "monthlyVolume": 246000,
+          "difficulty": 15,
+          "intent": "commercial",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 165000
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 450000
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 135000
+            }
+          ]
+        },
+        {
+          "keyword": "wireless earbuds",
+          "monthlyVolume": 135000,
+          "difficulty": 38,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 90500
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 49500
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 74000
+            }
+          ]
+        },
+        {
+          "keyword": "christmas gifts",
+          "monthlyVolume": 90500,
+          "difficulty": 32,
+          "intent": "commercial",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 110000
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 40500
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 14800
+            }
+          ]
+        },
+        {
+          "keyword": "power bank",
+          "monthlyVolume": 90500,
+          "difficulty": 46,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 90500
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 90500
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 90500
+            }
+          ]
+        },
+        {
+          "keyword": "travel accessories",
+          "monthlyVolume": 6600,
+          "difficulty": 11,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 6600
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 5400
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 5400
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "country": "Germany",
+      "language": "de",
+      "locationCode": 2276,
+      "requested": [
+        "Heißluftfritteuse",
+        "Smartwatch",
+        "Luftbefeuchter",
+        "kabellose Kopfhörer",
+        "Reisezubehör"
+      ],
+      "rows": [
+        {
+          "keyword": "heißluftfritteuse",
+          "monthlyVolume": 201000,
+          "difficulty": 0,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 201000
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 165000
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 135000
+            }
+          ]
+        },
+        {
+          "keyword": "smartwatch",
+          "monthlyVolume": 165000,
+          "difficulty": 29,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 165000
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 165000
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 165000
+            }
+          ]
+        },
+        {
+          "keyword": "luftbefeuchter",
+          "monthlyVolume": 40500,
+          "difficulty": 8,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 33100
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 18100
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 14800
+            }
+          ]
+        },
+        {
+          "keyword": "kabellose kopfhörer",
+          "monthlyVolume": 8100,
+          "difficulty": 10,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 8100
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 8100
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 6600
+            }
+          ]
+        },
+        {
+          "keyword": "reisezubehör",
+          "monthlyVolume": 390,
+          "difficulty": 0,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 320
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 320
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "country": "France",
+      "language": "fr",
+      "locationCode": 2250,
+      "requested": [
+        "friteuse sans huile",
+        "montre connectée",
+        "écouteurs sans fil",
+        "humidificateur",
+        "accessoires de voyage"
+      ],
+      "rows": [
+        {
+          "keyword": "montre connectée",
+          "monthlyVolume": 110000,
+          "difficulty": 22,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 135000
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 135000
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 110000
+            }
+          ]
+        },
+        {
+          "keyword": "écouteurs sans fil",
+          "monthlyVolume": 90500,
+          "difficulty": 5,
+          "intent": "informational",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 110000
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 90500
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 90500
+            }
+          ]
+        },
+        {
+          "keyword": "friteuse sans huile",
+          "monthlyVolume": 14800,
+          "difficulty": 0,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 14800
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 12100
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 12100
+            }
+          ]
+        },
+        {
+          "keyword": "humidificateur",
+          "monthlyVolume": 8100,
+          "difficulty": 0,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 6600
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 4400
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 4400
+            }
+          ]
+        },
+        {
+          "keyword": "accessoires de voyage",
+          "monthlyVolume": 390,
+          "difficulty": 0,
+          "intent": "transactional",
+          "recentMonths": [
+            {
+              "year": 2026,
+              "month": 10,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 9,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 8,
+              "search_volume": 170
+            }
+          ]
+        }
+      ],
+      "error": null
+    }
+  ],
+  "cityResearch": {
+    "status": "blocked_by_provider_credit_balance",
+    "locationsVerified": [
+      "Karachi,Sindh,Pakistan",
+      "Lahore,Punjab,Pakistan",
+      "Riyadh,Riyadh Province,Saudi Arabia",
+      "Dubai,Dubai,United Arab Emirates"
+    ],
+    "metrics": [],
+    "note": "City identifiers verified; search volume unavailable. Do not substitute national volumes for city demand."
+  }
+}

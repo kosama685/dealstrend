@@ -1,0 +1,121 @@
+name: Restore MCP OAuth discovery and consent routes
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - edge/sasta-smcs-oauth-bridge.mjs
+      - edge/sasta-smcs-oauth-bridge.test.mjs
+      - .github/workflows/smcs-oauth-route.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: smcs-oauth-route
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: {node-version: '20'}
+      - name: Verify the OAuth proxy is narrow and fails closed
+        run: |
+          node --check edge/sasta-smcs-oauth-bridge.mjs
+          node --test edge/sasta-smcs-oauth-bridge.test.mjs
+      - name: Require Cloudflare deployment secrets
+        shell: bash
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN" || { echo '::error::CLOUDFLARE_API_TOKEN missing'; exit 1; }
+          test -n "$CLOUDFLARE_ACCOUNT_ID" || { echo '::error::CLOUDFLARE_ACCOUNT_ID missing'; exit 1; }
+      - name: Check WordPress OAuth plugin is live
+        id: origin_ready
+        shell: bash
+        run: |
+          set -euo pipefail
+          status=$(curl -fsS --max-time 20 'https://sastamilaga.com/wp-json/smcs/v1/status' || true)
+          discovery=$(curl -fsS --max-time 20 'https://sastamilaga.com/wp-json/smcs/v1/.well-known/oauth-protected-resource' || true)
+          if jq -e '.plugin == "sm-commerce-suite" and .version == "1.1.0" and .mcp_enabled == true' <<<"$status" >/dev/null 2>&1 &&
+             jq -e '.resource == "https://sastamilaga.com/wp-json/smcs/v1/mcp"' <<<"$discovery" >/dev/null 2>&1; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+            echo '::warning::WordPress plugin 1.1.0 OAuth routes are not live; edge route deployment deferred.'
+          fi
+      - name: Deploy isolated WordPress OAuth proxy
+        if: steps.origin_ready.outputs.ready == 'true'
+        run: npx --yes wrangler@3 deploy edge/sasta-smcs-oauth-bridge.mjs --name sasta-smcs-oauth-bridge-v1 --compatibility-date 2026-12-01
+      - name: Confirm isolated Worker refuses unrelated routes
+        if: steps.origin_ready.outputs.ready == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://sasta-smcs-oauth-bridge-v1.usamaestonia.workers.dev
+          test "$(curl -sS --max-time 15 -o /dev/null -w '%{http_code}' "$base/cart/")" = 404
+          test "$(curl -sS --max-time 15 -o /dev/null -w '%{http_code}' "$base/wp-json/")" = 404
+      - name: Attach only OAuth routes, verify live, roll back on failure
+        if: steps.origin_ready.outputs.ready == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          API=https://api.cloudflare.com/client/v4
+          AUTH="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          zone=$(curl -fsS --max-time 20 -H "$AUTH" "$API/zones?name=dealstrend.com" | jq -er '.result | if length==1 then .[0].id else error("zone unavailable") end')
+          route_api="$API/zones/$zone/workers/routes"
+          routes=$(curl -fsS --max-time 20 -H "$AUTH" "$route_api?per_page=100")
+          test "$(jq -r '.result_info.total_pages // 1' <<<"$routes")" = 1
+          script=sasta-smcs-oauth-bridge-v1
+          created=()
+          release_verified=false
+          rollback() {
+            if [ "$release_verified" != true ] && [ "${#created[@]}" -gt 0 ]; then
+              for id in "${created[@]}"; do curl -fsS --max-time 20 -X DELETE -H "$AUTH" "$route_api/$id" >/dev/null || true; done
+              echo '::error::New OAuth routes failed verification and were removed'
+            fi
+          }
+          trap rollback EXIT
+          for pattern in \
+            'dealstrend.com/.well-known/oauth-protected-resource*' \
+            'dealstrend.com/.well-known/oauth-authorization-server*' \
+            'dealstrend.com/smcs-oauth/*'; do
+            existing=$(jq -c --arg p "$pattern" '[.result[]? | select(.pattern==$p)][0] // empty' <<<"$routes")
+            if [ -n "$existing" ]; then
+              test "$(jq -r .script <<<"$existing")" = "$script" || { echo "::error::$pattern belongs to another Worker"; exit 1; }
+              test "$(jq -r .request_limit_fail_open <<<"$existing")" = false || { echo "::error::$pattern must fail closed"; exit 1; }
+            else
+              result=$(curl -fsS --max-time 20 -X POST -H "$AUTH" -H 'Content-Type: application/json' \
+                --data "$(jq -n --arg p "$pattern" --arg s "$script" '{pattern:$p,script:$s,request_limit_fail_open:false}')" "$route_api")
+              created+=("$(jq -er 'if .success then .result.id else error("route creation failed") end' <<<"$result")")
+            fi
+          done
+          verified=false
+          for attempt in 1 2 3 4 5 6; do
+            headers=$(mktemp)
+            body=$(mktemp)
+            code=$(curl -sS --max-time 25 --max-redirs 0 -D "$headers" -o "$body" -w '%{http_code}' 'https://dealstrend.com/.well-known/oauth-protected-resource')
+            echo "MCP discovery attempt $attempt: HTTP $code"
+            if [ "$code" = 200 ] && grep -qi '^x-sasta-commerce-origin: namecheap' "$headers" &&
+               jq -e '.resource == "https://sastamilaga.com/wp-json/smcs/v1/mcp" and (.authorization_servers | index("https://dealstrend.com"))' "$body" >/dev/null; then verified=true; fi
+            rm -f "$headers" "$body"
+            if [ "$verified" = true ]; then break; fi
+            sleep 5
+          done
+          test "$verified" = true
+          auth_doc=$(curl -fsS --max-time 20 'https://dealstrend.com/.well-known/oauth-authorization-server')
+          jq -e '.issuer == "https://dealstrend.com" and (.authorization_endpoint | startswith("https://dealstrend.com/")) and (.token_endpoint | startswith("https://sastamilaga.com/wp-json/smcs/v1/"))' <<<"$auth_doc" >/dev/null
+          headers=$(mktemp)
+          code=$(curl -sS --max-time 20 --max-redirs 0 -D "$headers" -o /dev/null -w '%{http_code}' 'https://dealstrend.com/smcs-oauth/authorize')
+          echo "MCP consent validation HTTP $code"
+          test "$code" = 400
+          grep -qi '^x-sasta-commerce-origin: namecheap' "$headers"
+          rm -f "$headers"
+          release_verified=true
+          trap - EXIT

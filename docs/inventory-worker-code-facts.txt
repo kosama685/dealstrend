@@ -1,0 +1,414 @@
+## bestwebdeveloper-mcp  bytes=7156
+57:    const len = Number(r.headers.get("content-length")||0);
+59:    const body = (await r.text()).slice(0,50000);
+## bwd-ai-readiness-robots  bytes=7757
+5:const SNAPSHOT="# ============================================================\n# bestwebdeveloper.org â€” Production robots.txt\n# Standard: RFC 9309 / Googlebot Compliant\n# Last Audit: October 2026\n#\n# CONTENT RES
+10: finish();out.push('User-agent: Google-Extended\nAllow: /\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /*?set_currency=\nDisallow: /*&set_currency=\nDisallow: /*?bwd_language_choice=','Sitemap: ht
+13: if(!response.body||Number(response.headers.get('content-length')||0)>65536)return null;
+## bwd-crawl-robots  bytes=6745
+5:const POLICY = "# ============================================================\n# bestwebdeveloper.org — Production robots.txt\n# Standard: RFC 9309 / Googlebot Compliant\n# Last Audit: November 2026\n#\n# CONTENT RESE
+## bwd-favicon-fallback  bytes=384
+## bwd-media-gateway  bytes=10779
+16:  if (Number(request.headers.get('Content-Length')||0)>LIMIT) throw new Error('size');
+51:  const declared=Number(res.headers.get('Content-Length')||0);
+75:  const headers=new Headers();meta.writeHttpMetadata(headers);headers.set('ETag',meta.httpEtag);headers.set('X-BWD-SHA256',meta.customMetadata.sha256);headers.set('Accept-Ranges','bytes');headers.set('X-Content-Type-O
+80:  let status=200;if(ranged&&object.range){const {offset,length}=object.range;headers.set('Content-Range',`bytes ${offset}-${offset+length-1}/${meta.size}`);headers.set('Content-Length',String(length));status=206;}
+108:          if(request.method==='HEAD')response=new Response(null,{headers:{'X-BWD-SHA256':object.customMetadata?.sha256||'','Content-Length':String(object.size),'Cache-Control':'private,no-store'}});
+109:          else if(backup&&url.searchParams.get('download')==='1') {const data=await bucket.get(key);response=new Response(data.body,{headers:{'Cache-Control':'private,no-store','Content-Type':'application/octet-strea
+115:    const headers=new Headers(response.headers);if(request.headers.get('Origin')===ORIGIN){headers.set('Access-Control-Allow-Origin',ORIGIN);headers.set('Vary','Origin');headers.set('Access-Control-Expose-Headers','C
+## bwd-performance-static  bytes=760
+## bwd-project-brief-builder  bytes=9577
+## bwd-public-discovery  bytes=5490
+4:const CURATED="# Best Web Developer (BWD)\n\n> Best Web Developer provides web development, AI automation, search engine optimization, AI search consulting, digital marketing and design services. This directory priorit
+## bwd-public-page-protection  bytes=11969
+12:var PUBLIC_XML = /^\/(?:sitemap_index|[a-z0-9_-]+-sitemap[0-9]*|bwd-language-sitemap(?:-[a-z0-9-]+)?|bwd-world-sitemap(?:-[0-9]+)?)\.xml$/;
+34:  if (Number(response.headers.get("Content-Length") || 0) > max || !response.body) return null;
+67:    if (!response) response = await fetch(key, { redirect: "manual", cache: "no-store", signal: AbortSignal.timeout(5e3), cf: { cacheTtlByStatus: { "100-599": -1 } } });
+141:  if (requestUrl.hostname === HOST && ["GET", "HEAD"].includes(request.method) && /^\/bwd-sitemap(?:-(?:pt|tax)_[a-z0-9_-]+-[0-9]+)?\.xml$/.test(requestUrl.pathname)) return Response.redirect(`https://${HOST}/sitemap
+171:      origin = await fetch(request, { redirect: "manual", cache: "no-store", signal: AbortSignal.timeout(3e4), cf: { cacheTtlByStatus: { "100-599": -1 } } });
+## bwd-recovery-crawler  bytes=6440
+39:  const low = html.slice(0, 120000).toLowerCase();
+45:  const declared = Number(response.headers.get("content-length") || 0);
+## bwd-translation-service  bytes=27498
+25: if(Number(request.headers.get('Content-Length')||0)>limit)throw Error('body_too_large');
+## bwd-wordpress-cron  bytes=3917
+## sasta-account-links-v10  bytes=12626
+4:const ROBOTS_TEXT="User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /cart/\nDisallow: /checkout/\nDisallow: /my-account/\n\nUser-agent: GPTBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallo
+5:const BACKUP='https://kosama685.github.io/dealstrend',CANONICAL='https://dealstrend.com';
+16: if(/^\/(?:sitemap\.xml|sitemap_index\.xml|sitemap-[a-z0-9-]+\.xml)$/i.test(url.pathname))return 'sitemap';
+23:  const path=kind==='home'?'/':url.pathname==='/sitemap_index.xml'?'/sitemap.xml':url.pathname;
+25:  const response=await fetch(target,{method:'GET',redirect:'follow',headers:{Accept:kind==='home'?'text/html':'*/*'},cf:{cacheEverything:true,cacheTtl:120}});
+31:  'x-sasta-recovery':'github-readonly','x-sasta-recovery-cause':String(cause).slice(0,40),'x-content-type-options':'nosniff'});
+38:   headers.set('x-sasta-checkout','disabled-during-origin-outage');
+44:   if(url.pathname==='/sitemap.xml'||url.pathname==='/sitemap_index.xml'){
+48:     if(xml.includes('</sitemapindex>')&&!xml.includes(CANONICAL+'/blog/sitemap.xml'))xml=xml.replace('</sitemapindex>','<sitemap><loc>'+CANONICAL+'/blog/sitemap.xml</loc></sitemap></sitemapindex>');
+111: if(kind==='home'||kind==='asset'||kind==='product'||kind==='sitemap'||kind==='public')return fallback(request,url,kind,'github_static_primary');
+## sasta-blog-contact-design-v2  bytes=13783
+11:const foot='<div class="promise footpromise">🚚 Worldwide Shopping <span>🛡️ Secure Shopping</span><span>↺ Returns</span><span>🎧 WhatsApp Support</span></div><footer><div class="footer-main"><section><a class="logo" hre
+25:  if(p==="/blog/sitemap.xml"){
+## sasta-brand-pages-v1  bytes=21340
+22: if(p==='/blog/sitemap.xml'){const q=await env.BLOG_DB.prepare("SELECT slug,publish_date FROM blog_posts WHERE status='published' AND publish_date<=date('now') ORDER BY publish_date DESC LIMIT 1000").all();return resp
+## sasta-canonical-sync-v11  bytes=81057
+28:const ROBOTS_TEXT="User-agent: *\nAllow: /\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /wp-login.php\nDisallow: /wp-json/\nDisallow: /api/\nDisallow: /wc-api/\nDisallow: /admin/\nDisallow: /backu
+29:const BACKUP='https://kosama685.github.io/dealstrend',CANONICAL='https://dealstrend.com';
+41: if(/^\/(?:sitemap\.xml|sitemap_index\.xml|sitemap-[a-z0-9-]+\.xml)$/i.test(url.pathname))return 'sitemap';
+48:  const path=kind==='home'?'/':url.pathname==='/sitemap_index.xml'?'/sitemap.xml':url.pathname;
+50:  const response=await fetch(target,{method:'GET',redirect:'follow',headers:{Accept:kind==='home'?'text/html':'*/*'},cf:{cacheEverything:true,cacheTtl:120}});
+55:  return new Response(req.method==='HEAD'?null:body,{status:404,headers:{'content-type':plain?'text/plain; charset=utf-8':'text/html; charset=utf-8','cache-control':'public,max-age=60,s-maxage=60','x-robots-tag':'noin
+62:  'x-sasta-recovery':'github-readonly','x-sasta-recovery-cause':String(cause).slice(0,40),'x-content-type-options':'nosniff'});
+93:   headers.set('x-sasta-checkout','disabled-during-origin-outage');
+115:   if(url.pathname==='/sitemap-pages.xml'){
+126:   if(url.pathname==='/sitemap.xml'||url.pathname==='/sitemap_index.xml'){
+130:     if(xml.includes('</sitemapindex>')&&!xml.includes(CANONICAL+'/blog/sitemap.xml'))xml=xml.replace('</sitemapindex>','<sitemap><loc>'+CANONICAL+'/blog/sitemap.xml</loc></sitemap></sitemapindex>');
+172: return new Response(null,{status:301,headers:{Location:'https://dealstrend.com'+path+u.search,'Cache-Control':'public, max-age=300','X-Sasta-SEO':'canonical-url-v1'}});
+230: if(kind==='home'||kind==='asset'||kind==='product'||kind==='sitemap'||kind==='public')return fallback(request,url,kind,'github_static_primary');
+## sasta-catalog-facet-evidence-v1  bytes=3168
+## sasta-catalog-freight-continuity-v1  bytes=25448
+## sasta-catalog-readonly-v1  bytes=5200
+4:const O=new Set(['https://kosama685.github.io','https://dealstrend.com','https://www.dealstrend.com']);
+25: if(sample&&String(sample.pid).toUpperCase()===r.cj_product_id){if(String(sample.description||'').trim()){desc=C(sample.description).slice(0,16000);origin='cj_connected_account_snapshot'};if(Array.isArray(sample.varia
+29:return answer(req,{product:{sku:r.sku,source,pid:source==='cj'?r.cj_product_id:null,title:C(r.name),category:C(r.categories),images,videoUrls:Array.isArray(meta.video_urls)?meta.video_urls.filter(x=>/^https:\/\//.test
+## sasta-cj-storefront-preview-v1  bytes=114630
+40: return `<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(desc
+79: if(request?.headers.get('X-Sasta-Healthcheck')==='1')headers.set('X-Sasta-Healthcheck','1');
+83: const length=Number(r.headers.get('content-length')||0);if(length>3_000_000)throw Object.assign(Error('Supplier response exceeds the rendering budget.'),{status:502,code:'oversize_response'});
+89:function pageResponse(html,{status=200,privatePage=false}={}){return new Response(html,{status,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':privatePage?'private,no-store':status===200?'public,max
+135: const productSchema={'@context':'https://schema.org','@type':'Product','@id':SITE+canonicalPath+'#product',name,description:description.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').slice(0,4000),image:imgs,sku:p.prod
+180: if(request.headers.get('X-CJ-Fragment')==='1')return Response.json({body:page.body,title:page.title,description:page.description,canonical:page.canonical,robots:page.robots},{headers:{'Cache-Control':'no-store','X-S
+185: if(/^\/sitemap-cj(?:-(?:products|categories|guides|images))?\.xml$/.test(path)){
+189:  return new Response(xml,{headers:{'Content-Type':'application/xml; charset=utf-8','Cache-Control':'public,max-age=60,s-maxage=180','X-Sasta-Renderer':'cj-ssr-v1','X-Content-Type-Options':'nosniff'}});
+193: return new Response(text,{headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'public,max-age=60,s-maxage=180','X-Sasta-Renderer':'cj-ssr-v1','X-Content-Type-Options':'nosniff'}});
+231: const response=new Response(body,{headers:{'Content-Type':upstream.headers.get('content-type'),'Content-Length':String(size),'Cache-Control':'public,max-age=86400,s-maxage=604800','X-Content-Type-Options':'nosniff',
+247:  if(path==='/sitemap-global-qualified.xml'||path.startsWith('/sitemaps/global-qualified/'))return Response.redirect(SITE+'/sitemap-cj-products.xml',301);
+249:  if(['/feed-cj.json','/feed-cj.xml'].includes(path))try{
+250:   const d=await bridge(env,'feed',{},request),ttl=Math.min(60,...d.items.map(x=>Math.max(0,300-Math.ceil((Date.now()-Date.parse(x.checked_at))/1000)))),items=d.items.map(x=>({id:x.id,item_group_id:x.pid,title:x.titl
+255:  if(/^\/sitemap-cj(?:-(?:products|categories|guides|images))?\.xml$/.test(path)||['/llms.txt','/llms-full.txt'].includes(path))try{return await discovery(env,request,path);}catch(e){return new Response('Live discove
+## sasta-cj-storefront-v1  bytes=1217
+4:// Deals Trend: the storefront is now fully static on GitHub Pages.
+16:      cf: { cacheEverything: false, cacheTtl: 0 },
+## sasta-cj-variants-shipping  bytes=12730
+15:  if(Number(r.headers.get('content-length')||0)>MAX_JSON_BYTES)throw new Error('provider_payload_too_large');
+33:const CORS_ORIGINS=new Set(['https://dealstrend.com','https://www.dealstrend.com','https://kosama685.github.io']);
+63:  const size=Number(response.headers.get('content-length')||0);
+## sasta-cj-video-proxy  bytes=13696
+42:  for (const name of ['Content-Length','Content-Range','ETag','Last-Modified']) if(upstream.headers.has(name))h.set(name,upstream.headers.get(name));
+90:    const bytes=Number(r.headers.get('Content-Length')||0);
+149:    // Cache API creates 206/304 from a complete cached object with Content-Length.
+164:      const h=cleanHeaders(upstream,claim), length=Number(h.get('Content-Length'));
+173:      if(selected){h.set('Content-Range',`bytes ${selected.start}-${selected.end}/${size}`);h.set('Content-Length',String(selected.end-selected.start+1));return new Response(slice(upstream.body,selected.start,selecte
+## sasta-clean-global-route-v1  bytes=2388
+30:    'X-Sasta-Global-Route':pr?'dynamic-product':'static-group',
+## sasta-commerce-safe-v9  bytes=11297
+4:const ROBOTS_TEXT="User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /cart/\nDisallow: /checkout/\nDisallow: /my-account/\n\nUser-agent: GPTBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallo
+5:const BACKUP='https://kosama685.github.io/dealstrend',CANONICAL='https://dealstrend.com';
+16: if(/^\/(?:sitemap\.xml|sitemap_index\.xml|sitemap-[a-z0-9-]+\.xml)$/i.test(url.pathname))return 'sitemap';
+23:  const path=kind==='home'?'/':url.pathname==='/sitemap_index.xml'?'/sitemap.xml':url.pathname;
+25:  const response=await fetch(target,{method:'GET',redirect:'follow',headers:{Accept:kind==='home'?'text/html':'*/*'},cf:{cacheEverything:true,cacheTtl:120}});
+31:  'x-sasta-recovery':'github-readonly','x-sasta-recovery-cause':String(cause).slice(0,40),'x-content-type-options':'nosniff'});
+38:   headers.set('x-sasta-checkout','disabled-during-origin-outage');
+44:   if(url.pathname==='/sitemap.xml'||url.pathname==='/sitemap_index.xml'){
+48:     if(xml.includes('</sitemapindex>')&&!xml.includes(CANONICAL+'/blog/sitemap.xml'))xml=xml.replace('</sitemapindex>','<sitemap><loc>'+CANONICAL+'/blog/sitemap.xml</loc></sitemap></sitemapindex>');
+110: if(kind==='home'||kind==='asset'||kind==='product'||kind==='sitemap'||kind==='public')return fallback(request,url,kind,'github_static_primary');
+## sasta-csv-products-scheduler  bytes=7944
+15:    const r=await fetch(SITE+'/wp-json/wc/v3'+path,{method,redirect:'manual',cache:'no-store',signal:ctrl.signal,headers:{'Authorization':'Basic '+btoa('kosama685:'+env.WP_APP_PASSWORD),'Accept':'application/json','Co
+97:    if(!env.ADMIN_TOKEN||request.headers.get('X-Sasta-Import-Token')!==env.ADMIN_TOKEN)return send({error:'unauthorized'},403);
+## sasta-d1-catalog  bytes=113642
+## sasta-faq-static-recovery-v1  bytes=1050
+14:      cf: { cacheEverything: false, cacheTtl: 0 },
+## sasta-github-blog-primary-v5  bytes=8249
+4:const ROBOTS_TEXT="User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /cart/\nDisallow: /checkout/\nDisallow: /my-account/\n\nUser-agent: GPTBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallo
+5:const BACKUP='https://kosama685.github.io/dealstrend',CANONICAL='https://dealstrend.com';
+16: if(/^\/(?:sitemap\.xml|sitemap_index\.xml|sitemap-[a-z0-9-]+\.xml)$/i.test(url.pathname))return 'sitemap';
+23:  const path=kind==='home'?'/':url.pathname==='/sitemap_index.xml'?'/sitemap.xml':url.pathname;
+25:  const response=await fetch(target,{method:'GET',redirect:'follow',headers:{Accept:kind==='home'?'text/html':'*/*'},cf:{cacheEverything:true,cacheTtl:120}});
+31:  'x-sasta-recovery':'github-readonly','x-sasta-recovery-cause':String(cause).slice(0,40),'x-content-type-options':'nosniff'});
+38:   headers.set('x-sasta-checkout','disabled-during-origin-outage');
+42:  if(kind==='sitemap'){let xml=await response.text();if(xml.length<100||xml.length>10000000||(!xml.includes('<sitemapindex')&&!xml.includes('<urlset')))throw Error('invalid_sitemap');xml=xml.replaceAll(BACKUP,CANONICA
+57: if(kind==='home'||kind==='asset'||kind==='product'||kind==='sitemap')return fallback(request,url,kind,'github_static_primary');
+## sasta-github-edge-public-v6  bytes=9175
+4:const ROBOTS_TEXT="User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /cart/\nDisallow: /checkout/\nDisallow: /my-account/\n\nUser-agent: GPTBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallo
+5:const BACKUP='https://kosama685.github.io/dealstrend',CANONICAL='https://dealstrend.com';
+16: if(/^\/(?:sitemap\.xml|sitemap_index\.xml|sitemap-[a-z0-9-]+\.xml)$/i.test(url.pathname))return 'sitemap';
+23:  const path=kind==='home'?'/':url.pathname==='/sitemap_index.xml'?'/sitemap.xml':url.pathname;
+25:  const response=await fetch(target,{method:'GET',redirect:'follow',headers:{Accept:kind==='home'?'text/html':'*/*'},cf:{cacheEverything:true,cacheTtl:120}});
+31:  'x-sasta-recovery':'github-readonly','x-sasta-recovery-cause':String(cause).slice(0,40),'x-content-type-options':'nosniff'});
+38:   headers.set('x-sasta-checkout','disabled-during-origin-outage');
+44:   if(url.pathname==='/sitemap.xml'||url.pathname==='/sitemap_index.xml'){
+48:     if(xml.includes('</sitemapindex>')&&!xml.includes(CANONICAL+'/blog/sitemap.xml'))xml=xml.replace('</sitemapindex>','<sitemap><loc>'+CANONICAL+'/blog/sitemap.xml</loc></sitemap></sitemapindex>');
+80: if(kind==='home'||kind==='asset'||kind==='product'||kind==='sitemap'||kind==='public')return fallback(request,url,kind,'github_static_primary');
+## sasta-github-no-banner-v8  bytes=8581
+4:const ROBOTS_TEXT="User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /cart/\nDisallow: /checkout/\nDisallow: /my-account/\n\nUser-agent: GPTBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallo
+5:const BACKUP='https://kosama685.github.io/dealstrend',CANONICAL='https://dealstrend.com';
+16: if(/^\/(?:sitemap\.xml|sitemap_index\.xml|sitemap-[a-z0-9-]+\.xml)$/i.test(url.pathname))return 'sitemap';
+23:  const path=kind==='home'?'/':url.pathname==='/sitemap_index.xml'?'/sitemap.xml':url.pathname;
+25:  const response=await fetch(target,{method:'GET',redirect:'follow',headers:{Accept:kind==='home'?'text/html':'*/*'},cf:{cacheEverything:true,cacheTtl:120}});
+31:  'x-sasta-recovery':'github-readonly','x-sasta-recovery-cause':String(cause).slice(0,40),'x-content-type-options':'nosniff'});
+38:   headers.set('x-sasta-checkout','disabled-during-origin-outage');
+44:   if(url.pathname==='/sitemap.xml'||url.pathname==='/sitemap_index.xml'){
+48:     if(xml.includes('</sitemapindex>')&&!xml.includes(CANONICAL+'/blog/sitemap.xml'))xml=xml.replace('</sitemapindex>','<sitemap><loc>'+CANONICAL+'/blog/sitemap.xml</loc></sitemap></sitemapindex>');
+80: if(kind==='home'||kind==='asset'||kind==='product'||kind==='sitemap'||kind==='public')return fallback(request,url,kind,'github_static_primary');
+## sasta-github-public-cookie-safe-v7  bytes=9130
+4:const ROBOTS_TEXT="User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /cart/\nDisallow: /checkout/\nDisallow: /my-account/\n\nUser-agent: GPTBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallo
+5:const BACKUP='https://kosama685.github.io/dealstrend',CANONICAL='https://dealstrend.com';
+16: if(/^\/(?:sitemap\.xml|sitemap_index\.xml|sitemap-[a-z0-9-]+\.xml)$/i.test(url.pathname))return 'sitemap';
+23:  const path=kind==='home'?'/':url.pathname==='/sitemap_index.xml'?'/sitemap.xml':url.pathname;
+25:  const response=await fetch(target,{method:'GET',redirect:'follow',headers:{Accept:kind==='home'?'text/html':'*/*'},cf:{cacheEverything:true,cacheTtl:120}});
+31:  'x-sasta-recovery':'github-readonly','x-sasta-recovery-cause':String(cause).slice(0,40),'x-content-type-options':'nosniff'});
+38:   headers.set('x-sasta-checkout','disabled-during-origin-outage');
+44:   if(url.pathname==='/sitemap.xml'||url.pathname==='/sitemap_index.xml'){
+48:     if(xml.includes('</sitemapindex>')&&!xml.includes(CANONICAL+'/blog/sitemap.xml'))xml=xml.replace('</sitemapindex>','<sitemap><loc>'+CANONICAL+'/blog/sitemap.xml</loc></sitemap></sitemapindex>');
+80: if(kind==='home'||kind==='asset'||kind==='product'||kind==='sitemap'||kind==='public')return fallback(request,url,kind,'github_static_primary');
+## sasta-github-static-primary-v4  bytes=7959
+4:const ROBOTS_TEXT="User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /cart/\nDisallow: /checkout/\nDisallow: /my-account/\n\nUser-agent: GPTBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallo
+5:const BACKUP='https://kosama685.github.io/dealstrend',CANONICAL='https://dealstrend.com';
+16: if(/^\/(?:sitemap\.xml|sitemap_index\.xml|sitemap-[a-z0-9-]+\.xml)$/i.test(url.pathname))return 'sitemap';
+23:  const path=kind==='home'?'/':url.pathname==='/sitemap_index.xml'?'/sitemap.xml':url.pathname;
+25:  const response=await fetch(target,{method:'GET',redirect:'follow',headers:{Accept:kind==='home'?'text/html':'*/*'},cf:{cacheEverything:true,cacheTtl:120}});
+31:  'x-sasta-recovery':'github-readonly','x-sasta-recovery-cause':String(cause).slice(0,40),'x-content-type-options':'nosniff'});
+38:   headers.set('x-sasta-checkout','disabled-during-origin-outage');
+57: if(kind==='home'||kind==='asset'||kind==='product'||kind==='sitemap')return fallback(request,url,kind,'github_static_primary');
+## sasta-global-category-legacy-route-v1  bytes=11391
+## sasta-global-category-seo-edge-v1  bytes=182262
+8: * An additive response transform while Github Pages and CDN caches converge.
+51:  headers.delete('content-length');headers.delete('etag');
+52:  headers.set('x-sasta-semantic-seo','verified-category-v1');
+## sasta-global-legacy-canonical-v1  bytes=2514
+## sasta-global-legacy-resilient-v2  bytes=3724
+17: const url='https://kosama685.github.io/dealstrend/data/cj/lookup/'+bucket(id).toString(16).padStart(3,'0')+'.json';
+18: const r=await fetch(url,{headers:{accept:'application/json'},signal:AbortSignal.timeout(8000),cf:{cacheEverything:true,cacheTtl:300}});
+19: if(!r.ok||Number(r.headers.get('content-length')||0)>350000)throw Error('snapshot_read_unavailable');
+## sasta-global-pdp-v6  bytes=12327
+8:var PAGES = "https://kosama685.github.io/dealstrend";
+33:      const r = await fetcher(source, { signal: AbortSignal.timeout(8e3), cf: { cacheEverything: true, cacheTtlByStatus: { "200-299": ttl, "300-599": -1 } } });
+46:  const r = await fetcher(url, { cf: { cacheTtl: ttl, cacheEverything: true } });
+128:  return new Response(withClarity(template.replace("<!--GPDP:HEAD-->", head).replace("<!--GPDP:MAIN-->", main)), { status: 404, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age
+160:    "X-Sasta-Renderer": "global-pdp-v6",
+## sasta-global-product-design-preview-v6  bytes=28994
+19:const SNAPSHOT_ORIGIN='https://kosama685.github.io/dealstrend';
+25: const r=await fetch(url,{headers:{'accept':'application/json'},signal:AbortSignal.timeout(8000),cf:{cacheEverything:true,cacheTtl:300}});
+26: if(!r.ok||Number(r.headers.get('content-length')||0)>350000)throw new Error('snapshot_missing_or_oversized');
+43:  return new Response(request.method==='HEAD'?null:html,{status:200,headers:{...obj.headers,'cache-control':'public,max-age=120,s-maxage=300','x-robots-tag':'noindex, follow','x-sasta-catalog-source':'snapshot-recover
+76: const isSitemap=url.pathname==='/global-shop/sitemap.xml';
+## sasta-global-product-design-v6  bytes=49425
+123:const SNAPSHOT_ORIGIN='https://kosama685.github.io/dealstrend';
+129: const r=await fetch(url,{headers:{'accept':'application/json'},signal:AbortSignal.timeout(8000),cf:{cacheEverything:true,cacheTtl:300}});
+130: if(!r.ok||Number(r.headers.get('content-length')||0)>350000)throw new Error('snapshot_missing_or_oversized');
+147:  return new Response(request.method==='HEAD'?null:html,{status:200,headers:{...obj.headers,'cache-control':'public,max-age=120,s-maxage=300','x-robots-tag':'noindex, follow','x-sasta-catalog-source':'snapshot-recove
+188: const isSitemap=url.pathname==='/global-shop/sitemap.xml';
+189: const sitemapPart=url.pathname.match(/^\/global-shop\/sitemaps\/([1-9][0-9]*)\.xml$/);
+198:   const rows=Array.from({length:pages},(_,i)=>'<sitemap><loc>'+BASE+'/global-shop/sitemaps/'+(i+1)+'.xml</loc></sitemap>').join('');
+## sasta-global-product-header-preview-v8  bytes=36948
+55:const SNAPSHOT_ORIGIN='https://kosama685.github.io/dealstrend';
+61: const r=await fetch(url,{headers:{'accept':'application/json'},signal:AbortSignal.timeout(8000),cf:{cacheEverything:true,cacheTtl:300}});
+62: if(!r.ok||Number(r.headers.get('content-length')||0)>350000)throw new Error('snapshot_missing_or_oversized');
+79:  return new Response(request.method==='HEAD'?null:html,{status:200,headers:{...obj.headers,'cache-control':'public,max-age=120,s-maxage=300','x-robots-tag':'noindex, follow','x-sasta-catalog-source':'snapshot-recover
+115: const isSitemap=url.pathname==='/global-shop/sitemap.xml';
+## sasta-global-product-pages  bytes=8475
+29: const isSitemap=url.pathname==='/global-shop/sitemap.xml';
+## sasta-global-product-quota-resilient-v5  bytes=24173
+19:const SNAPSHOT_ORIGIN='https://kosama685.github.io/dealstrend';
+25: const r=await fetch(url,{headers:{'accept':'application/json'},signal:AbortSignal.timeout(8000),cf:{cacheEverything:true,cacheTtl:300}});
+26: if(!r.ok||Number(r.headers.get('content-length')||0)>350000)throw new Error('snapshot_missing_or_oversized');
+43:  return new Response(request.method==='HEAD'?null:html,{status:200,headers:{...obj.headers,'cache-control':'public,max-age=120,s-maxage=300','x-robots-tag':'noindex, follow','x-sasta-catalog-source':'snapshot-recover
+72: const isSitemap=url.pathname==='/global-shop/sitemap.xml';
+## sasta-global-product-recovery-v1  bytes=13468
+## sasta-global-product-rich-v4  bytes=21711
+44: const isSitemap=url.pathname==='/global-shop/sitemap.xml';
+## sasta-global-product-seo-preview-v7  bytes=44237
+55:const SNAPSHOT_ORIGIN='https://kosama685.github.io/dealstrend';
+61: const r=await fetch(url,{headers:{'accept':'application/json'},signal:AbortSignal.timeout(8000),cf:{cacheEverything:true,cacheTtl:300}});
+62: if(!r.ok||Number(r.headers.get('content-length')||0)>350000)throw new Error('snapshot_missing_or_oversized');
+79:  return new Response(request.method==='HEAD'?null:html,{status:200,headers:{...obj.headers,'cache-control':'public,max-age=120,s-maxage=300','x-robots-tag':'noindex, follow','x-sasta-catalog-source':'snapshot-recover
+120: const isSitemap=url.pathname==='/global-shop/sitemap.xml';
+121: const sitemapPart=url.pathname.match(/^\/global-shop\/sitemaps\/([1-9][0-9]*)\.xml$/);
+130:   const rows=Array.from({length:pages},(_,i)=>'<sitemap><loc>'+BASE+'/global-shop/sitemaps/'+(i+1)+'.xml</loc></sitemap>').join('');
+## sasta-global-product-ui-preview-20261116  bytes=40690
+55:const SNAPSHOT_ORIGIN='https://kosama685.github.io/dealstrend';
+61: const r=await fetch(url,{headers:{'accept':'application/json'},signal:AbortSignal.timeout(8000),cf:{cacheEverything:true,cacheTtl:300}});
+62: if(!r.ok||Number(r.headers.get('content-length')||0)>350000)throw new Error('snapshot_missing_or_oversized');
+79:  return new Response(request.method==='HEAD'?null:html,{status:200,headers:{...obj.headers,'cache-control':'public,max-age=120,s-maxage=300','x-robots-tag':'noindex, follow','x-sasta-catalog-source':'snapshot-recover
+114: const isSitemap=url.pathname==='/global-shop/sitemap.xml';
+## sasta-global-product-universal-v3  bytes=16557
+31: const isSitemap=url.pathname==='/global-shop/sitemap.xml';
+## sasta-global-product-variants-v2  bytes=16532
+31: const isSitemap=url.pathname==='/global-shop/sitemap.xml';
+## sasta-global-product-video-preview-v7  bytes=31969
+55:const SNAPSHOT_ORIGIN='https://kosama685.github.io/dealstrend';
+61: const r=await fetch(url,{headers:{'accept':'application/json'},signal:AbortSignal.timeout(8000),cf:{cacheEverything:true,cacheTtl:300}});
+62: if(!r.ok||Number(r.headers.get('content-length')||0)>350000)throw new Error('snapshot_missing_or_oversized');
+79:  return new Response(request.method==='HEAD'?null:html,{status:200,headers:{...obj.headers,'cache-control':'public,max-age=120,s-maxage=300','x-robots-tag':'noindex, follow','x-sasta-catalog-source':'snapshot-recover
+112: const isSitemap=url.pathname==='/global-shop/sitemap.xml';
+## sasta-global-qualified-sitemaps-v1  bytes=4900
+12: *   /sitemap-global-qualified.xml
+19:const INDEX_PATH = '/sitemap-global-qualified.xml';
+20:const CHILD_PATH = /^\/sitemaps\/global-qualified\/([1-9][0-9]{0,3})\.xml$/;
+69:          parts.push('<sitemap><loc>'+ORIGIN+'/sitemaps/global-qualified/'+i+'.xml</loc></sitemap>');
+## sasta-live-tv-static-v2  bytes=3569
+6:const SOURCE = "https://raw.githubusercontent.com/kosama685/dealstrend/";
+23:    path === "/sitemap-livetv.xml"
+52:        cf: { cacheEverything: true, cacheTtl: 60 },
+86:    "X-Sasta-TV-Config": "static-world-tv",
+87:    "X-Sasta-Static-Source": "github-main-world-tv",
+89:  headers.set("X-Sasta-TV-Revision", revision);
+90:  if (request.cf?.country) headers.set("X-Sasta-Country", request.cf.country);
+## sasta-ops-guard-v1  bytes=5488
+19: sitemap: '/sitemap-global-qualified.xml',
+22: feed: '/wp-content/uploads/smcs/***.xml'
+33:  const r=await fetch(ORIGIN+path,{method,redirect:'manual',headers:{'Accept':'text/html,application/xml;q=0.9,*/*;q=0.8','User-Agent':'DealsTrend-CF-Guard/1.0'},signal:AbortSignal.timeout(10000),cf:{cacheEverything:
+## sasta-origin-failover  bytes=4675
+4:const BACKUP="https://kosama685.github.io/dealstrend/";
+19: const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deals Trend — Temporary storefront backup</title><style>body{margin:0
+21: const headers={"content-type":"text/html; charset=utf-8","cache-control":"no-store","x-robots-tag":"noindex, nofollow","retry-after":"60","x-sasta-failover":"github-readonly","x-sasta-country":country};
+34:  if(safe){const h=new Headers(response.headers);h.set("x-sasta-country",country);return new Response(response.body,{status:response.status,statusText:response.statusText,headers:h});}
+## sasta-pages-sitemap-dedupe-v1  bytes=2857
+5: * One-path crawl hygiene for /sitemap-pages.xml.
+10:const PATH='/sitemap-pages.xml';
+11:const MAX_BYTES=300000;
+14: if(typeof xml!=='string'||xml.length<60||xml.length>MAX_BYTES||
+43:   const len=Number(upstream.headers.get('content-length')||0);
+44:   if(len>MAX_BYTES)return reply('Sitemap too large',503,method);
+46:   return reply(result.clean,200,method,{'X-Sasta-Sitemap-Source':'canonical-sync-dedup-v1',
+47:     'X-Sasta-Pages-Listed':String(result.urls),
+48:     '***':String(result.removed)});
+## sasta-product-recovery-v1  bytes=13454
+9: * Server side (no database, no WordPress): name, SKU, category and main photo come from the 1,024 static lookup buckets on GitHub
+15:export const PAGES = 'https://kosama685.github.io/dealstrend';
+32:  const r = await fetcher(url, {cf: {cacheTtl: ttl, cacheEverything: true}});
+37:  const r = await fetcher(url, {cf: {cacheTtl: ttl, cacheEverything: true}});
+110:  return new Response(withClarity(template.replace('<!--GPDP:HEAD-->', head).replace('<!--GPDP:MAIN-->', main)), {status: 404, headers: {'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=6
+128:    'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=120, s-maxage=600', 'X-Sasta-Renderer': 'global-pdp-v6',
+147: const headers=new Headers(fallback.headers);headers.set('X-Sasta-Recovery','verified-catalog-snapshot');
+## sasta-product-recovery-v2  bytes=15549
+20:   return target?new Response(null,{status:301,headers:{Location:'https://dealstrend.com'+target+u.search,'Cache-Control':'public,max-age=300,s-maxage=3600','X-Sasta-Recovery':'complete-catalog-legacy-link'}}):missin
+32: const headers=new Headers(fallback.headers);headers.set('X-Sasta-Recovery','verified-catalog-snapshot');
+45: * Server side (no database, no WordPress): name, SKU, category and main photo come from the 1,024 static lookup buckets on GitHub
+51:export const PAGES = 'https://kosama685.github.io/dealstrend';
+74:      const r=await fetcher(source,{signal:AbortSignal.timeout(8000),cf:{cacheEverything:true,cacheTtlByStatus:{'200-299':ttl,'300-599':-1}}});
+83:  const r = await fetcher(url, {cf: {cacheTtl: ttl, cacheEverything: true}});
+159:  return new Response(withClarity(template.replace('<!--GPDP:HEAD-->', head).replace('<!--GPDP:MAIN-->', main)), {status: 404, headers: {'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=6
+177:    'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=120, s-maxage=600', 'X-Sasta-Renderer': 'global-pdp-v6',
+## sasta-public-github-recovery-v1  bytes=1414
+16:        headers.set('X-Sasta-Recovery',shop?'github-global-categories':'github-home');
+## sasta-publisher-media  bytes=26759
+141:    headers.set('accept-ranges','bytes');headers.set('content-length',String(ranged?object.range.length:object.size));
+147:   if(Number(request.headers.get('content-length')||0)>max)return new Response('Too large',{status:413});
+## sasta-qualified-sitemaps-quota-v2  bytes=7473
+15: *   /sitemap-global-qualified.xml
+22:const INDEX_PATH = '/sitemap-global-qualified.xml';
+23:const CHILD_PATH = /^\/sitemaps\/global-qualified\/([1-9][0-9]{0,3})\.xml$/;
+58:  r.headers.set('X-Sasta-Sitemap-Source','pdp-noindex-safe-hold');
+59:  r.headers.set('X-Sasta-Indexable-Product-Count','0');
+80:  XML_DECL+'<sitemapindex xmlns="'+XML_NS+'"><sitemap><loc>'+ORIGIN+'/sitemaps/global-qualified/1.xml</loc></sitemap></sitemapindex>':
+84: r.headers.set('X-Sasta-Sitemap-Source','last-reviewed-2026-11-14');
+85: r.headers.set('X-Sasta-Review-At',LAST_REVIEWED_UTC);
+115:          parts.push('<sitemap><loc>'+ORIGIN+'/sitemaps/global-qualified/'+i+'.xml</loc></sitemap>');
+## sasta-robots-policy-v1  bytes=1806
+5:var POLICY = "# Deals Trend \u2014 canonical crawl policy\n# The GitHub Pages mirror uses https://dealstrend.com as canonical.\n# robots.txt controls crawling, NOT security, login, or guaranteed indexing.\nUser-agent
+16:      "X-Sasta-Robots-Source": "github-main"
+## sasta-seo-origin-probe-v1  bytes=1693
+4:const PATHS=['/product-category/fashion-apparel/','/product/***/','/product/***/','/blog/','/ur/product-category/fashion-apparel/'];export default {async fetch(request,env){const url=new URL(request.url);if(request.met
+## sasta-seo-product-preview-v1  bytes=1813
+4:const ROOT='https://dealstrend.com';const escape=x=>String(x??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');export default {async fetch(req){const u=new URL(req.url);const 
+## sasta-seo-recovery-v3  bytes=7921
+4:const ROBOTS_TEXT="User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /cart/\nDisallow: /checkout/\nDisallow: /my-account/\n\nUser-agent: GPTBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallo
+5:const BACKUP='https://kosama685.github.io/dealstrend',CANONICAL='https://dealstrend.com';
+16: if(/^\/(?:sitemap\.xml|sitemap_index\.xml|sitemap-[a-z0-9-]+\.xml)$/i.test(url.pathname))return 'sitemap';
+23:  const path=kind==='home'?'/':url.pathname==='/sitemap_index.xml'?'/sitemap.xml':url.pathname;
+25:  const response=await fetch(target,{method:'GET',redirect:'follow',headers:{Accept:kind==='home'?'text/html':'*/*'},cf:{cacheEverything:true,cacheTtl:120}});
+31:  'x-sasta-recovery':'github-readonly','x-sasta-recovery-cause':String(cause).slice(0,40),'x-content-type-options':'nosniff'});
+38:   headers.set('x-sasta-checkout','disabled-during-origin-outage');
+## sasta-shop-category-alias-v1  bytes=16582
+15:      if(destination)return new Response(null,{status:301,headers:{Location:'https://dealstrend.com'+destination+url.search,'Cache-Control':'public,max-age=3600,s-maxage=86400','X-Sasta-Route':'verified-category-alia
+## sasta-sitemap-legacy-canonical-v1  bytes=1246
+11:const TARGET='https://dealstrend.com/sitemap-global-qualified.xml';
+12:const LEGACY=new Set(['/sitemap-global-products.xml','/global-shop/sitemap.xml']);
+13:const OLD_CHILD=/^\/sitemaps\/global\/[a-z0-9-]+\.xml$/;
+## sasta-static-blog-reader  bytes=11681
+39:  if(p==="/blog/sitemap.xml"){
+69: const snapshots={'/blog/':'index.html','/blog/sitemap.xml':'sitemap.xml','/blog/***/':'***.html','/blog/***/':'***.html'};
+72:   const xml=u.pathname==='/blog/sitemap.xml';
+73:   const r=await fetch('https://kosama685.github.io/dealstrend/data/blog-fallback/'+snapshots[u.pathname],{cf:{cacheTtl:300,cacheEverything:true},signal:AbortSignal.timeout(8000)});
+78:     result=new Response(html,{headers:{'Content-Type':xml?'application/xml; charset=utf-8':'text/html; charset=utf-8','Cache-Control':'public,max-age=60,s-maxage=300','X-Sasta-Blog':'verified-published-snapshot','X-C
+## sasta-static-html-normalizer-v1  bytes=2406
+15:      'X-Sasta-Route':'normalize-static-html'
+27: const headers=new Headers(result.headers);headers.delete('content-length');headers.delete('etag');headers.delete('content-encoding');
+## sasta-static-readonly-recovery  bytes=5995
+4:const BACKUP='https://kosama685.github.io/dealstrend',CANONICAL='https://dealstrend.com';
+22:  const response=await fetch(target,{method:'GET',redirect:'follow',headers:{Accept:kind==='home'?'text/html':'*/*'},cf:{cacheEverything:true,cacheTtl:120}});
+28:  'x-sasta-recovery':'github-readonly','x-sasta-recovery-cause':String(cause).slice(0,40),'x-content-type-options':'nosniff'});
+35:   headers.set('x-sasta-checkout','disabled-during-origin-outage');
+## sasta-static-readonly-recovery-v2  bytes=6870
+4:const BACKUP='https://kosama685.github.io/dealstrend',CANONICAL='https://dealstrend.com';
+15: if(/^\/(?:sitemap\.xml|sitemap_index\.xml|sitemap-[a-z0-9-]+\.xml)$/i.test(url.pathname))return 'sitemap';
+22:  const path=kind==='home'?'/':url.pathname==='/sitemap_index.xml'?'/sitemap.xml':url.pathname;
+24:  const response=await fetch(target,{method:'GET',redirect:'follow',headers:{Accept:kind==='home'?'text/html':'*/*'},cf:{cacheEverything:true,cacheTtl:120}});
+30:  'x-sasta-recovery':'github-readonly','x-sasta-recovery-cause':String(cause).slice(0,40),'x-content-type-options':'nosniff'});
+37:   headers.set('x-sasta-checkout','disabled-during-origin-outage');
+54: if(kind==='product'||(kind==='sitemap'&&url.pathname!=='/sitemap_index.xml'))return fallback(request,url,kind,'static_primary');
+## sasta-tv-relay  bytes=10495
+5:const SITE_HOSTS = new Set(['dealstrend.com', 'www.dealstrend.com', 'kosama685.github.io']);
+21:    'Access-Control-Expose-Headers': 'Content-Length, Content-Type, Accept-Ranges, Content-Range',
+170:      const contentLength=Number(upstream.headers.get('Content-Length')||0);
+186:    for (const header of ['Content-Type','Content-Length','Content-Range','Accept-Ranges','ETag','Last-Modified']) {
+## sasta-woo-namecheap-bridge-v1  bytes=4513
+5:// Public GitHub Pages content is never served by this Worker.
+17:  const headers = {'cache-control':'private, no-store, max-age=0','cloudflare-cdn-cache-control':'no-store','retry-after':'60','x-robots-tag':'noindex','x-sasta-commerce-origin':'unavailable'};
+34:    for(const name of ['x-forwarded-host','x-original-host','x-sasta-commerce-origin']) headers.delete(name);
+40:        cf:{resolveOverride:NAMECHEAP_ORIGIN,cacheEverything:false,cacheTtlByStatus:{'100-599':-1}},
+54:    outgoing.headers.set('x-sasta-commerce-origin','namecheap');
+## sasta-wp-cron-autopilot  bytes=18321
+12: if(Number(request.headers.get('Content-Length')||0)>2048)throw Error('size');
+19: const stamp=request.headers.get('X-Sasta-Time')||'',signature=request.headers.get('X-Sasta-Translation-Signature')||'';
+68:    diagnostic.stage='response';return Response.json({...answer,country,country_name:data.countries[country].name,language,currency:data.countries[country].currency,sources:answer.sources||[],products:[],contacts,mode
+120:  if(market.length) saved.headers.set('X-Sasta-Saved-Market',JSON.stringify(market));
+121:  saved.headers.set('X-Sasta-Saved-At',String(Date.now()));
+128:  const set=response.headers.get('X-Sasta-Saved-Market');
+129:  response.headers.delete('X-Sasta-Saved-Market');response.headers.delete('X-Sasta-Saved-At');
+135:  response.headers.set('X-Sasta-Cache',status);return response;
+147:    headers: { 'X-Sasta-Time': stamp, 'X-Sasta-Signature': await signature(env.AUTOMATION_KEY, `cron|${stamp}`), 'Accept': 'application/json' },
+159:    headers:{'X-Sasta-Time':stamp,'X-Sasta-Signature':await signature(env.AUTOMATION_KEY,`cron|${stamp}`),Accept:'application/json'},
+179:    for (const name of ['X-Sasta-Country', 'X-Sasta-Geo-Time', 'X-Sasta-Geo-Signature']) headers.delete(name);
+183:      headers.set('X-Sasta-Country', country);
+184:      headers.set('X-Sasta-Geo-Time', stamp);
+185:      headers.set('X-Sasta-Geo-Signature', await signature(env.AUTOMATION_KEY, `geo|${country}|${stamp}`));
+194:      const origin=await fetch(originRequest,{cache:'no-store',cf:{cacheEverything:false,cacheTtlByStatus:{'100-599':-1}}});
+205:        const age=(Date.now()-Number(saved.headers.get('X-Sasta-Saved-At')))/1000;
+223:    const response=outward(await refresh(),key&&cache?'MISS':'BYPASS');if(supportDiagnostic.reason)response.headers.set('X-Sasta-Support-Fallback',supportDiagnostic.reason);return response;
+## sastamilaga-cj-shipping  bytes=10040
+13:    const allowed = (env.ALLOWED_ORIGINS || "https://kosama685.github.io").split(",").map((s) => s.trim());
+## sastamilaga-global-pages  bytes=15770
+20:Sitemap: ${cfg.self}/sitemap-global-products.xml
+22:      if (p === "/sitemap-global-products.xml")
+24:      let m = p.match(/^\/sitemaps\/global\/([a-z0-9-]+)\.xml$/);
+27:      if (p === "/feeds/google-merchant.xml")
+29:      if (p === "/feeds/global/index.json")
+31:      m = p.match(/^\/feeds\/global\/(\d{1,3})\.xml$/);
+59:    const r = await fetch(`${env.SITE_ORIGIN}/data/cj/${path}`, { cf: { cacheTtl: 86400, cacheEverything: true } });
+105:  const r = await fetch(`${env.SITE_ORIGIN}/feeds/google-merchant.xml`, { cf: { cacheTtl: 3600, cacheEverything: true } });
+130:  return text(JSON.stringify({ total: m.total, files: chunks.length, feeds: chunks.map((cs, i) => ({ url: `${cfg.self}/feeds/global/${i + 1}.xml`, products: cs.reduce((a, c) => a + c.c, 0), categories: cs.length })) 
+238:${m.cats.map((c) => `<sitemap><loc>${cfg.self}/sitemaps/global/${c.s}.xml</loc><lastmod>${m.snapshot}</lastmod></sitemap>`).join("\n")}
+## sastamilaga-paypal  bytes=8898
+19:    const allowed = (env.ALLOWED_ORIGINS || "https://kosama685.github.io").split(",").map((s) => s.trim());
+70:  const r = await fetch(`${env.SITE_ORIGIN}/data/prices.json`, { cf: { cacheTtl: 600 } });
+81:  const r = await fetch("https://open.er-api.com/v6/latest/PKR", { cf: { cacheTtl: 3600 } });
+## sastamilaga-redirects  bytes=6985
+12:  const r = await fetch(`${env.SITE_ORIGIN}/data/redirects/${name}.json`, { cf: { cacheTtl: 3600, cacheEverything: true } });
+63:      const r = await fetch(`${env.SITE_ORIGIN}${q}/`, { cf: { cacheTtl: 300, cacheEverything: true } });
+74:      if (q === "/blog/sitemap.xml")
+75:        return go("/sitemap-blog.xml");
+130:        const r = await fetch(`${env.SITE_ORIGIN}${q}/`, { cf: { cacheTtl: 300, cacheEverything: true } });
+## sastamilaga-redirects-seo-preview  bytes=10376
+10: const missing=(code,msg)=>new Response('<!doctype html><html><head><meta name="robots" content="noindex"><title>'+esc(msg)+'</title></head><body><h1>'+esc(msg)+'</h1><a href="/">Home</a></body></html>',{status:code,h
+13:  const r=await fetch(url,{redirect:'manual',headers:{Accept:'application/json'},signal:AbortSignal.timeout(7500),cf:{cacheEverything:true,cacheTtl:90}});
+24:  if(desc.length>40&&img){const pr={'@context':'https://schema.org','@type':'Product',name,image:[img.src],description:desc.slice(0,1300),url:canonical};if(sku)pr.sku=sku;schema.push(pr);}
+29:  return new Response(req.method==='HEAD'?null:html,{status:200,headers:{'content-type':'text/html; charset=utf-8','cache-control':'public,max-age=60,s-maxage=120','x-sasta-seo':preview?'preview-dynamic':'live-dynamic
+41:  const r = await fetch(`${env.SITE_ORIGIN}/data/redirects/${name}.json`, { cf: { cacheTtl: 3600, cacheEverything: true } });
+73:      const r = await fetch(`${env.SITE_ORIGIN}${q}/`, { cf: { cacheTtl: 300, cacheEverything: true } });
+## sastamilaga-redirects-seo-v2  bytes=10376
+10: const missing=(code,msg)=>new Response('<!doctype html><html><head><meta name="robots" content="noindex"><title>'+esc(msg)+'</title></head><body><h1>'+esc(msg)+'</h1><a href="/">Home</a></body></html>',{status:code,h
+13:  const r=await fetch(url,{redirect:'manual',headers:{Accept:'application/json'},signal:AbortSignal.timeout(7500),cf:{cacheEverything:true,cacheTtl:90}});
+24:  if(desc.length>40&&img){const pr={'@context':'https://schema.org','@type':'Product',name,image:[img.src],description:desc.slice(0,1300),url:canonical};if(sku)pr.sku=sku;schema.push(pr);}
+29:  return new Response(req.method==='HEAD'?null:html,{status:200,headers:{'content-type':'text/html; charset=utf-8','cache-control':'public,max-age=60,s-maxage=120','x-sasta-seo':preview?'preview-dynamic':'live-dynamic
+41:  const r = await fetch(`${env.SITE_ORIGIN}/data/redirects/${name}.json`, { cf: { cacheTtl: 3600, cacheEverything: true } });
+73:      const r = await fetch(`${env.SITE_ORIGIN}${q}/`, { cf: { cacheTtl: 300, cacheEverything: true } });
+## usama-telegram-free-bot  bytes=4283

@@ -1,0 +1,52 @@
+name: Ktemia isolated API health check
+on:
+  push:
+    branches: ['travel-api/credential-health-20261130']
+    paths: ['.github/workflows/ktemia-api-health.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ktemia-api-health
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Test server-side key and three lookup endpoints
+        env:
+          KTEMIA_API_KEY: ${{ secrets.KTEMIA_API_KEY }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error, sys
+          key=os.environ.get('KTEMIA_API_KEY','')
+          if not key:
+              print('::error::KTEMIA_API_KEY missing')
+              sys.exit(1)
+          endpoints=[('key','/key'),('flight airport lookup','/flights/airports?query=Dubai'),('hotel location lookup','/hotels/locations?query=Dubai'),('car location lookup','/cars/locations?query=Dubai')]
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          opener=urllib.request.build_opener(NoRedirect())
+          failures=0
+          for name,path in endpoints:
+              try:
+                  req=urllib.request.Request('https://api.ktemia.com'+path,headers={'X-API-Key':key,'Accept':'application/json','User-Agent':'DealsTrend-API-Health/1.0'})
+                  with opener.open(req,timeout=15) as r:
+                      data=json.loads(r.read(2_000_000))
+                      valid=isinstance(data,dict) and data.get('success') is not False and not data.get('error') and (name=='key' or (data.get('success') is True and data.get('data') is not None) or any(isinstance(v,list) and len(v)>0 for v in data.values()))
+                      print('Response top-level fields: '+','.join(sorted(k for k in data if k in ('success','data','plan','limits','quota','key','usage','rateLimit','monthlyQuota','status','airports','locations','results','error'))))
+                      print(f'{name}: HTTP {r.status}; envelope={"PASS" if valid else "FAIL"}')
+                      if not valid: failures+=1
+              except urllib.error.HTTPError as e:
+                  print(f'::error::{name}: HTTP {e.code}')
+                  failures+=1
+                  if e.code in (401,403,429): break
+              except Exception as e:
+                  print(f'::error::{name}: {type(e).__name__}')
+                  failures+=1
+              if name=='key' and failures: break
+          sys.exit(1 if failures else 0)
+          PY

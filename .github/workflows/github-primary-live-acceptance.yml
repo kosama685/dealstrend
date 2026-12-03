@@ -1,0 +1,88 @@
+name: GitHub-primary live storefront acceptance
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 */4 * * *'
+  push:
+    branches: [main, seo/crawl-regression-repair-20261130]
+    paths: [.github/workflows/github-primary-live-acceptance.yml]
+  pull_request:
+    paths: [.github/workflows/github-primary-live-acceptance.yml]
+permissions:
+  contents: read
+jobs:
+  direct-domain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify canonical public pages and XML, without commerce requests
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.error, re, xml.etree.ElementTree as ET
+          from html.parser import HTMLParser
+          BASE='https://dealstrend.com'
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          opener=urllib.request.build_opener(NoRedirect())
+          class Head(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.c=[]; self.r=[]; self.head=False
+              def handle_starttag(self,tag,attrs):
+                  if tag=='head': self.head=True
+                  if not self.head: return
+                  a=dict(attrs)
+                  if tag=='link' and 'canonical' in a.get('rel','').lower().split(): self.c.append(a.get('href',''))
+                  if tag=='meta' and a.get('name','').lower() in ('robots','googlebot'): self.r.append(a.get('content',''))
+              def handle_endtag(self,tag):
+                  if tag=='head': self.head=False
+          paths=['/','/shop/','/b/','/c/global/2-in-1-tablets.html','/robots.txt','/assets/theme/static-bundle.css','/sitemap_index.xml','/sitemap-blog.xml','/sitemap-cj-global-categories.xml']
+          agents={'browser':'Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 Chrome/131.0.0.0 Mobile Safari/537.36','crawler_ua_sample':'Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 Chrome/131.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'}
+          fails=0
+          for label,ua in agents.items():
+              for p in paths:
+                  try:
+                      with opener.open(urllib.request.Request(BASE+p,headers={'User-Agent':ua}),timeout=15) as r:
+                          assert r.status==200
+                          body=r.read(12_000_000)
+                          headers=r.headers
+                          if p.endswith('.xml'):
+                              root=ET.fromstring(body)
+                              ns='{http://www.sitemaps.org/schemas/sitemap/0.9}'
+                              assert root.tag==ns+('sitemapindex' if p=='/sitemap_index.xml' else 'urlset')
+                              assert root.findall('.//'+ns+'loc')
+                          elif p=='/robots.txt':
+                              assert 'Sitemap: '+BASE+'/sitemap_index.xml' in body.decode()
+                          elif p.endswith('.css'):
+                              assert len(body)>2000
+                          else:
+                              h=Head(); h.feed(body.decode('utf-8',errors='replace'))
+                              assert h.c==[BASE+p], ('canonical mismatch',h.c)
+                              assert not any(re.search(r'\b(?:noindex|none)\b',d,re.I) for d in h.r+headers.get_all('X-Robots-Tag',[])), 'noindex'
+                              assert b'Deals Trend' in body
+                          print(f'PASS {label} {p} HTTP {r.status}')
+                  except Exception as e:
+                      fails+=1; print(f'::error::{label} {p} {type(e).__name__}: {str(e)[:180]}')
+          print('Crawler UA sample is not a verified Googlebot request; confirm via Search Console live inspection.')
+          raise SystemExit(bool(fails))
+          PY
+      - name: Check protected checkout remains fail-closed, not a static fake
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+        shell: bash
+        run: |
+          for path in /cart/ /checkout/ /my-account/ /wp-json/; do
+            body=$(mktemp); headers=$(mktemp)
+            code=$(curl -sS --max-time 22 --connect-timeout 8 --max-redirs 0 -D "$headers" -o "$body" -w '%{http_code}' "https://dealstrend.com$path") || code=000
+            marker=$(grep -i '^x-sasta-commerce-origin:' "$headers" | tr -d '\r' | tail -1 || true)
+            echo "private $path: HTTP $code ${marker:-worker-quota-or-origin-status}"
+            if [ "$code" = 200 ] && grep -qi 'This static cart has not been synchronized' "$body"; then
+              echo "::error::Static fake cart exposed at $path"
+              exit 1
+            fi
+            if [ "$code" = 200 ] && ! grep -qi 'x-sasta-commerce-origin: namecheap' "$headers"; then
+              echo "::error::WooCommerce HTTP 200 without verified Namecheap backend $path"
+              exit 1
+            fi
+            rm -f "$body" "$headers"
+          done
+          echo "IMPORTANT: These GET checks do not prove a paid WooCommerce transaction."

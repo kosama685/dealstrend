@@ -1,0 +1,44 @@
+name: Travel comparison branch validation
+on:
+  push:
+    branches: [feature/travel-comparison-experience, fix/travel-search-live-20261201, main]
+    paths: ['travel/**', 'workers/travel-comparison/**', 'assets/js/travel-booking.js', '.github/workflows/travel-comparison-ci.yml']
+  pull_request:
+    paths: ['travel/**', 'workers/travel-comparison/**', 'assets/js/travel-booking.js', '.github/workflows/travel-comparison-ci.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Check JavaScript syntax and contracts
+        run: |
+          node --check travel/assets/js/travel.js
+          node --check travel/assets/js/provider-comparison.mjs
+          node --check travel/assets/js/provider-model.mjs
+          node --check assets/js/travel-booking.js
+          node --check workers/travel-comparison/worker.mjs
+          node --check workers/travel-comparison/duffel.mjs
+          node --test travel/tests/provider-model.test.mjs workers/travel-comparison/*.test.mjs
+      - name: Test travel destination search in Chromium
+        run: |
+          npm install --prefix "$RUNNER_TEMP/travel-browser" puppeteer-core@24 --no-audit --no-fund
+          TRAVEL_PUPPETEER="$RUNNER_TEMP/travel-browser/node_modules/puppeteer-core/lib/esm/puppeteer/puppeteer-core.js" node tools/travel-destination-browser.mjs
+      - name: Package travel branch preview (no production deployment)
+        uses: actions/upload-artifact@v7
+        with:
+          name: travel-comparison-preview
+          path: |
+            travel/
+            assets/js/travel-booking.js
+            workers/travel-comparison/
+            docs/travel-comparison-experience.md
+          retention-days: 7

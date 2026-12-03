@@ -1,0 +1,98 @@
+## sasta-global-product-recovery-v1 :: id patterns and lookups (bytes=13468)
+5:const PID=/^[A-F0-9]{8}-(?:[A-F0-9]{4}-){3}[A-F0-9]{12}$/;
+19:const form='<form action="/global/p/'+encodeURIComponent(category)+'/'+pid+'/enquire" method="get"><label for="qty">Quantity</label><input name="qty" id="qty" type="number" min="1" max="20" value="1" required>'+options+'<label for="country">Delivery destination</label><select name="country" id="c
+22:return shell(title,desc||title+' — product information and availability on request.',content,'noindex, follow').replace('</head>','<link rel=\"canonical\" href=\"'+ROOT+'/global/p/'+encodeURIComponent(category)+'/'+pid+'\"></head>')}
+24:export default {async fetch(req,env){if(!['GET','HEAD'].includes(req.method))return formError(req,'Method not allowed',405);
+25:const u=new URL(req.url),m=u.pathname.match(/^\/global\/p\/([a-z0-9-]{1,80})\/([a-f0-9-]{36})(?:\/(enquire))?\/?$/i);
+26:if(!m||!PID.test(m[2].toUpperCase()))return formError(req,'Product not found',404);
+28:const pid=m[2].toUpperCase(),data=await load(pid,env).catch(()=>null);if(!data)return formError(req,'Product not found',404);
+35: const text=['Hello Deals Trend, please confirm the following product enquiry.','Product: '+(data.enriched?.title||data.row.name),'SKU: '+(data.enriched?.sku||data.row.sku),'Variation: '+(selected?selected.name+' ('+selected.sku+')':'Please confirm available variations'),'Quantity: '+qty,'Destin
+## sasta-canonical-sync-v11 :: footer or html injection (bytes=81057)
+6: const x=SASTA_TRAVEL_HUB_DATA[path],base='https://dealstrend.com',url=base+path,es=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+10: const styles='*{box-sizing:border-box}body{font:16px/1.7 system-ui,Segoe UI,sans-serif;margin:0;background:#f5faf7;color:#173f2b}a{color:#08713e}a:focus-visible{outline:3px solid orange}header{background:white;border-bottom:1px solid #d6e5db;padding:14px 20px}nav{max-width:1050px;margin:auto;dis
+11: return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+es(x.title)+'</title><meta name="description" content="'+es(x.desc)+'"><meta name="robots" content="index, follow, max-image-preview:large"><link rel="ca
+13:const SASTA_WORLD_GUIDE_HTML="<!doctype html><html lang=\"en\" dir=\"ltr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Worldwide Shopping & International Delivery Guide | Deals Trend</title><meta name=\"description\" content=\"Shop
+15:const SASTA_LOCAL_MEDIA_RECOVERY="<script id=\"sasta-local-media-recovery-v1\">(function(){'use strict';function init(){document.querySelectorAll('section.pdp.sm-local-pdp').forEach(function(root){var gallery=root.querySelector('.gallery-panel'),bar=gallery&&gallery.querySelector('.gallery-thumbs
+18:const SASTA_LOCAL_PDP_SCRIPT="<script id=\"sasta-local-product-gallery-v1\">(function(){\n\"use strict\";\nvar panels=document.querySelectorAll('section.pdp');if(!panels.length)return;\nfor(var c=0;c<panels.length;c++){(function(root){\nvar panel=root.querySelector('.gallery-panel'),box=panel&&pa
+20:const SASTA_LISTING_SCRIPT="<script id=\"sasta-static-filters-v1\">(function(){\n'use strict';if(document.querySelector('#sm-listing-tools'))return;\nvar main=document.querySelector('main .sm-app')||document.querySelector('main');if(!main)return;\nvar grid=main.querySelector('.products-row'),card
+24:const SASTA_FOOTER_LABEL_SCRIPT="<script>(function(){function fix(){var f=document.querySelector('footer.smf .smf-contact');if(!f)return;var a=f.querySelector('a[href*=\"wa.me/\"]');if(a&&a.textContent.trim()==='+923343582295'){a.textContent='WhatsApp regional support';a.setAttribute('aria-label'
+25:const SASTA_REGIONAL_HTML="<section id=\"sasta-regional-footer\" class=\"smf-world\" aria-labelledby=\"smf-region-heading\"><h2 id=\"smf-region-heading\">☎ Phone and WhatsApp Worldwide</h2><p>Choose a regional team for an enquiry. Response times and availability may vary.</p><div class=\"smf-worl
+33:const BLOCKER="<script>(function(){'use strict';var act=/^#\\/(?:account|my-account|login|register)(?:\\/|\\?|$)/i;if(act.test(location.hash))location.replace('/my-account/');function note(){var root=document.getElementById('sm-woo-cart-notice');if(!root){root=document.createElement('div');root.i
+34:function stripInvalidJSONLD(html){return html.replace(/<script\b[^>]*type=[\"']application\/ld\+json[\"'][^>]*>[\s\S]*?<\/script>/gi,tag=>{const body=tag.replace(/^<script[^>]*>/i,'').replace(/<\/script>$/i,'');try{JSON.parse(body);return tag}catch{return ''}})}
+54:  const body=plain?'Not found':'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Page not found | Deals Trend</title></head><body style="font:16px/1.6 system-ui,Arial,
+67:   html=stripInvalidJSONLD(html); if(['/','/travel/','/tours/'].includes(url.pathname)&&!html.includes('sasta-guide-links-2026'))html=html.replace(/<\/main>/i,SASTA_GUIDE_LINKS_2026+'</main>');
+68:   if((kind==='home'||['/shop/','/c/global/index.html','/shipping/'].includes(url.pathname))&&!html.includes('sm-worldwide-guide-link-v1'))html=html.replace(/<\/main>/i,SASTA_WORLD_GUIDE_LINK+'</main>');
+71:      html=html.replace(/<\/head>/i,SASTA_LOCAL_PDP_THEME+'</head>');
+72:      html=html.replace(/<\/body>/i,SASTA_LOCAL_PDP_SCRIPT+SASTA_LOCAL_MEDIA_RECOVERY+'</body>');
+76:      if(!html.includes('sasta-listing-ui-v1'))html=html.replace(/<\/head>/i,SASTA_LISTING_CSS+'</head>');
+77:      if(/^\/c\/.+\.html$/.test(url.pathname)&&!html.includes('sasta-static-filters-v1'))html=html.replace(/<\/body>/i,SASTA_LISTING_SCRIPT+'</body>');
+81:     html=html.replace('<main id="main" class="sm-main">','<main id="main" class="sm-main">'+SASTA_JACKETS_PARENT_LINK);
+84:   html=html.replace(/<\/head>/i,BLOCKER+SEO_CANONICAL_SYNC+SASTA_RTL_STYLE+'</head>');
+85:   if(html.includes('class=\"smf-bottom\"')&&!html.includes('id=\"sasta-regional-footer\"')){html=html.replace('<div class=\"smf-bottom\">',SASTA_REGIONAL_HTML+'<div class=\"smf-bottom\">');html=html.replace(/<\/head>/i,SASTA_REGIONAL_STYLE+'</head>');html=html.replaceAll('+923343582295</a>','Wha
+86:   html=html.replace(/<\/body>/i,SASTA_FOOTER_LABEL_SCRIPT+'</body>');
+89:   html=html.replace(new RegExp('https://wa[.]me/[0-9]{8,15}','g'),'https://wa.me/923343582295');
+90:   html=html.replace(new RegExp('(https://api[.]whatsapp[.]com/send[?]phone=)[0-9]{8,15}','g'),(_,p)=>p+'923343582295');
+104:        script=script.replace(anchor,SASTA_SHIPPING_BRIDGE+anchor);
+120:       xml=xml.replace('</urlset>','<url><loc>'+SASTA_JACKETS_PAGE+'</loc><lastmod>2026-11-12</lastmod></url></urlset>');
+122:if(!xml.includes(SASTA_WORLD_GUIDE_URL))xml=xml.replace('</urlset>','<url><loc>'+SASTA_WORLD_GUIDE_URL+'</loc><lastmod>2026-11-13</lastmod></url></urlset>');
+123:          for(const path of ['/guides/','/umrah/','/flights/']){const loc=CANONICAL+path;if(!xml.includes('<loc>'+loc+'</loc>'))xml=xml.replace('</urlset>','<url><loc>'+loc+'</loc><lastmod>2026-11-13</lastmod></url></urlset>');}     return new Response(req.method==='HEAD'?null:xml,{status:200,he
+130:     if(xml.includes('</sitemapindex>')&&!xml.includes(CANONICAL+'/blog/sitemap.xml'))xml=xml.replace('</sitemapindex>','<sitemap><loc>'+CANONICAL+'/blog/sitemap.xml</loc></sitemap></sitemapindex>');
+155: const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Deals Trend — Checkout temporarily unavailable</title><style>:root{color-scheme:light}body{font:16px/1.6 system
+178: return html.replace(/(<head\b[^>]*>)([\s\S]*?)(<\/head>)/i,(_,open,head,close)=>{
+179:  head=head.replace(/<link\b(?=[^>]*\brel\s*=\s*["']canonical["'])[^>]*>/gi,'');
+182:    head=head.replace(/<meta\b[^>]*\bname\s*=\s*(['"])facebook-domain-verification\1[^>]*>\s*/gi,'');
+192:  return open+head+'<link rel="canonical" href="'+canonical.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')+'">'+close;
+## sasta-account-links-v10 :: footer or html injection (bytes=12626)
+23:  const path=kind==='home'?'/':url.pathname==='/sitemap_index.xml'?'/sitemap.xml':url.pathname;
+24:  const target=BACKUP+path+(kind==='asset'?url.search:'');
+25:  const response=await fetch(target,{method:'GET',redirect:'follow',headers:{Accept:kind==='home'?'text/html':'*/*'},cf:{cacheEverything:true,cacheTtl:120}});
+28:  if((kind==='home'||kind==='product')&&!type.includes('text/html')||(kind==='asset'||kind==='sitemap')&&type.includes('text/html'))throw Error('wrong_mime');
+29:  const headers=new Headers({'content-type':response.headers.get('content-type')||(kind==='home'?'text/html; charset=utf-8':'application/octet-stream'),
+30:  'cache-control':kind==='asset'||kind==='sitemap'?'public,max-age=300,s-maxage=600':'public,max-age=30,s-maxage=120',
+32:  if(kind==='home'||kind==='product'||(kind==='public'&&type.includes('text/html'))){
+35:   html=html.replaceAll(BACKUP+'/',CANONICAL+'/').replaceAll(BACKUP,CANONICAL); if(kind==='home')html=html.replaceAll('href="#/blog"','href="/blog/"');
+42:  if(kind==='sitemap'){
+73: const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Deals Trend — Checkout temporarily unavailable</title><style>:root{color-scheme:light}body{font:16px/1.6 system-
+111: if(kind==='home'||kind==='asset'||kind==='product'||kind==='sitemap'||kind==='public')return fallback(request,url,kind,'github_static_primary');
+116:  if(!BAD.has(result.status)&&!((kind==='sitemap'||kind==='product')&&result.status===404)&&!(kind==='asset'&&result.ok&&type.includes('text/html')))return result;
+## sasta-brand-pages-v1 :: footer or html injection (bytes=21340)
+6:const CSS="\n:root{--pine:#0c3e25;--green:#087439;--lime:#11953d;--coral:#f6685f;--navy:#151b30;--muted:#5c6871;--line:#e7e9e8;--soft:#f6f8f7}\n*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#17352a;background:#fff;font:15px/1.6 system-ui,-apple-system,Segoe UI,Arial,sans-
+9:function benefits(){return '<div class="trust"><div class="shell trust-inner"><div><span class="trust-icon">🚚</span><span><b>Your shopping destination</b>Pakistan & worldwide</span></div><div><span class="trust-icon">🛡️</span><span><b>Check delivery availability</b>Worldwide on global items</span>
+11:function footer(){const cols=[['Quick Links',[['Shop all products','/'],['Global shop','/global-shop/'],['Blog','/blog/'],['Previous blog archive','/b/'],['Contact us','/contact/']]],['Customer Care',[['Help and contact','/contact/'],['Shipping policy','/shipping/'],['Returns and refunds','/retur
+12:function hero(which){const contact=which==='contact';return '<section class="hero"><div class="shell hero-inner"><div class="hero-copy"><div class="crumb"><a href="/">Home</a> &gt; <span>'+ (contact?'Contact':'Blog')+'</span></div><h1>Deals Trend <span>'+ (contact?'Contact':'Blog')+'</span></h1>
+14:function shell(title,description,canonical,body,robots){return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c3e25"><meta name="robots" content="'+esc(robots||'index, follow')+'"><
+## sasta-github-static-primary-v4 :: footer or html injection (bytes=7959)
+## sasta-global-product-variants-v2 :: id patterns (bytes=16532)
+7:const ID=/^[A-F0-9]{8}-[A-F0-9]{4}-[A-F0-9]{4}-[A-F0-9]{4}-[A-F0-9]{12}$/;
+8:const pathRe=/^\/global-shop\/p\/([a-f0-9-]{36})\/([a-z0-9-]{1,180})\/?$/i;
+14: const canonical=BASE+'/global-shop/p/'+id+'/'+slug+'/';
+32: const m=url.pathname.match(pathRe);
+33: if(!isSitemap&&!m)return error(404,'Page not found',request.method);
+38:  const rows=(q.results||[]).map(p=>'<url><loc>'+BASE+'/global-shop/p/'+escapeHTML(String(p.cj_product_id).toUpperCase())+'/'+slugify(p.name)+'/</loc></url>').join('');
+42: const pid=m[1].toUpperCase();if(!ID.test(pid))return error(404,'Product not found',request.method);
+44: if(!product)return error(404,'Product not found',request.method);
+## sasta-cj-variants-shipping :: routes and key use (bytes=12730)
+6: if(!env.SHIPPING_PROVIDER)throw new Error('provider_missing');
+9:  const r=await env.SHIPPING_PROVIDER.fetch(new Request('https://service-cj.internal'+path,{
+22: const data=await secureProvider(env,'/api/cj/product?pid='+encodeURIComponent(pid));
+28: const r=await secureProvider(env,'/api/cj/shipping',{method:'POST',body:JSON.stringify(payload)});
+44: const lease=await db.prepare('UPDATE cj_request_gate SET next_allowed_ms=? WHERE name=? AND next_allowed_ms<=?').bind(now+1300,operation,now).run();
+46: await db.prepare('INSERT OR IGNORE INTO cj_request_budget(day,operation,used) VALUES(?,?,0)').bind(day,operation).run();
+47: const budget=await db.prepare('UPDATE cj_request_budget SET used=used+1 WHERE day=? AND operation=? AND used<?').bind(day,operation,maxPerDay).run();
+52: const token=String(env.CJ_ACCESS_TOKEN||'').trim();
+53: if(!token)throw new Error('missing_cj_secret');
+62:  if(!response.ok)throw new Error('cj_http_'+response.status);
+64:  if(size>MAX_JSON_BYTES)throw new Error('cj_payload_too_large');
+66:  if(raw.length>MAX_JSON_BYTES)throw new Error('cj_payload_too_large');
+68:  if(String(data.code)!=='200'||data.result===false)throw new Error('cj_business_error_'+String(data.code));
+97: const cached=await env.DB.prepare('SELECT variants_json,fetched_at,expires_at,source FROM cj_variant_cache WHERE product_id=?').bind(pid).first();
+102: if(!env.CJ_ACCESS_TOKEN&&!env.SHIPPING_PROVIDER){
+104:  throw new Error('missing_cj_secret');
+106: const gate=await reserve(env.DB,'variant',500);
+108: const raw=env.CJ_ACCESS_TOKEN?await cjFetch(env,'product/variant/query?pid='+encodeURIComponent(pid)):await providerVariants(env,pid);
+112: await env.DB.prepare("INSERT INTO cj_variant_cache(product_id,variants_json,fetched_at,expires_at,source) VALUES(?,?,?,?,?) ON CONFLICT(product_id) DO UPDATE SET variants_json=excluded.variants_json,fetched_at=excluded.fetched_at,expires_at=excluded.expires_at,source=excluded.source").bind(pid,
+113: return {items,verifiedAt:now,stale:false,source:'cj_api'};
+118: const p=await env.DB.prepare('SELECT cj_product_id FROM catalog_products_cj WHERE cj_product_id=? LIMIT 1').bind(pid).first();
+127: }catch(e){console.log(JSON.stringify({event:'cj_variant_lookup_error',pid,error:e.message}));return json(request,{error:'variants_unavailable',detail:e.message==='missing_cj_secret'?'Worker token not configured':'Try again later'},503)}
+143: const cached=await env.DB.prepare('SELECT rates_json,expires_at,fetched_at FROM cj_shipping_cache WHERE cache_key=?').bind(key).first();
+147:  if(!env.CJ_ACCESS_TOKEN&&!env.SHIPPING_PROVIDER)return json(request,{error:'live_shipping_unavailable',message:'Secure CJ live shipping provider must be configured; stale quotes are never shown as current'},503);

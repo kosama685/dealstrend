@@ -1,0 +1,19 @@
+name = "sasta-travel-comparison"
+main = "worker.mjs"
+compatibility_date = "2026-11-01"
+workers_dev = false
+routes = [{ pattern = "travel-api.sastamilaga.com", custom_domain = true }, { pattern = "sastamilaga.com/api/travel-comparison/*", zone_name = "dealstrend.com" }]
+# The GitHub release workflow attaches only the dedicated route after live read-only checks.
+[vars]
+SEARCH_ENABLED = "false"
+DAILY_REQUEST_CAP = "100"
+[[ratelimits]]
+name = "TRAVEL_RATE_LIMIT"
+namespace_id = "20261201"
+simple = { limit = 10, period = 60 }
+[[durable_objects.bindings]]
+name = "TRAVEL_BUDGET"
+class_name = "TravelBudget"
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["TravelBudget"]

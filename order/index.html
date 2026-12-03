@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout - Deals Trend</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{font-family:system-ui,-apple-system,sans-serif;color:#17392a;background:#f4f8f5}
+*{box-sizing:border-box}body{margin:0}header,footer{background:#123e2c;color:white;padding:18px max(18px,calc((100vw - 1100px)/2))}
+header a,footer a{color:white}a{color:#156346}.shell{max-width:1100px;margin:auto;padding:25px 18px}
+h1{font-size:clamp(1.5rem,3vw,2.2rem);margin:0 0 12px}
+p{line-height:1.55}.note{color:#52635a;font-size:.91rem}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.panel{background:white;border:1px solid #d9e6dc;border-radius:14px;padding:23px;min-width:0;box-shadow:0 2px 12px #123b2609}
+label{display:block;font-weight:600;margin:14px 0 0}
+input,textarea,select{font:inherit;width:100%;padding:11px 12px;border:1px solid #9cafa3;border-radius:8px;background:white}
+textarea{min-height:90px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{border:1px solid #207b4c;border-radius:8px;background:#17633f;color:white;font:inherit;padding:10px 18px;cursor:pointer}
+button:disabled{opacity:.55;cursor:wait}.row-controls{display:flex;align-items:center;gap:12px}.row-controls input{width:78px}.row-controls button{background:white;color:#16623e}
+.request-row{padding:14px 0;border-bottom:1px solid #e3eae4}.request-row strong{display:block;overflow-wrap:anywhere}
+.status{border:1px solid #d9b66f;background:#fffaf0;padding:16px;border-radius:9px;margin-top:18px;white-space:pre-wrap}
+.checkbox{display:flex;align-items:flex-start;gap:10px;font-weight:500}.checkbox input{width:auto;margin-top:5px}
+.honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.sm-qr-reference{margin-top:18px;border:1px solid #cfe4d5;background:linear-gradient(135deg,#f4fbf6,#fff);border-radius:14px;padding:18px}
+.sm-qr-reference[hidden],.sm-qr-reference #sm-qr-output[hidden]{display:none}
+.sm-qr-reference h3{margin:0 0 8px;font-size:1.07rem;color:#124a2b}
+.sm-qr-reference #sm-qr-image{display:flex;justify-content:center;align-items:center;background:#fff;padding:10px;border:1px solid #dfeee4;border-radius:12px;width:max-content;max-width:100%;margin:14px 0}
+.sm-qr-reference #sm-qr-image img,.sm-qr-reference #sm-qr-image canvas{max-width:100%;height:auto}
+.sm-qr-reference button{margin:6px 7px 6px 0}
+.sm-qr-reference p{overflow-wrap:anywhere}
+@media(max-width:750px){.columns,.two{grid-template-columns:1fr}.panel{padding:16px}}
+</style></head>
+<body><header><a href="/">Deals Trend</a> · <a href="/shop/">Continue shopping</a></header>
+<main class="shell">
+<h1>Checkout</h1>
+<p class="note">Review local and global items together. Choose PayPal, debit/credit card, Cash on Delivery, or a shipping quotation. Card details are entered only on PayPal. Stock and payment receipt are confirmed before dispatch; customs duties may be charged separately by your destination.</p>
+<section class="panel" aria-labelledby="checkout-options" style="margin-bottom:20px">
+<h2 id="checkout-options">Compare both checkout options</h2>
+<p>Use the form below for static checkout with PayPal/card, local COD, or a quotation. To test WordPress, enter your destination country below, then transfer the same selected items to its separate cart. WordPress calculates its own shipping, taxes and available payment methods.</p>
+<button id="sm-wordpress-test" type="button">Test WordPress / WooCommerce checkout</button>
+<p><a href="/cart/" target="_blank" rel="noopener">Review WordPress cart</a> &middot; <a href="/checkout/" target="_blank" rel="noopener">Open existing WordPress checkout</a></p>
+<p id="sm-wordpress-status" class="note" role="status" aria-live="polite">Your static cart stays saved while you compare both paths. Check each cart before placing a test order.</p>
+</section>
+<div class="columns"><section class="panel" aria-labelledby="items-title">
+<h2 id="items-title">Your items</h2><div id="sm-request-rows"></div>
+<p id="sm-request-totals" class="note" aria-live="polite"></p>
+<p class="note">Only the items shown here will be submitted. Calculate shipping and the USD total to review your payment amount.</p>
+</section>
+<section class="panel" aria-labelledby="form-title"><h2 id="form-title">Contact and delivery</h2>
+<form id="sm-request-form" hidden>
+<div class="two"><label>Full name <input name="full_name" autocomplete="name" maxlength="150" required></label>
+<label>Phone / WhatsApp <input name="phone" type="tel" autocomplete="tel" maxlength="25" minlength="8" required></label></div>
+<label>Email (optional) <input type="email" name="email" autocomplete="email" maxlength="200"></label>
+<label>Delivery address <textarea name="address" autocomplete="street-address" maxlength="600" required></textarea></label>
+<div class="two"><label>City <input name="city" maxlength="100" required></label>
+<label>Country code (ISO two letters) <input name="country" pattern="[A-Za-z]{2}" maxlength="2" placeholder="PK" required></label></div>
+<label>Postal code (required for accurate international shipping) <input name="postal_code" autocomplete="postal-code" maxlength="20"></label>
+<label>Nearby landmark (optional) <input name="near_place" maxlength="180"></label>
+<label>Notes (optional) <textarea name="notes" maxlength="800"></textarea></label>
+<div class="honeypot" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+<label>Preferred payment method <select name="payment_preference" required><option value="quote">Request final total before payment</option><option value="paypal">PayPal ? pay in USD</option><option value="card">Debit / credit card via PayPal</option><option value="cod">Cash on Delivery — if eligible and accepted in Pakistan</option></select></label>
+<label class="checkbox"><input type="checkbox" name="confirm_request" value="yes" required> I have checked my delivery details. Availability is confirmed before dispatch. PayPal/card payments remain pending until receipt is verified.</label>
+<button id="sm-check-total" type="button" hidden>Calculate shipping and USD total</button>
+<p id="sm-payment-total" class="note" role="status" aria-live="polite"></p>
+<a id="sm-resume-payment" hidden rel="nofollow">Continue to PayPal</a>
+<button id="sm-request-submit" type="submit">Send order request</button>
+<p class="note">Payment opens only after your order details have been saved. If a supplier rate is unavailable, choose a quotation. PayPal decides whether guest card payment is available to you.</p>
+</form><div id="sm-request-status" class="status" role="status" aria-live="polite">Loading your items…</div><div class="row-controls" style="margin-top:12px;flex-wrap:wrap"><button type="button" id="sm-copy-reference" hidden>Copy request reference</button><a id="sm-help-reference" hidden target="_blank" rel="noopener noreferrer" href="#" style="padding:11px 15px">Ask staff to check reference</a></div>
+</section></div></main>
+<footer>© Deals Trend · Local &amp; global checkout · <a href="/">Home</a></footer>
+<script src="/assets/js/config.js" defer></script>
+<script src="/assets/js/order-cart.js" defer></script>
+<script src="/assets/js/paypal-payment-link.js?v=purchase-20261122" defer></script>
+<script src="/assets/js/checkout-pricing.js?v=purchase-20261122" defer></script>
+<script src="/assets/js/order-page.js?v=purchase-20261122" defer></script>
+<script src="/assets/js/order-reference-qr.js?v=20261122" defer></script>
+<script src="/assets/js/wordpress-checkout.js?v=compare-20261122" defer></script>
+</body></html>

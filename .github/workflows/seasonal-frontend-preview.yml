@@ -1,0 +1,50 @@
+name: Seasonal frontend preview and full catalogue QA
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'christmas/**'
+      - 'new-year/**'
+      - 'assets/js/market.js'
+      - 'assets/js/*-collection.js'
+      - 'assets/css/*-collection.css'
+      - 'scripts/*seasonal*'
+      - 'scripts/*-catalog.mjs'
+      - 'app.js'
+      - '.github/workflows/seasonal-frontend-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '20'
+      - name: Regenerate both seasonal collections from all local catalogue shards
+        run: |
+          node scripts/build-christmas-catalog.mjs
+          node scripts/build-new-year-catalog.mjs
+          node scripts/check-christmas-collection.mjs
+          node scripts/check-new-year-collection.mjs
+          node scripts/check-seasonal-frontend.mjs
+      - name: Browser smoke tests and responsive screenshots
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8080 >/tmp/seasonal-server.log 2>&1 &
+          node scripts/test-seasonal-browser.mjs
+      - name: Collect preview evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: seasonal-preview-evidence
+          path: |
+            christmas/data/coverage.json
+            new-year/data/coverage.json
+            seasonal-browser-report.json
+            seasonal-*.png
+          if-no-files-found: warn

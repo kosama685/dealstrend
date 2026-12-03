@@ -1,0 +1,113 @@
+# Publish due blog entries without network-heavy Live TV maintenance.
+# 21:17 UTC = 00:17 Asia/Riyadh (due posts); 09:17 UTC = 12:17 Riyadh catch-up.
+# GitHub cron delivery is best-effort. Both runs deduplicate against existing posts.
+name: Publish scheduled blog posts
+
+on:
+  schedule:
+    - cron: '17 21 * * *'
+    - cron: '35 4 * * *' # five minutes after the 09:30 Asia/Karachi master-blog slot
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/blog-schedule.yml'
+      - 'tools/build-blog.mjs'
+      - 'tools/blog-quality.mjs'
+      - 'tools/blog-legacy-published.json'
+      - 'tools/check-blog-quality-report.mjs'
+      - 'docs/scheduled-blog-prompt.md'
+      - 'tools/verify-blog-publication.mjs'
+      - 'assets/data/blog.js'
+      - 'assets/data/blog-wp.js'
+      - 'editorial/feed.json'
+      - 'tools/master-blog-feed.mjs'
+      - 'tools/build-llms.mjs'
+      - 'tools/seo-meta-normalize.mjs'
+      - 'assets/img/blog/**'
+      - 'data/wp/posts/**'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+  actions: write
+
+# Share the existing Pages deployment lock to avoid simultaneous GitHub Pages releases.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '20'
+      - name: Build due posts without duplicates
+        run: node tools/build-blog.mjs
+      - name: Validate every due post locally
+        run: node tools/verify-blog-publication.mjs --local
+      # build-blog.mjs rebuilds b/ from scratch: re-apply the SEO title and description limits before the markdown copies are made.
+      - name: Enforce SEO title and description limits on the blog
+        run: node tools/seo-meta-normalize.mjs b
+      # build-blog.mjs rebuilds b/ from scratch, so the markdown copies and llms files are regenerated here.
+      - name: Rebuild markdown copies and llms files for the published set
+        run: |
+          node tools/build-llms.mjs
+          node tools/validate-ai-site-index.mjs
+      - name: Commit only blog and sitemap changes
+        id: commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "sasta-milaga-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A b b.md llms.txt llms-full.txt sitemap-blog.xml sitemap.xml sitemap_index.xml b-published.txt
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Publish due blog posts"
+            # The Pages deploy persists generated files to main while this job runs: rebase and retry instead of failing.
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then break; fi
+              if [ "$attempt" -eq 3 ]; then echo "::error::Could not push after three attempts"; exit 1; fi
+              if [ "$(git rev-parse --is-shallow-repository)" = true ]; then git fetch --deepen=16 origin main; else git fetch origin main; fi
+              git rebase origin/main || { git rebase --abort || true; echo "::error::Conflict with a newer main commit; manual review required"; exit 1; }
+            done
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      # A push made with GITHUB_TOKEN does not automatically trigger other
+      # push workflows. Explicitly dispatch the central static site deployment.
+      # Never run a second bespoke Pages artifact/deploy pipeline here.
+      - name: Dispatch authoritative Pages workflow
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run static.yml --ref main
+      - name: Verify existing production articles when no new posts were published
+        if: steps.commit.outputs.changed != 'true'
+        run: node tools/verify-blog-publication.mjs --live
+      - name: Record editorial quality backlog
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: blog-quality-report
+          path: .blog-quality-report.json
+          include-hidden-files: true
+          if-no-files-found: warn
+      - name: Flag any due articles held for editorial expansion
+        run: node tools/check-blog-quality-report.mjs
+      - name: Report publishing failure without blocking cleanup
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          echo "Blog publish failed: https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >> "$GITHUB_STEP_SUMMARY"
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Blog publishing failed: run $GITHUB_RUN_ID" --body "Investigate and retry the failed blog publishing workflow: https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" || true

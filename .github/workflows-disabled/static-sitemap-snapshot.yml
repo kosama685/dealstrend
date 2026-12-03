@@ -1,0 +1,86 @@
+name: Deploy validated sitemap snapshots
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 2,8,14,20 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'sitemap*.xml'
+      - 'sitemaps/**'
+      - 'travel/sitemap.xml'
+      - 'tools/static-sitemap-delivery-worker.mjs'
+      - 'tools/build-static-sitemap-worker.py'
+      - '.github/workflows/static-sitemap-snapshot.yml'
+  workflow_run:
+    workflows: ['Deploy static content to Pages']
+    types: [completed]
+permissions:
+  contents: read
+concurrency:
+  group: static-sitemap-snapshot-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Validate every referenced leaf and build single release
+        run: |
+          python3 tools/build-static-sitemap-worker.py .tmp/static-sitemap-worker.mjs
+          node --check .tmp/static-sitemap-worker.mjs
+      - name: Test embedded XML and HEAD without upstream
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import worker from './.tmp/static-sitemap-worker.mjs';
+          globalThis.fetch=async()=>{throw Error('network forbidden in snapshot test')};
+          for(const path of ['/sitemap_index.xml','/sitemap-blog.xml','/sitemap-cj-global-categories.xml','/sitemaps/sitemap-static-00001.xml']){
+            const url='https://dealstrend.com'+path;
+            const r=await worker.fetch(new Request(url));
+            assert.equal(r.status,200);
+            assert.match(r.headers.get('content-type'),/application\/xml/);
+            assert.equal(r.headers.get('x-sasta-sitemap-source'),'validated-github-snapshot-v2');
+            assert.match(await r.text(),/<loc>/);
+            const h=await worker.fetch(new Request(url,{method:'HEAD'}));
+            assert.equal(h.status,200); assert.equal(await h.text(),'');
+          }
+          assert.equal((await worker.fetch(new Request('https://dealstrend.com/cart/'))).status,404);
+          assert.equal((await worker.fetch(new Request('https://dealstrend.com/sitemap.xml'))).status,301);
+          JS
+      - name: Publish only the existing sitemap Worker
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -n "$CLOUDFLARE_ACCOUNT_ID" && test -n "$CLOUDFLARE_API_TOKEN"
+          printf '%s' '{"main_module":"worker.mjs","compatibility_date":"2026-11-16"}' > .tmp/metadata.json
+          upload_status=$(curl --silent --show-error --max-time 90 -w '%{http_code}' -o .tmp/deploy-result.json \
+            -X PUT "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts/sasta-static-sitemap-delivery-v1" \
+            -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            -F 'metadata=@.tmp/metadata.json;type=application/json' \
+            -F 'worker.mjs=@.tmp/static-sitemap-worker.mjs;filename=worker.mjs;type=application/javascript+module')
+          if [[ "$upload_status" != 2* ]] || ! jq -e '.success == true' .tmp/deploy-result.json >/dev/null; then
+            echo "::error::Cloudflare sitemap Worker upload HTTP $upload_status"
+            jq -c '{success,errors:[.errors[]? | {code,message:(.message|tostring|.[0:300])}]}' .tmp/deploy-result.json || true
+            exit 1
+          fi
+          echo "Cloudflare sitemap Worker upload HTTP $upload_status succeeded"
+          ZONE_ID=$(curl --fail --silent --show-error --max-time 30 -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/zones?name=dealstrend.com" | jq -er '.result[0].id')
+          curl --fail --silent --show-error --max-time 30 -X POST "https://api.cloudflare.com/client/v4/zones/$ZONE_ID/purge_cache" \
+            -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H 'Content-Type: application/json' \
+            --data '{"files":["https://dealstrend.com/sitemap_index.xml","https://dealstrend.com/sitemap-blog.xml","https://dealstrend.com/sitemap-cj-global-categories.xml","https://dealstrend.com/sitemaps/sitemap-static-00001.xml"]}' | jq -e '.success == true' >/dev/null
+      - name: Verify public XML delivery and source headers
+        run: |
+          set -euo pipefail
+          for p in sitemap_index.xml sitemap-blog.xml sitemap-cj-global-categories.xml sitemaps/sitemap-static-00001.xml; do
+            curl --fail --silent --show-error --retry 2 --max-time 30 -D .tmp/headers "https://dealstrend.com/$p" -o .tmp/check.xml
+            grep -qi 'content-type: application/xml' .tmp/headers
+            grep -qi 'x-sasta-sitemap-source: validated-github-snapshot-v2' .tmp/headers
+            python3 -c 'import xml.etree.ElementTree as E; E.parse(".tmp/check.xml")'
+          done

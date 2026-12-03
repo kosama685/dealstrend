@@ -1,0 +1,81 @@
+name: Sitemap unique coverage regression
+on:
+  push:
+    branches: [seo/crawl-efficiency-20261130]
+    paths: ['tools/build-sitemaps-100.mjs', '.github/workflows/sitemap-unique-coverage.yml']
+  pull_request:
+    paths: ['tools/build-sitemaps-100.mjs', '.github/workflows/sitemap-unique-coverage.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Regenerate and prove unchanged unique URL coverage
+        run: |
+          set -euo pipefail
+          node --check tools/build-sitemaps-100.mjs
+          python3 - <<'PY'
+          import collections, json, pathlib, subprocess, xml.etree.ElementTree as ET
+          from urllib.parse import urlsplit
+          NS='{http://www.sitemaps.org/schemas/sitemap/0.9}'
+          def read():
+              counts=collections.Counter()
+              children=ET.parse('sitemap_index.xml').getroot()
+              assert children.tag==NS+'sitemapindex'
+              shards={}
+              for loc in children.findall(NS+'sitemap/'+NS+'loc'):
+                  path=urlsplit(loc.text).path.lstrip('/')
+                  f=pathlib.Path(path)
+                  assert f.is_file() and f.stat().st_size<=50*1024*1024, path
+                  root=ET.parse(f).getroot()
+                  assert root.tag==NS+'urlset', path
+                  urls=[u.text for u in root.findall(NS+'url/'+NS+'loc')]
+                  assert 0<len(urls)<=50000, path
+                  counts.update(urls)
+                  shards[path]=set(urls)
+              return counts,shards
+          before,old=read()
+          subprocess.run(['node','tools/build-sitemaps-100.mjs','--no-verify'],check=True)
+          after,new=read()
+          lost=set(before)-set(after)
+          added=set(after)-set(before)
+          duplicate=sum(v-1 for v in after.values())
+          moved=sum(len(urls-new.get(path,set())) for path,urls in old.items() if not path.startswith('sitemaps/'))
+          print(json.dumps({'before_entries':sum(before.values()),'before_unique':len(before),'after_entries':sum(after.values()),'after_unique':len(after),'after_duplicate_entries':duplicate,'lost_urls':len(lost),'added_urls':len(added),'specialized_urls_removed':moved},indent=2))
+          if lost: print('Lost examples:',sorted(lost)[:10])
+          if added: print('Added examples:',sorted(added)[:10])
+          # The order tracking page is explicitly noindex in the current source.
+          # Never permit arbitrary missing URLs or remove eligible pages silently.
+          allowed={'https://dealstrend.com/track/'}
+          if lost & allowed:
+              from html.parser import HTMLParser
+              class Robots(HTMLParser):
+                  def __init__(self): super().__init__(); self.values=[]
+                  def handle_starttag(self,tag,attrs):
+                      a=dict(attrs)
+                      if tag=='meta' and a.get('name','').lower()=='robots': self.values.append(a.get('content','').lower())
+              robots=Robots(); robots.feed(pathlib.Path('track/index.html').read_text())
+              assert any('noindex' in v.replace(',', ' ').split() for v in robots.values)
+          assert not (lost-allowed) and not added, 'Unexpected unique sitemap coverage change; review before release'
+          assert duplicate==0 and moved==0
+          PY
+          node tools/build-sitemaps-100.mjs --check
+      - name: Preserve generated sitemap evidence
+        uses: actions/upload-artifact@v7
+        with:
+          name: deduplicated-sitemap-candidate
+          path: |
+            sitemap_index.xml
+            sitemap.xml
+            sitemaps/
+          retention-days: 14

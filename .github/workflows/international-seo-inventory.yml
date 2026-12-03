@@ -1,0 +1,36 @@
+name: International SEO inventory
+on:
+  push:
+    branches: [seo/global-demand-intelligence-20261130, main]
+    paths:
+      - 'tools/international-seo-inventory.py'
+      - '.github/workflows/international-seo-inventory.yml'
+      - 'reports/global-demand-research-2026-11-30.json'
+  pull_request:
+    paths:
+      - 'tools/international-seo-inventory.py'
+      - '.github/workflows/international-seo-inventory.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '40 3 * * 1'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Audit all tracked storefront HTML and sitemap files
+        run: |
+          python3 -m py_compile tools/international-seo-inventory.py
+          python3 tools/international-seo-inventory.py
+      - name: Publish internal report
+        uses: actions/upload-artifact@v7
+        with:
+          name: international-seo-inventory
+          path: reports/international-seo-inventory.json
+          retention-days: 30
+          if-no-files-found: error

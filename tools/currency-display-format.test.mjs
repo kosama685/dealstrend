@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+test('currency display uses western digits and preserves currency-specific precision',()=>{for(const currency of ['SAR','AED','USD','EUR','PKR','JPY','KWD','BHD','INR','EGP']){const f=new Intl.NumberFormat('en-US',{numberingSystem:'latn',currencyDisplay:'symbol',style:'currency',currency});const p=f.formatToParts(1234.567);assert.equal(p.filter(x=>x.type==='integer').map(x=>x.value).join(''),'1234');assert(p.some(x=>x.type==='currency'));assert(!/[٠-٩۰-۹]/.test(f.format(1234.567)));}});
+test('travel fares never inherit browser number locale',()=>{const s=read('assets/js/travel.js');assert(!/Intl\.NumberFormat\(undefined/.test(s));assert.equal((s.match(/numberingSystem:'latn'/g)||[]).length,4);});
+test('existing market and order price formatters keep Latin digits',()=>{for(const p of ['assets/js/market.js','assets/js/order-page.js','assets/js/travel-booking.js'])assert.match(read(p),/numberingSystem:\s*['"]latn['"]/);});
