@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T08:18:40.426Z",
+  "at": "2026-12-05T20:50:30.619Z",
   "sources": [
     {
       "name": "categories",
@@ -14,10 +14,10 @@
       "records": 250
     },
     {
-      "name": "languages",
-      "url": "https://iptv-org.github.io/api/languages.json",
+      "name": "streams",
+      "url": "https://iptv-org.github.io/api/streams.json",
       "status": "ok",
-      "records": 7893
+      "records": 19188
     },
     {
       "name": "regions",
@@ -26,10 +26,10 @@
       "records": 42
     },
     {
-      "name": "streams",
-      "url": "https://iptv-org.github.io/api/streams.json",
+      "name": "languages",
+      "url": "https://iptv-org.github.io/api/languages.json",
       "status": "ok",
-      "records": 19188
+      "records": 7893
     },
     {
       "name": "channels",
@@ -50,22 +50,22 @@
       "records": 1
     },
     {
+      "name": "guides",
+      "url": "https://iptv-org.github.io/api/guides.json",
+      "status": "ok",
+      "records": 180680
+    },
+    {
       "name": "nexusIndex",
       "url": "https://dearbulut.github.io/iptv/api/v1/index.json",
       "status": "ok",
       "records": 1
     },
     {
-      "name": "nexusCountries",
-      "url": "https://dearbulut.github.io/iptv/api/v1/countries.json",
+      "name": "nexusStreams",
+      "url": "https://dearbulut.github.io/iptv/api/v1/streams.json",
       "status": "ok",
-      "records": 250
-    },
-    {
-      "name": "guides",
-      "url": "https://iptv-org.github.io/api/guides.json",
-      "status": "ok",
-      "records": 180680
+      "records": 16079
     },
     {
       "name": "nexusCategories",
@@ -74,34 +74,34 @@
       "records": 31
     },
     {
+      "name": "nexusCountries",
+      "url": "https://dearbulut.github.io/iptv/api/v1/countries.json",
+      "status": "ok",
+      "records": 250
+    },
+    {
       "name": "nexusLanguages",
       "url": "https://dearbulut.github.io/iptv/api/v1/languages.json",
       "status": "ok",
       "records": 7893
     },
     {
-      "name": "nexusStreams",
-      "url": "https://dearbulut.github.io/iptv/api/v1/streams.json",
-      "status": "ok",
-      "records": 16005
-    },
-    {
       "name": "nexusBest",
       "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
       "status": "ok",
-      "records": 10463
+      "records": 10479
     },
     {
       "name": "nexusPlaylist",
       "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
       "status": "ok",
-      "records": 16005
+      "records": 16079
     },
     {
       "name": "nexusChannels",
       "url": "https://dearbulut.github.io/iptv/api/v1/channels.json",
       "status": "ok",
-      "records": 31228
+      "records": 31230
     }
   ],
   "quarantinedStreams": [
@@ -138,8 +138,8 @@
   ],
   "missingMetadataIds": [],
   "metadataRecords": 32004,
-  "streamRows": 35193,
-  "streamRowsRetained": 35187,
+  "streamRows": 35267,
+  "streamRowsRetained": 35261,
   "invalidStreamRows": 3,
   "quarantined": [
     {
@@ -1640,6 +1640,6 @@
     }
   ],
   "noSourceChannels": 20451,
-  "channels": 40713,
-  "uniqueURLs": 30195
+  "channels": 40718,
+  "uniqueURLs": 30227
 }
