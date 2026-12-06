@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T20:50:30.619Z",
+  "at": "2026-12-06T08:02:42.648Z",
   "sources": [
     {
       "name": "categories",
@@ -14,12 +14,6 @@
       "records": 250
     },
     {
-      "name": "streams",
-      "url": "https://iptv-org.github.io/api/streams.json",
-      "status": "ok",
-      "records": 19188
-    },
-    {
       "name": "regions",
       "url": "https://iptv-org.github.io/api/regions.json",
       "status": "ok",
@@ -32,16 +26,22 @@
       "records": 7893
     },
     {
+      "name": "streams",
+      "url": "https://iptv-org.github.io/api/streams.json",
+      "status": "ok",
+      "records": 19266
+    },
+    {
       "name": "channels",
       "url": "https://iptv-org.github.io/api/channels.json",
       "status": "ok",
-      "records": 32004
+      "records": 32036
     },
     {
       "name": "feeds",
       "url": "https://iptv-org.github.io/api/feeds.json",
       "status": "ok",
-      "records": 45609
+      "records": 45642
     },
     {
       "name": "nexusHealth",
@@ -53,7 +53,7 @@
       "name": "guides",
       "url": "https://iptv-org.github.io/api/guides.json",
       "status": "ok",
-      "records": 180680
+      "records": 180683
     },
     {
       "name": "nexusIndex",
@@ -137,9 +137,9 @@
     }
   ],
   "missingMetadataIds": [],
-  "metadataRecords": 32004,
-  "streamRows": 35267,
-  "streamRowsRetained": 35261,
+  "metadataRecords": 32036,
+  "streamRows": 35345,
+  "streamRowsRetained": 35339,
   "invalidStreamRows": 3,
   "quarantined": [
     {
@@ -1639,7 +1639,7 @@
       "reason": "Adult channel requires an age-controlled surface"
     }
   ],
-  "noSourceChannels": 20451,
-  "channels": 40718,
-  "uniqueURLs": 30227
+  "noSourceChannels": 20462,
+  "channels": 40799,
+  "uniqueURLs": 30327
 }

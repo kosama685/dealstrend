@@ -3,7 +3,7 @@ Static public channel directory: https://dealstrend.com/live-tv/
 Complete A-Z index: https://dealstrend.com/live-tv/directory/
 Countries: https://dealstrend.com/live-tv/countries/
 Categories: https://dealstrend.com/live-tv/categories/
-40718 retained channel records; 250 countries and territories. Directory inclusion is not proof of playback. Missing guides are not invented.
+40799 retained channel records; 250 countries and territories. Directory inclusion is not proof of playback. Missing guides are not invented.
 Coverage: https://dealstrend.com/data/livetv/discovery-report.json
 Dated health observations: https://dealstrend.com/data/livetv/playback-report.json
 Rights-holder contact: https://dealstrend.com/contact/

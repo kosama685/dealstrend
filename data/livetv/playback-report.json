@@ -1,17 +1,17 @@
 {
-  "at": "2026-12-05T20:50:40.189Z",
+  "at": "2026-12-06T08:02:54.756Z",
   "origin": "https://dealstrend.com",
-  "channels": 40718,
-  "uniqueSources": 30227,
-  "testedThisRun": 32,
-  "checked": 30227,
+  "channels": 40799,
+  "uniqueSources": 30327,
+  "testedThisRun": 100,
+  "checked": 30327,
   "remaining": 0,
   "statuses": {
-    "ok": 5581,
-    "dead": 2633,
-    "needs-player": 12053,
+    "ok": 5603,
+    "dead": 2656,
+    "needs-player": 12078,
     "unchecked": 0,
-    "no-source": 20451
+    "no-source": 20462
   },
   "note": "Network observations from one region. Endpoint reachability does not guarantee playback everywhere."
 }
