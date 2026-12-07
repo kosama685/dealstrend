@@ -7,15 +7,35 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 Shopping guides, travel planning and how-tos from the Deals Trend team.
 
+Home & living
+
+## [Budget Kitchen Gadgets for Small Kitchens: What Is Worth Buying](https://dealstrend.com/b/budget-kitchen-gadgets-small-kitchens.html)
+
+Which budget kitchen gadgets earn their counter space in a small kitchen, how to check voltage, size and materials, and what to measure before you order.
+
+By Deals Trend15 min read
+
+[Read more](https://dealstrend.com/b/budget-kitchen-gadgets-small-kitchens.html)
+
+Travel
+
+### [Hajj and Umrah luggage tips](https://dealstrend.com/b/hajj-umrah-luggage-tips.html)
+
+Plan Hajj and Umrah luggage around airline limits, documents, medicines, walking needs and return space. Compare bag types for your own trip.
+
+By Deals Trend15 min read
+
+[Read the guide](https://dealstrend.com/b/hajj-umrah-luggage-tips.html)
+
 Automotive
 
-## [Car care essentials every driver should keep](https://dealstrend.com/b/car-care-essentials.html)
+### [Car care essentials every driver should keep](https://dealstrend.com/b/car-care-essentials.html)
 
 Compare practical car care essentials, from tyre checks and cleaning supplies to emergency gear, with fit, safety and value questions before you buy.
 
 By Deals Trend15 min read
 
-[Read more](https://dealstrend.com/b/car-care-essentials.html)
+[Read the guide](https://dealstrend.com/b/car-care-essentials.html)
 
 Home & living
 
@@ -116,23 +136,3 @@ Compare Audio & Entertainment in Pakistan: listing details, fit and delivered co
 By Deals Trend15 min read
 
 [Read the guide](https://dealstrend.com/b/audio-entertainment-in-pakistan-size-fit-and-compatibility-checklist.html)
-
-Shopping guides
-
-### [Air fresheners size fit compatibility Pakistan: Size, Fit and Compatibility Checklist](https://dealstrend.com/b/air-fresheners-in-pakistan-size-fit-and-compatibility-checklist.html)
-
-Compare Air Fresheners in Pakistan: listing details, fit and delivered costs. Read product, delivery and return information before ordering.
-
-By Deals Trend15 min read
-
-[Read the guide](https://dealstrend.com/b/air-fresheners-in-pakistan-size-fit-and-compatibility-checklist.html)
-
-Travel
-
-### [Umrah travel checklist: documents, packing and planning](https://dealstrend.com/b/umrah-travel-checklist.html)
-
-A practical Umrah checklist: passport and visa documents, what to pack for Makkah and Madinah, health preparation and booking tips.
-
-By Deals Trend1 min read
-
-[Read the guide](https://dealstrend.com/b/umrah-travel-checklist.html)
