@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-10T03:32:26.124Z",
+  "at": "2026-12-10T23:24:45.715Z",
   "origin": "https://dealstrend.com",
-  "channels": 40950,
-  "uniqueSources": 30794,
-  "testedThisRun": 45,
-  "checked": 30794,
+  "channels": 40958,
+  "uniqueSources": 30830,
+  "testedThisRun": 36,
+  "checked": 30830,
   "remaining": 0,
   "statuses": {
     "ok": 5713,
     "dead": 2651,
-    "needs-player": 12196,
+    "needs-player": 12204,
     "unchecked": 0,
     "no-source": 20390
   },
