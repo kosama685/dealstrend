@@ -1,12 +1,6 @@
 {
-  "at": "2026-12-15T14:21:43.190Z",
+  "at": "2026-12-16T08:47:42.070Z",
   "sources": [
-    {
-      "name": "countries",
-      "url": "https://iptv-org.github.io/api/countries.json",
-      "status": "ok",
-      "records": 250
-    },
     {
       "name": "categories",
       "url": "https://iptv-org.github.io/api/categories.json",
@@ -14,16 +8,10 @@
       "records": 31
     },
     {
-      "name": "streams",
-      "url": "https://iptv-org.github.io/api/streams.json",
+      "name": "countries",
+      "url": "https://iptv-org.github.io/api/countries.json",
       "status": "ok",
-      "records": 19067
-    },
-    {
-      "name": "languages",
-      "url": "https://iptv-org.github.io/api/languages.json",
-      "status": "ok",
-      "records": 7893
+      "records": 250
     },
     {
       "name": "regions",
@@ -32,16 +20,28 @@
       "records": 42
     },
     {
+      "name": "languages",
+      "url": "https://iptv-org.github.io/api/languages.json",
+      "status": "ok",
+      "records": 7893
+    },
+    {
+      "name": "streams",
+      "url": "https://iptv-org.github.io/api/streams.json",
+      "status": "ok",
+      "records": 19105
+    },
+    {
       "name": "channels",
       "url": "https://iptv-org.github.io/api/channels.json",
       "status": "ok",
-      "records": 32166
+      "records": 32168
     },
     {
       "name": "feeds",
       "url": "https://iptv-org.github.io/api/feeds.json",
       "status": "ok",
-      "records": 45790
+      "records": 45793
     },
     {
       "name": "nexusHealth",
@@ -50,28 +50,10 @@
       "records": 1
     },
     {
-      "name": "guides",
-      "url": "https://iptv-org.github.io/api/guides.json",
-      "status": "ok",
-      "records": 180620
-    },
-    {
       "name": "nexusIndex",
       "url": "https://dearbulut.github.io/iptv/api/v1/index.json",
       "status": "ok",
       "records": 1
-    },
-    {
-      "name": "nexusCategories",
-      "url": "https://dearbulut.github.io/iptv/api/v1/categories.json",
-      "status": "ok",
-      "records": 31
-    },
-    {
-      "name": "nexusStreams",
-      "url": "https://dearbulut.github.io/iptv/api/v1/streams.json",
-      "status": "ok",
-      "records": 15840
     },
     {
       "name": "nexusCountries",
@@ -80,28 +62,46 @@
       "records": 250
     },
     {
+      "name": "nexusCategories",
+      "url": "https://dearbulut.github.io/iptv/api/v1/categories.json",
+      "status": "ok",
+      "records": 31
+    },
+    {
       "name": "nexusLanguages",
       "url": "https://dearbulut.github.io/iptv/api/v1/languages.json",
       "status": "ok",
       "records": 7893
     },
     {
-      "name": "nexusBest",
-      "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
+      "name": "guides",
+      "url": "https://iptv-org.github.io/api/guides.json",
       "status": "ok",
-      "records": 10466
+      "records": 180620
     },
     {
       "name": "nexusPlaylist",
       "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
       "status": "ok",
-      "records": 15840
+      "records": 15953
+    },
+    {
+      "name": "nexusStreams",
+      "url": "https://dearbulut.github.io/iptv/api/v1/streams.json",
+      "status": "ok",
+      "records": 15953
+    },
+    {
+      "name": "nexusBest",
+      "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
+      "status": "ok",
+      "records": 10517
     },
     {
       "name": "nexusChannels",
       "url": "https://dearbulut.github.io/iptv/api/v1/channels.json",
       "status": "ok",
-      "records": 31388
+      "records": 31390
     }
   ],
   "quarantinedStreams": [
@@ -126,6 +126,11 @@
       "reason": "Adult channel requires an age-controlled surface"
     },
     {
+      "channel": "OSNMoviesPremiere.ae",
+      "url": "http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8",
+      "reason": "Adult channel requires an age-controlled surface"
+    },
+    {
       "channel": "Retroclub.ar",
       "url": "https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8",
       "reason": "Adult channel requires an age-controlled surface"
@@ -142,9 +147,9 @@
     }
   ],
   "missingMetadataIds": [],
-  "metadataRecords": 32167,
-  "streamRows": 34907,
-  "streamRowsRetained": 34900,
+  "metadataRecords": 32169,
+  "streamRows": 35058,
+  "streamRowsRetained": 35050,
   "invalidStreamRows": 3,
   "quarantined": [
     {
@@ -1648,7 +1653,7 @@
       "reason": "Adult channel requires an age-controlled surface"
     }
   ],
-  "noSourceChannels": 20373,
-  "channels": 41244,
-  "uniqueURLs": 31339
+  "noSourceChannels": 20356,
+  "channels": 41252,
+  "uniqueURLs": 31429
 }
