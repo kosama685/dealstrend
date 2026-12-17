@@ -7,15 +7,25 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 Shopping guides, travel planning and how-tos from the Deals Trend team.
 
+Shopping guides
+
+## [Winter Clothing Shopping Guide: Layering, Sizing and Delivery](https://dealstrend.com/b/winter-clothing-shopping-guide.html)
+
+A practical winter clothing shopping guide: how layering works, which fabrics keep you warm, how to get sizing right online, and what to check before delivery.
+
+By Deals Trend15 min read
+
+[Read more](https://dealstrend.com/b/winter-clothing-shopping-guide.html)
+
 Buying guides
 
-## [Power Bank Buying Guide: Capacity, Charging Speed and Safety](https://dealstrend.com/b/power-bank-buying-guide.html)
+### [Power Bank Buying Guide: Capacity, Charging Speed and Safety](https://dealstrend.com/b/power-bank-buying-guide.html)
 
 A practical power bank buying guide: what mAh and Wh really mean, how charging speed works, which safety marks matter, and what to check before you pay.
 
 By Deals Trend15 min read
 
-[Read more](https://dealstrend.com/b/power-bank-buying-guide.html)
+[Read the guide](https://dealstrend.com/b/power-bank-buying-guide.html)
 
 Home & living
 
@@ -126,13 +136,3 @@ What matters in budget wireless earbuds: fit, battery life, Bluetooth version, n
 By Deals Trend1 min read
 
 [Read the guide](https://dealstrend.com/b/choosing-wireless-earbuds-on-a-budget.html)
-
-Shopping guides
-
-### [Automotive size fit compatibility Pakistan: Size, Fit and Compatibility Checklist](https://dealstrend.com/b/automotive-in-pakistan-size-fit-and-compatibility-checklist.html)
-
-Compare Automotive in Pakistan: listing details, fit and delivered costs. Read product, delivery and return information before ordering.
-
-By Deals Trend15 min read
-
-[Read the guide](https://dealstrend.com/b/automotive-in-pakistan-size-fit-and-compatibility-checklist.html)
