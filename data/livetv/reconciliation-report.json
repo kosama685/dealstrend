@@ -1,23 +1,11 @@
 {
-  "at": "2026-12-17T13:42:18.328Z",
+  "at": "2026-12-17T22:25:01.535Z",
   "sources": [
-    {
-      "name": "streams",
-      "url": "https://iptv-org.github.io/api/streams.json",
-      "status": "ok",
-      "records": 19080
-    },
     {
       "name": "categories",
       "url": "https://iptv-org.github.io/api/categories.json",
       "status": "ok",
       "records": 31
-    },
-    {
-      "name": "channels",
-      "url": "https://iptv-org.github.io/api/channels.json",
-      "status": "ok",
-      "records": 32233
     },
     {
       "name": "countries",
@@ -36,6 +24,18 @@
       "url": "https://iptv-org.github.io/api/regions.json",
       "status": "ok",
       "records": 42
+    },
+    {
+      "name": "streams",
+      "url": "https://iptv-org.github.io/api/streams.json",
+      "status": "ok",
+      "records": 19080
+    },
+    {
+      "name": "channels",
+      "url": "https://iptv-org.github.io/api/channels.json",
+      "status": "ok",
+      "records": 32233
     },
     {
       "name": "feeds",
