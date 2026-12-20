@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T12:48:01.439Z",
+  "at": "2026-12-20T21:54:09.984Z",
   "sources": [
     {
       "name": "categories",
@@ -50,22 +50,16 @@
       "records": 1
     },
     {
+      "name": "nexusStreams",
+      "url": "https://dearbulut.github.io/iptv/api/v1/streams.json",
+      "status": "ok",
+      "records": 15888
+    },
+    {
       "name": "nexusIndex",
       "url": "https://dearbulut.github.io/iptv/api/v1/index.json",
       "status": "ok",
       "records": 1
-    },
-    {
-      "name": "nexusCountries",
-      "url": "https://dearbulut.github.io/iptv/api/v1/countries.json",
-      "status": "ok",
-      "records": 250
-    },
-    {
-      "name": "nexusCategories",
-      "url": "https://dearbulut.github.io/iptv/api/v1/categories.json",
-      "status": "ok",
-      "records": 31
     },
     {
       "name": "guides",
@@ -74,22 +68,22 @@
       "records": 180621
     },
     {
+      "name": "nexusCategories",
+      "url": "https://dearbulut.github.io/iptv/api/v1/categories.json",
+      "status": "ok",
+      "records": 31
+    },
+    {
+      "name": "nexusCountries",
+      "url": "https://dearbulut.github.io/iptv/api/v1/countries.json",
+      "status": "ok",
+      "records": 250
+    },
+    {
       "name": "nexusLanguages",
       "url": "https://dearbulut.github.io/iptv/api/v1/languages.json",
       "status": "ok",
       "records": 7893
-    },
-    {
-      "name": "nexusStreams",
-      "url": "https://dearbulut.github.io/iptv/api/v1/streams.json",
-      "status": "ok",
-      "records": 15888
-    },
-    {
-      "name": "nexusBest",
-      "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
-      "status": "ok",
-      "records": 10514
     },
     {
       "name": "nexusPlaylist",
@@ -102,6 +96,12 @@
       "url": "https://dearbulut.github.io/iptv/api/v1/channels.json",
       "status": "ok",
       "records": 31563
+    },
+    {
+      "name": "nexusBest",
+      "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
+      "status": "ok",
+      "records": 10514
     }
   ],
   "quarantinedStreams": [
@@ -1654,6 +1654,6 @@
     }
   ],
   "noSourceChannels": 20356,
-  "channels": 41690,
-  "uniqueURLs": 32269
+  "channels": 41696,
+  "uniqueURLs": 32281
 }
