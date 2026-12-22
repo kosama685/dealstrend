@@ -1,134 +1,141 @@
 # Weekly crawl delta
 
-Run: 2026-12-16T00:44:48.837Z · base https://dealstrend.com · URLs checked 573 (previous run: 573)
+Run: 2026-12-22T12:05:35.396Z · base https://dealstrend.com · URLs checked 770 (previous run: 573)
 
 | Metric | Now |
 |---|---|
-| HTTP 200 | 573 |
+| HTTP 200 | 770 |
 | Redirects in sitemap | 0 |
 | 4xx / 5xx / no response | 0 |
-| URLs with a problem | 103 |
-| Newly broken since last run | 61 |
+| URLs with a problem | 106 |
+| Newly broken since last run | 64 |
 | Fixed since last run | 0 |
 | Duplicate titles (in this sample) | 0 groups |
 
 ## Newly broken
-- https://dealstrend.com/ar/cookies/ — no title
-- https://dealstrend.com/ar/partner/ — no title
-- https://dealstrend.com/ar/returns/ — no title
-- https://dealstrend.com/bn/earn-points/ — no title
-- https://dealstrend.com/bn/resale/ — no title
-- https://dealstrend.com/de/contact/ — no title
-- https://dealstrend.com/de/partner/ — no title
-- https://dealstrend.com/de/seller/ — no title
-- https://dealstrend.com/es/about/ — no title
-- https://dealstrend.com/es/how-to-order/ — no title
-- https://dealstrend.com/es/safe-shopping/ — no title
-- https://dealstrend.com/fa/careers/ — no title
-- https://dealstrend.com/fa/offers/ — no title
-- https://dealstrend.com/fa/seller-rules/ — no title
-- https://dealstrend.com/fr/careers/ — no title
-- https://dealstrend.com/fr/offers/ — no title
-- https://dealstrend.com/fr/seller-rules/ — no title
-- https://dealstrend.com/hi/contact/ — no title
-- https://dealstrend.com/hi/partner/ — no title
-- https://dealstrend.com/hi/seller/ — no title
-- https://dealstrend.com/hr/contact/ — no title
-- https://dealstrend.com/hr/partner/ — no title
-- https://dealstrend.com/hr/seller/ — no title
-- https://dealstrend.com/id/dropshipping/ — no title
-- https://dealstrend.com/id/pre-order/ — no title
-- https://dealstrend.com/id/shipping/ — no title
-- https://dealstrend.com/it/earn-points/ — no title
-- https://dealstrend.com/it/resale/ — no title
-- https://dealstrend.com/ja/ — no title
-- https://dealstrend.com/ja/faq/ — no title
-- https://dealstrend.com/ja/returns/ — no title
-- https://dealstrend.com/ko/ — no title
-- https://dealstrend.com/ko/faq/ — no title
-- https://dealstrend.com/ko/returns/ — no title
-- https://dealstrend.com/ms/about/ — no title
-- https://dealstrend.com/ms/how-to-order/ — no title
-- https://dealstrend.com/ms/safe-shopping/ — no title
-- https://dealstrend.com/nl/careers/ — no title
-- https://dealstrend.com/nl/offers/ — no title
-- https://dealstrend.com/nl/seller-rules/ — no title
-- https://dealstrend.com/pl/about/ — no title
-- https://dealstrend.com/pl/how-to-order/ — no title
-- https://dealstrend.com/pl/safe-shopping/ — no title
-- https://dealstrend.com/ps/earn-points/ — no title
-- https://dealstrend.com/ps/resale/ — no title
-- https://dealstrend.com/pt/ — no title
-- https://dealstrend.com/pt/faq/ — no title
-- https://dealstrend.com/pt/returns/ — no title
-- https://dealstrend.com/ru/earn-points/ — no title
-- https://dealstrend.com/ru/resale/ — no title
-- https://dealstrend.com/sw/careers/ — no title
-- https://dealstrend.com/sw/offers/ — no title
-- https://dealstrend.com/sw/seller-rules/ — no title
-- https://dealstrend.com/tr/careers/ — no title
-- https://dealstrend.com/tr/offers/ — no title
-- https://dealstrend.com/tr/seller-rules/ — no title
-- https://dealstrend.com/ur/contact/ — no title
-- https://dealstrend.com/ur/offers/ — no title
-- https://dealstrend.com/ur/pakistan/special-days/ — no title
-- https://dealstrend.com/ur/return-policy/ — no title
-- https://dealstrend.com/ur/terms/ — no title
+- https://dealstrend.com/ar/contact/ — no title
+- https://dealstrend.com/ar/offers/ — no title
+- https://dealstrend.com/ar/return-policy/ — no title
+- https://dealstrend.com/ar/terms/ — no title
+- https://dealstrend.com/bn/ — no title
+- https://dealstrend.com/bn/faq/ — no title
+- https://dealstrend.com/bn/returns/ — no title
+- https://dealstrend.com/de/dropshipping/ — no title
+- https://dealstrend.com/de/pre-order/ — no title
+- https://dealstrend.com/de/shipping/ — no title
+- https://dealstrend.com/es/careers/ — no title
+- https://dealstrend.com/es/offers/ — no title
+- https://dealstrend.com/es/seller-rules/ — no title
+- https://dealstrend.com/fa/contact/ — no title
+- https://dealstrend.com/fa/partner/ — no title
+- https://dealstrend.com/fa/seller/ — no title
+- https://dealstrend.com/fr/contact/ — no title
+- https://dealstrend.com/fr/partner/ — no title
+- https://dealstrend.com/fr/seller/ — no title
+- https://dealstrend.com/hi/dropshipping/ — no title
+- https://dealstrend.com/hi/pre-order/ — no title
+- https://dealstrend.com/hi/shipping/ — no title
+- https://dealstrend.com/hr/dropshipping/ — no title
+- https://dealstrend.com/hr/pre-order/ — no title
+- https://dealstrend.com/hr/shipping/ — no title
+- https://dealstrend.com/id/earn-points/ — no title
+- https://dealstrend.com/id/resale/ — no title
+- https://dealstrend.com/it/ — no title
+- https://dealstrend.com/it/faq/ — no title
+- https://dealstrend.com/it/returns/ — no title
+- https://dealstrend.com/ja/about/ — no title
+- https://dealstrend.com/ja/how-to-order/ — no title
+- https://dealstrend.com/ja/safe-shopping/ — no title
+- https://dealstrend.com/ko/about/ — no title
+- https://dealstrend.com/ko/how-to-order/ — no title
+- https://dealstrend.com/ko/safe-shopping/ — no title
+- https://dealstrend.com/ms/careers/ — no title
+- https://dealstrend.com/ms/offers/ — no title
+- https://dealstrend.com/ms/seller-rules/ — no title
+- https://dealstrend.com/nl/contact/ — no title
+- https://dealstrend.com/nl/partner/ — no title
+- https://dealstrend.com/nl/seller/ — no title
+- https://dealstrend.com/pl/careers/ — no title
+- https://dealstrend.com/pl/offers/ — no title
+- https://dealstrend.com/pl/seller-rules/ — no title
+- https://dealstrend.com/ps/ — no title
+- https://dealstrend.com/ps/faq/ — no title
+- https://dealstrend.com/ps/returns/ — no title
+- https://dealstrend.com/pt/about/ — no title
+- https://dealstrend.com/pt/how-to-order/ — no title
+- https://dealstrend.com/pt/safe-shopping/ — no title
+- https://dealstrend.com/ru/ — no title
+- https://dealstrend.com/ru/faq/ — no title
+- https://dealstrend.com/ru/returns/ — no title
+- https://dealstrend.com/sw/contact/ — no title
+- https://dealstrend.com/sw/partner/ — no title
+- https://dealstrend.com/sw/seller/ — no title
+- https://dealstrend.com/tr/contact/ — no title
+- https://dealstrend.com/tr/partner/ — no title
+- https://dealstrend.com/tr/seller/ — no title
+- https://dealstrend.com/ur/cookies/ — no title
+- https://dealstrend.com/ur/pakistan/ — no title
+- https://dealstrend.com/ur/partner/ — no title
+- https://dealstrend.com/ur/returns/ — no title
 
 ## Fixed
 - none
 
 ## All current problems (first 150)
-- https://dealstrend.com/ar/cookies/ — no title
-- https://dealstrend.com/ar/partner/ — no title
-- https://dealstrend.com/ar/returns/ — no title
-- https://dealstrend.com/bn/earn-points/ — no title
-- https://dealstrend.com/bn/resale/ — no title
-- https://dealstrend.com/de/contact/ — no title
-- https://dealstrend.com/de/partner/ — no title
-- https://dealstrend.com/de/seller/ — no title
-- https://dealstrend.com/es/about/ — no title
-- https://dealstrend.com/es/how-to-order/ — no title
-- https://dealstrend.com/es/safe-shopping/ — no title
-- https://dealstrend.com/fa/careers/ — no title
-- https://dealstrend.com/fa/offers/ — no title
-- https://dealstrend.com/fa/seller-rules/ — no title
-- https://dealstrend.com/fr/careers/ — no title
-- https://dealstrend.com/fr/offers/ — no title
-- https://dealstrend.com/fr/seller-rules/ — no title
-- https://dealstrend.com/hi/contact/ — no title
-- https://dealstrend.com/hi/partner/ — no title
-- https://dealstrend.com/hi/seller/ — no title
-- https://dealstrend.com/hr/contact/ — no title
-- https://dealstrend.com/hr/partner/ — no title
-- https://dealstrend.com/hr/seller/ — no title
-- https://dealstrend.com/id/dropshipping/ — no title
-- https://dealstrend.com/id/pre-order/ — no title
-- https://dealstrend.com/id/shipping/ — no title
-- https://dealstrend.com/it/earn-points/ — no title
-- https://dealstrend.com/it/resale/ — no title
-- https://dealstrend.com/ja/ — no title
-- https://dealstrend.com/ja/faq/ — no title
-- https://dealstrend.com/ja/returns/ — no title
-- https://dealstrend.com/ko/ — no title
-- https://dealstrend.com/ko/faq/ — no title
-- https://dealstrend.com/ko/returns/ — no title
-- https://dealstrend.com/ms/about/ — no title
-- https://dealstrend.com/ms/how-to-order/ — no title
-- https://dealstrend.com/ms/safe-shopping/ — no title
-- https://dealstrend.com/nl/careers/ — no title
-- https://dealstrend.com/nl/offers/ — no title
-- https://dealstrend.com/nl/seller-rules/ — no title
-- https://dealstrend.com/pl/about/ — no title
-- https://dealstrend.com/pl/how-to-order/ — no title
-- https://dealstrend.com/pl/safe-shopping/ — no title
-- https://dealstrend.com/ps/earn-points/ — no title
-- https://dealstrend.com/ps/resale/ — no title
-- https://dealstrend.com/pt/ — no title
-- https://dealstrend.com/pt/faq/ — no title
-- https://dealstrend.com/pt/returns/ — no title
-- https://dealstrend.com/ru/earn-points/ — no title
-- https://dealstrend.com/ru/resale/ — no title
+- https://dealstrend.com/ar/contact/ — no title
+- https://dealstrend.com/ar/offers/ — no title
+- https://dealstrend.com/ar/return-policy/ — no title
+- https://dealstrend.com/ar/terms/ — no title
+- https://dealstrend.com/bn/ — no title
+- https://dealstrend.com/bn/faq/ — no title
+- https://dealstrend.com/bn/returns/ — no title
+- https://dealstrend.com/de/dropshipping/ — no title
+- https://dealstrend.com/de/pre-order/ — no title
+- https://dealstrend.com/de/shipping/ — no title
+- https://dealstrend.com/es/careers/ — no title
+- https://dealstrend.com/es/offers/ — no title
+- https://dealstrend.com/es/seller-rules/ — no title
+- https://dealstrend.com/fa/contact/ — no title
+- https://dealstrend.com/fa/partner/ — no title
+- https://dealstrend.com/fa/seller/ — no title
+- https://dealstrend.com/fr/contact/ — no title
+- https://dealstrend.com/fr/partner/ — no title
+- https://dealstrend.com/fr/seller/ — no title
+- https://dealstrend.com/hi/dropshipping/ — no title
+- https://dealstrend.com/hi/pre-order/ — no title
+- https://dealstrend.com/hi/shipping/ — no title
+- https://dealstrend.com/hr/dropshipping/ — no title
+- https://dealstrend.com/hr/pre-order/ — no title
+- https://dealstrend.com/hr/shipping/ — no title
+- https://dealstrend.com/id/earn-points/ — no title
+- https://dealstrend.com/id/resale/ — no title
+- https://dealstrend.com/it/ — no title
+- https://dealstrend.com/it/faq/ — no title
+- https://dealstrend.com/it/returns/ — no title
+- https://dealstrend.com/ja/about/ — no title
+- https://dealstrend.com/ja/how-to-order/ — no title
+- https://dealstrend.com/ja/safe-shopping/ — no title
+- https://dealstrend.com/ko/about/ — no title
+- https://dealstrend.com/ko/how-to-order/ — no title
+- https://dealstrend.com/ko/safe-shopping/ — no title
+- https://dealstrend.com/ms/careers/ — no title
+- https://dealstrend.com/ms/offers/ — no title
+- https://dealstrend.com/ms/seller-rules/ — no title
+- https://dealstrend.com/nl/contact/ — no title
+- https://dealstrend.com/nl/partner/ — no title
+- https://dealstrend.com/nl/seller/ — no title
+- https://dealstrend.com/pl/careers/ — no title
+- https://dealstrend.com/pl/offers/ — no title
+- https://dealstrend.com/pl/seller-rules/ — no title
+- https://dealstrend.com/ps/ — no title
+- https://dealstrend.com/ps/faq/ — no title
+- https://dealstrend.com/ps/returns/ — no title
+- https://dealstrend.com/pt/about/ — no title
+- https://dealstrend.com/pt/how-to-order/ — no title
+- https://dealstrend.com/pt/safe-shopping/ — no title
+- https://dealstrend.com/ru/ — no title
+- https://dealstrend.com/ru/faq/ — no title
+- https://dealstrend.com/ru/returns/ — no title
 - https://dealstrend.com/shipping-to/germany/de/ — no title
 - https://dealstrend.com/shipping-to/germany/de/events/ — no title
 - https://dealstrend.com/shipping-to/germany/de/events/black-friday/ — no title
@@ -171,20 +178,19 @@ Run: 2026-12-16T00:44:48.837Z · base https://dealstrend.com · URLs checked 573
 - https://dealstrend.com/shipping-to/usa/events/christmas/ — no title
 - https://dealstrend.com/shipping-to/usa/offers/ — no title
 - https://dealstrend.com/shipping-to/usa/special-days/ — no title
-- https://dealstrend.com/sw/careers/ — no title
-- https://dealstrend.com/sw/offers/ — no title
-- https://dealstrend.com/sw/seller-rules/ — no title
-- https://dealstrend.com/tr/careers/ — no title
-- https://dealstrend.com/tr/offers/ — no title
-- https://dealstrend.com/tr/seller-rules/ — no title
-- https://dealstrend.com/ur/contact/ — no title
-- https://dealstrend.com/ur/offers/ — no title
-- https://dealstrend.com/ur/pakistan/special-days/ — no title
-- https://dealstrend.com/ur/return-policy/ — no title
-- https://dealstrend.com/ur/terms/ — no title
+- https://dealstrend.com/sw/contact/ — no title
+- https://dealstrend.com/sw/partner/ — no title
+- https://dealstrend.com/sw/seller/ — no title
+- https://dealstrend.com/tr/contact/ — no title
+- https://dealstrend.com/tr/partner/ — no title
+- https://dealstrend.com/tr/seller/ — no title
+- https://dealstrend.com/ur/cookies/ — no title
+- https://dealstrend.com/ur/pakistan/ — no title
+- https://dealstrend.com/ur/partner/ — no title
+- https://dealstrend.com/ur/returns/ — no title
 
 ## Duplicate titles (first 20 groups)
 - none
 
 ## JSON-LD types seen
-BreadcrumbList 573 · ContactPoint 573 · ImageObject 573 · ListItem 573 · MerchantReturnPolicy 573 · PostalAddress 573 · SearchAction 573 · WebSite 573 · Answer 558 · FAQPage 558 · Question 558 · CollectionPage 329 · ItemList 324 · BroadcastService 262 · Country 262 · WebPage 241 · SpeakableSpecification 188 · TravelAgency 43 · Offer 42 · Product 41 · VideoObject 25 · TouristDestination 24 · Service 8 · AboutPage 5 · ContactPage 5 · BlogPosting 3 · Organization 3 · Article 1 · HowTo 1 · HowToStep 1 · WebApplication 1 · SoftwareApplication 1
+BreadcrumbList 770 · ContactPoint 770 · ImageObject 770 · ListItem 770 · MerchantReturnPolicy 770 · MonetaryAmount 770 · PostalAddress 770 · SearchAction 770 · WebSite 770 · Answer 759 · FAQPage 759 · Question 759 · CollectionPage 418 · ItemList 413 · SpeakableSpecification 398 · WebPage 349 · BroadcastService 262 · Country 262 · Offer 151 · Product 150 · TravelAgency 43 · TouristDestination 24 · BlogPosting 11 · Organization 11 · ContactPage 8 · Service 8 · AboutPage 4 · Article 1 · HowTo 1 · HowToStep 1 · VideoObject 1 · Brand 1 · WebApplication 1 · SoftwareApplication 1
