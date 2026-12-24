@@ -43433,6 +43433,8 @@ https://stream1.freetv.fun/2ce573e25208bd1625350e6a9adb61ecec2e0aaad023fa2fe5517
 https://stream1.freetv.fun/6f48f6a5a518c5d0a869fd14b2b2b6845eef917728ffad1a93e24b999ebcdc37.ctv
 #EXTINF:-1 tvg-id="movie-movie-world-2598b79" tvg-country="" tvg-logo="https://epg.pw/media/images/channel/2024/04/15/large/20240415121455440051_22.png" group-title="電影",MOVIE MOVIE [Mirror 5]
 https://stream1.freetv.fun/ef14d44436684deaf56ed5c8f9831e037d4c0663bb5799e2ed677681e1a6008c.m3u8
+#EXTINF:-1 tvg-id="movie-movie-world-2598b79" tvg-country="" tvg-logo="https://epg.pw/media/images/channel/2024/04/15/large/20240415121455440051_22.png" group-title="電影",MOVIE MOVIE [Mirror 6]
+https://stream1.freetv.fun/94be5ea815f654a16d914c4c2f3ba36aeef4d60936e2094822c36a63bd402e8d.m3u8
 #EXTINF:-1 tvg-id="MovieMusicbyStingray.ca@HD" tvg-country="CA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" group-title="Music",Movie Music by Stingray
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="movie-plus-world-7d2e143" tvg-country="" tvg-logo="https://epg.pw/media/images/channel/2022/05/13/large/20220513214224888581_72.jpg" group-title="電影",Movie Plus [Mirror 1]

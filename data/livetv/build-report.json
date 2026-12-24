@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T23:26:58.092Z",
+  "at": "2026-12-24T06:37:47.387Z",
   "feeds": [
     {
       "url": "https://iptv-org.github.io/iptv/index.m3u",
@@ -12,39 +12,14 @@
       "entries": 108
     },
     {
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
-      "status": "ok",
-      "entries": 2202
-    },
-    {
-      "url": "https://epg.pw/test_channels_malaysia.m3u",
-      "status": "ok",
-      "entries": 4
-    },
-    {
-      "url": "https://epg.pw/test_channels_macau.m3u",
-      "status": "ok",
-      "entries": 19
-    },
-    {
-      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
-      "status": "ok",
-      "entries": 82
-    },
-    {
-      "url": "https://epg.pw/test_channels_hong_kong.m3u",
-      "status": "ok",
-      "entries": 6
-    },
-    {
       "url": "https://epg.pw/test_channels_taiwan.m3u",
       "status": "ok",
       "entries": 2
     },
     {
-      "url": "https://epg.pw/test_channels.m3u",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
       "status": "ok",
-      "entries": 356
+      "entries": 2202
     },
     {
       "url": "https://epg.pw/test_channels_singapore.m3u",
@@ -52,9 +27,24 @@
       "entries": 1
     },
     {
-      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "url": "https://epg.pw/test_channels_macau.m3u",
       "status": "ok",
-      "entries": 123
+      "entries": 19
+    },
+    {
+      "url": "https://epg.pw/test_channels_hong_kong.m3u",
+      "status": "ok",
+      "entries": 7
+    },
+    {
+      "url": "https://epg.pw/test_channels.m3u",
+      "status": "ok",
+      "entries": 328
+    },
+    {
+      "url": "https://epg.pw/test_channels_malaysia.m3u",
+      "status": "ok",
+      "entries": 4
     },
     {
       "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/v6.m3u",
@@ -62,15 +52,25 @@
       "error": "HTTP 404"
     },
     {
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "status": "ok",
+      "entries": 123
+    },
+    {
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+      "status": "ok",
+      "entries": 82
+    },
+    {
       "url": "https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.m3u",
       "status": "ok",
       "entries": 6
     }
   ],
-  "retainedPrevious": 42215,
+  "retainedPrevious": 42217,
   "registryError": "HTTP 404",
-  "channels": 42217,
-  "sources": 43791,
+  "channels": 42218,
+  "sources": 43792,
   "countries": 250,
   "successfulFeeds": 12,
   "failedFeeds": 1
