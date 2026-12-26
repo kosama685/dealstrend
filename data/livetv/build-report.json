@@ -1,10 +1,30 @@
 {
-  "at": "2026-12-25T18:57:31.040Z",
+  "at": "2026-12-26T06:32:01.182Z",
   "feeds": [
     {
-      "url": "https://epg.pw/test_channels_singapore.m3u",
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
       "status": "ok",
-      "entries": 1
+      "entries": 11496
+    },
+    {
+      "url": "https://raw.githubusercontent.com/freecasthub/public-iptv/main/playlist.m3u",
+      "status": "ok",
+      "entries": 108
+    },
+    {
+      "url": "https://epg.pw/test_channels.m3u",
+      "status": "ok",
+      "entries": 295
+    },
+    {
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "status": "ok",
+      "entries": 123
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "status": "ok",
+      "entries": 2202
     },
     {
       "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/v6.m3u",
@@ -17,34 +37,9 @@
       "entries": 6
     },
     {
-      "url": "https://epg.pw/test_channels_hong_kong.m3u",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
       "status": "ok",
-      "entries": 6
-    },
-    {
-      "url": "https://raw.githubusercontent.com/freecasthub/public-iptv/main/playlist.m3u",
-      "status": "ok",
-      "entries": 108
-    },
-    {
-      "url": "https://iptv-org.github.io/iptv/index.m3u",
-      "status": "ok",
-      "entries": 11484
-    },
-    {
-      "url": "https://epg.pw/test_channels_malaysia.m3u",
-      "status": "ok",
-      "entries": 4
-    },
-    {
-      "url": "https://epg.pw/test_channels.m3u",
-      "status": "ok",
-      "entries": 296
-    },
-    {
-      "url": "https://epg.pw/test_channels_taiwan.m3u",
-      "status": "ok",
-      "entries": 2
+      "entries": 82
     },
     {
       "url": "https://epg.pw/test_channels_macau.m3u",
@@ -52,25 +47,30 @@
       "entries": 19
     },
     {
-      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "url": "https://epg.pw/test_channels_taiwan.m3u",
       "status": "ok",
-      "entries": 123
+      "entries": 2
     },
     {
-      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+      "url": "https://epg.pw/test_channels_hong_kong.m3u",
       "status": "ok",
-      "entries": 82
+      "entries": 6
     },
     {
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "url": "https://epg.pw/test_channels_singapore.m3u",
       "status": "ok",
-      "entries": 2202
+      "entries": 1
+    },
+    {
+      "url": "https://epg.pw/test_channels_malaysia.m3u",
+      "status": "ok",
+      "entries": 4
     }
   ],
-  "retainedPrevious": 42285,
+  "retainedPrevious": 42288,
   "registryError": "HTTP 404",
-  "channels": 42288,
-  "sources": 44113,
+  "channels": 42339,
+  "sources": 44260,
   "countries": 250,
   "successfulFeeds": 12,
   "failedFeeds": 1

@@ -1,17 +1,17 @@
 {
-  "at": "2026-12-25T18:57:35.903Z",
+  "at": "2026-12-26T06:32:05.179Z",
   "sources": [
-    {
-      "name": "countries",
-      "url": "https://iptv-org.github.io/api/countries.json",
-      "status": "ok",
-      "records": 250
-    },
     {
       "name": "categories",
       "url": "https://iptv-org.github.io/api/categories.json",
       "status": "ok",
       "records": 31
+    },
+    {
+      "name": "countries",
+      "url": "https://iptv-org.github.io/api/countries.json",
+      "status": "ok",
+      "records": 250
     },
     {
       "name": "languages",
@@ -20,28 +20,28 @@
       "records": 7893
     },
     {
-      "name": "streams",
-      "url": "https://iptv-org.github.io/api/streams.json",
-      "status": "ok",
-      "records": 18735
-    },
-    {
       "name": "regions",
       "url": "https://iptv-org.github.io/api/regions.json",
       "status": "ok",
       "records": 42
     },
     {
+      "name": "streams",
+      "url": "https://iptv-org.github.io/api/streams.json",
+      "status": "ok",
+      "records": 18740
+    },
+    {
       "name": "channels",
       "url": "https://iptv-org.github.io/api/channels.json",
       "status": "ok",
-      "records": 32310
+      "records": 32306
     },
     {
       "name": "feeds",
       "url": "https://iptv-org.github.io/api/feeds.json",
       "status": "ok",
-      "records": 46121
+      "records": 46116
     },
     {
       "name": "nexusHealth",
@@ -50,22 +50,16 @@
       "records": 1
     },
     {
+      "name": "guides",
+      "url": "https://iptv-org.github.io/api/guides.json",
+      "status": "ok",
+      "records": 181158
+    },
+    {
       "name": "nexusIndex",
       "url": "https://dearbulut.github.io/iptv/api/v1/index.json",
       "status": "ok",
       "records": 1
-    },
-    {
-      "name": "nexusCountries",
-      "url": "https://dearbulut.github.io/iptv/api/v1/countries.json",
-      "status": "ok",
-      "records": 250
-    },
-    {
-      "name": "guides",
-      "url": "https://iptv-org.github.io/api/guides.json",
-      "status": "ok",
-      "records": 181149
     },
     {
       "name": "nexusCategories",
@@ -80,10 +74,10 @@
       "records": 15690
     },
     {
-      "name": "nexusPlaylist",
-      "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+      "name": "nexusCountries",
+      "url": "https://dearbulut.github.io/iptv/api/v1/countries.json",
       "status": "ok",
-      "records": 15690
+      "records": 250
     },
     {
       "name": "nexusLanguages",
@@ -92,16 +86,22 @@
       "records": 7893
     },
     {
-      "name": "nexusChannels",
-      "url": "https://dearbulut.github.io/iptv/api/v1/channels.json",
-      "status": "ok",
-      "records": 31578
-    },
-    {
       "name": "nexusBest",
       "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
       "status": "ok",
       "records": 10483
+    },
+    {
+      "name": "nexusPlaylist",
+      "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+      "status": "ok",
+      "records": 15690
+    },
+    {
+      "name": "nexusChannels",
+      "url": "https://dearbulut.github.io/iptv/api/v1/channels.json",
+      "status": "ok",
+      "records": 31578
     }
   ],
   "quarantinedStreams": [
@@ -127,7 +127,7 @@
     },
     {
       "channel": "OSNMoviesPremiere.ae",
-      "url": "http://edge02.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_premiere/index.m3u8",
       "reason": "Adult channel requires an age-controlled surface"
     },
     {
@@ -148,8 +148,8 @@
   ],
   "missingMetadataIds": [],
   "metadataRecords": 32311,
-  "streamRows": 34425,
-  "streamRowsRetained": 34417,
+  "streamRows": 34430,
+  "streamRowsRetained": 34422,
   "invalidStreamRows": 3,
   "quarantined": [
     {
@@ -1653,7 +1653,7 @@
       "reason": "Adult channel requires an age-controlled surface"
     }
   ],
-  "noSourceChannels": 20312,
-  "channels": 42288,
-  "uniqueURLs": 33376
+  "noSourceChannels": 20311,
+  "channels": 42339,
+  "uniqueURLs": 33431
 }
