@@ -7,15 +7,25 @@ Format: markdown copy of the page content; navigation, scripts and forms removed
 
 Shopping guides, travel planning and how-tos from the Deals Trend team.
 
+Home & living
+
+## [Home Office Setup on a Budget: Desk, Chair, Lighting and Cable Basics](https://dealstrend.com/b/home-office-setup-on-a-budget.html)
+
+Build a home office setup on a budget: which items affect comfort most, how to size a desk and chair, lighting that reduces eye strain, and cable safety basics.
+
+By Deals Trend15 min read
+
+[Read more](https://dealstrend.com/b/home-office-setup-on-a-budget.html)
+
 Shopping guides
 
-## [Budget Gift Ideas That Do Not Feel Cheap: A Practical Buying Guide](https://dealstrend.com/b/budget-gift-buying-guide.html)
+### [Budget Gift Ideas That Do Not Feel Cheap: A Practical Buying Guide](https://dealstrend.com/b/budget-gift-buying-guide.html)
 
 Practical budget gift ideas that still feel considered: how to choose by recipient, avoid last-minute mistakes, and check delivery before a holiday date.
 
 By Deals Trend15 min read
 
-[Read more](https://dealstrend.com/b/budget-gift-buying-guide.html)
+[Read the guide](https://dealstrend.com/b/budget-gift-buying-guide.html)
 
 Shopping guides
 
@@ -126,13 +136,3 @@ Global items ship from our supplier network. Here is how we confirm stock, optio
 By Deals Trend1 min read
 
 [Read the guide](https://dealstrend.com/b/ordering-global-items-price-confirmation.html)
-
-Home & living
-
-### [Kitchen organisation ideas for small homes](https://dealstrend.com/b/kitchen-organisation-ideas-small-homes.html)
-
-Make a small kitchen easier to use with racks, stackable containers, hooks and drawer organisers. Practical ideas that work in rented homes too.
-
-By Deals Trend1 min read
-
-[Read the guide](https://dealstrend.com/b/kitchen-organisation-ideas-small-homes.html)

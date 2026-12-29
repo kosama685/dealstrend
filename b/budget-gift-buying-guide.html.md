@@ -272,9 +272,9 @@ budget gift ideasgift buying guideaffordable giftsthoughtful giftsgifts under bu
 
 ## Latest guides
 
+- [**Home Office Setup on a Budget: Desk, Chair, Lighting and Cable Basics** 29 December 2026](https://dealstrend.com/b/home-office-setup-on-a-budget.html)
 - [**Winter Clothing Shopping Guide: Layering, Sizing and Delivery** 17 December 2026](https://dealstrend.com/b/winter-clothing-shopping-guide.html)
 - [**Power Bank Buying Guide: Capacity, Charging Speed and Safety** 12 December 2026](https://dealstrend.com/b/power-bank-buying-guide.html)
-- [**Budget Kitchen Gadgets for Small Kitchens: What Is Worth Buying** 7 December 2026](https://dealstrend.com/b/budget-kitchen-gadgets-small-kitchens.html)
 
 [Travel**Plan your next trip** Flights · Hotels · Umrah packagesStart planning](https://dealstrend.com/travel/)
 
