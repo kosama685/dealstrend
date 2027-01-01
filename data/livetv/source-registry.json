@@ -1,20 +1,10 @@
 {
-  "at": "2027-01-01T07:32:12.395Z",
+  "at": "2027-01-01T20:21:08.840Z",
   "catalogueSources": [
     {
       "url": "https://iptv-org.github.io/iptv/index.m3u",
       "status": "ok",
-      "entries": 11206
-    },
-    {
-      "url": "https://epg.pw/test_channels_singapore.m3u",
-      "status": "ok",
-      "entries": 12
-    },
-    {
-      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
-      "status": "ok",
-      "entries": 123
+      "entries": 11211
     },
     {
       "url": "https://raw.githubusercontent.com/freecasthub/public-iptv/main/playlist.m3u",
@@ -22,24 +12,9 @@
       "entries": 108
     },
     {
-      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
-      "status": "ok",
-      "entries": 82
-    },
-    {
-      "url": "https://epg.pw/test_channels_taiwan.m3u",
-      "status": "ok",
-      "entries": 36
-    },
-    {
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
       "status": "ok",
       "entries": 2202
-    },
-    {
-      "url": "https://epg.pw/test_channels_malaysia.m3u",
-      "status": "ok",
-      "entries": 14
     },
     {
       "url": "https://epg.pw/test_channels_macau.m3u",
@@ -47,19 +22,44 @@
       "entries": 19
     },
     {
-      "url": "https://epg.pw/test_channels_hong_kong.m3u",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
       "status": "ok",
-      "entries": 15
+      "entries": 82
     },
     {
       "url": "https://epg.pw/test_channels.m3u",
       "status": "ok",
-      "entries": 931
+      "entries": 914
+    },
+    {
+      "url": "https://epg.pw/test_channels_hong_kong.m3u",
+      "status": "ok",
+      "entries": 16
+    },
+    {
+      "url": "https://epg.pw/test_channels_taiwan.m3u",
+      "status": "ok",
+      "entries": 35
+    },
+    {
+      "url": "https://epg.pw/test_channels_malaysia.m3u",
+      "status": "ok",
+      "entries": 14
+    },
+    {
+      "url": "https://epg.pw/test_channels_singapore.m3u",
+      "status": "ok",
+      "entries": 12
     },
     {
       "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/v6.m3u",
       "status": "unavailable",
       "error": "HTTP 404"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "status": "ok",
+      "entries": 123
     },
     {
       "url": "https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.m3u",
@@ -85,6 +85,12 @@
       "records": 7893
     },
     {
+      "name": "regions",
+      "url": "https://iptv-org.github.io/api/regions.json",
+      "status": "ok",
+      "records": 42
+    },
+    {
       "name": "streams",
       "url": "https://iptv-org.github.io/api/streams.json",
       "status": "ok",
@@ -94,31 +100,25 @@
       "name": "channels",
       "url": "https://iptv-org.github.io/api/channels.json",
       "status": "ok",
-      "records": 32400
-    },
-    {
-      "name": "regions",
-      "url": "https://iptv-org.github.io/api/regions.json",
-      "status": "ok",
-      "records": 42
+      "records": 32402
     },
     {
       "name": "feeds",
       "url": "https://iptv-org.github.io/api/feeds.json",
       "status": "ok",
-      "records": 46136
-    },
-    {
-      "name": "guides",
-      "url": "https://iptv-org.github.io/api/guides.json",
-      "status": "ok",
-      "records": 181158
+      "records": 46138
     },
     {
       "name": "nexusHealth",
       "url": "https://dearbulut.github.io/iptv/api/v1/health.json",
       "status": "ok",
       "records": 1
+    },
+    {
+      "name": "guides",
+      "url": "https://iptv-org.github.io/api/guides.json",
+      "status": "ok",
+      "records": 181158
     },
     {
       "name": "nexusIndex",
@@ -130,13 +130,7 @@
       "name": "nexusStreams",
       "url": "https://dearbulut.github.io/iptv/api/v1/streams.json",
       "status": "ok",
-      "records": 15353
-    },
-    {
-      "name": "nexusCountries",
-      "url": "https://dearbulut.github.io/iptv/api/v1/countries.json",
-      "status": "ok",
-      "records": 250
+      "records": 15295
     },
     {
       "name": "nexusCategories",
@@ -145,28 +139,34 @@
       "records": 31
     },
     {
+      "name": "nexusCountries",
+      "url": "https://dearbulut.github.io/iptv/api/v1/countries.json",
+      "status": "ok",
+      "records": 250
+    },
+    {
       "name": "nexusLanguages",
       "url": "https://dearbulut.github.io/iptv/api/v1/languages.json",
       "status": "ok",
       "records": 7893
     },
     {
-      "name": "nexusPlaylist",
-      "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
-      "status": "ok",
-      "records": 15353
-    },
-    {
       "name": "nexusBest",
       "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
       "status": "ok",
-      "records": 10213
+      "records": 10202
+    },
+    {
+      "name": "nexusPlaylist",
+      "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+      "status": "ok",
+      "records": 15295
     },
     {
       "name": "nexusChannels",
       "url": "https://dearbulut.github.io/iptv/api/v1/channels.json",
       "status": "ok",
-      "records": 31674
+      "records": 31679
     }
   ],
   "programmeGuideTemplate": "https://dearbulut.github.io/iptv/epg/channels/{upstream-channel-id}.json",
