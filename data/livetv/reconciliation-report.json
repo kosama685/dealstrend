@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01T20:20:53.603Z",
+  "at": "2027-01-02T06:59:08.124Z",
   "sources": [
     {
       "name": "categories",
@@ -29,7 +29,7 @@
       "name": "streams",
       "url": "https://iptv-org.github.io/api/streams.json",
       "status": "ok",
-      "records": 18330
+      "records": 18155
     },
     {
       "name": "channels",
@@ -50,16 +50,22 @@
       "records": 1
     },
     {
+      "name": "nexusIndex",
+      "url": "https://dearbulut.github.io/iptv/api/v1/index.json",
+      "status": "ok",
+      "records": 1
+    },
+    {
       "name": "guides",
       "url": "https://iptv-org.github.io/api/guides.json",
       "status": "ok",
       "records": 181158
     },
     {
-      "name": "nexusIndex",
-      "url": "https://dearbulut.github.io/iptv/api/v1/index.json",
+      "name": "nexusCountries",
+      "url": "https://dearbulut.github.io/iptv/api/v1/countries.json",
       "status": "ok",
-      "records": 1
+      "records": 250
     },
     {
       "name": "nexusStreams",
@@ -74,22 +80,16 @@
       "records": 31
     },
     {
-      "name": "nexusCountries",
-      "url": "https://dearbulut.github.io/iptv/api/v1/countries.json",
+      "name": "nexusBest",
+      "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
       "status": "ok",
-      "records": 250
+      "records": 10202
     },
     {
       "name": "nexusLanguages",
       "url": "https://dearbulut.github.io/iptv/api/v1/languages.json",
       "status": "ok",
       "records": 7893
-    },
-    {
-      "name": "nexusBest",
-      "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
-      "status": "ok",
-      "records": 10202
     },
     {
       "name": "nexusPlaylist",
@@ -114,6 +114,11 @@
       "channel": "AdvocateBroadcastingNetwork.ng",
       "url": "srt://105.113.54.98:4001",
       "reason": "Unsupported or missing stream URL"
+    },
+    {
+      "channel": "Inspiranime.us",
+      "url": "https://stream.inspiranime.com/anime/sakura.m3u8",
+      "reason": "Adult channel requires an age-controlled surface"
     },
     {
       "channel": "MaincastSport.ua",
@@ -143,8 +148,8 @@
   ],
   "missingMetadataIds": [],
   "metadataRecords": 32403,
-  "streamRows": 33625,
-  "streamRowsRetained": 33618,
+  "streamRows": 33450,
+  "streamRowsRetained": 33442,
   "invalidStreamRows": 3,
   "quarantined": [
     {
@@ -1652,7 +1657,7 @@
       "reason": "Adult channel requires an age-controlled surface"
     }
   ],
-  "noSourceChannels": 20355,
-  "channels": 42678,
-  "uniqueURLs": 34210
+  "noSourceChannels": 20343,
+  "channels": 42726,
+  "uniqueURLs": 34323
 }
